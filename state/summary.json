@@ -1,5 +1,5 @@
 {
- "updated": 1795883414665,
+ "updated": 1795883504121,
  "version": "v14 · test",
  "startBal": 20,
  "since": 1795719905877,
@@ -61,20 +61,20 @@
  "social": {
   "test": "CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
   "err": {
-   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-11-28T16:27:16.483Z\",\"path\":\"/coins/HAP9FcXu",
+   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-11-28T16:31:22.635Z\",\"path\":\"/coins/B6JwxRFd",
    "public.api.bsky.app": "HTTP 403 <html><head><title>403 Forbidden</title><link href='//fonts.bunny.net/css?family"
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 15,
-   "api.bsky.app": 57,
-   "a.4cdn.org": 16
+   "api.coingecko.com": 1,
+   "api.bsky.app": 1,
+   "a.4cdn.org": 1
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 14,
+   "frontend-api-v3.pump.fun": 1,
    "public.api.bsky.app": 1
   },
-  "last": "Split: 47 Bluesky-Beiträge/Std. (44 Leute)"
+  "last": ""
  },
  "days": [
   [
@@ -95,8 +95,22 @@
   ]
  ],
  "shadows": 6,
- "scanned": 2079740,
+ "scanned": 2080514,
  "log": [
+  [
+   1795883483464,
+   "INFO",
+   "–",
+   "Social-Quellen: CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
+   ""
+  ],
+  [
+   1795883444017,
+   "INFO",
+   "–",
+   "Bot gestartet (Testmodus, v14)",
+   ""
+  ],
   [
    1795883411642,
    "INFO",
@@ -256,20 +270,6 @@
    "FILTER",
    "SPCX",
    "Kaufdruck 68%, Trending bei Jupiter – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freez",
-   ""
-  ],
-  [
-   1795880906236,
-   "INFO",
-   "–",
-   "Scan: 136 frische Coins · 0 mit Kaufsignal · aussortiert: 67× zu alt · 27× Liquidität zu dünn · 16× zu wenig Liquidität · 10× Pump.fun-Startphase · 7× zu wenig Volumen · 2× Liquidität fällt · 1× zu jung · 1× Entwickler h",
-   ""
-  ],
-  [
-   1795880596866,
-   "INFO",
-   "–",
-   "Scan: 139 frische Coins · 1 mit Kaufsignal · aussortiert: 67× zu alt · 26× Liquidität zu dünn · 16× zu wenig Liquidität · 12× Pump.fun-Startphase · 7× zu wenig Volumen · 2× nicht jagen · 1× zu jung · 1× Fake-Handel · 1× ",
    ""
   ]
  ]
