@@ -1,5 +1,5 @@
 {
- "updated": 1795875659342,
+ "updated": 1795876860525,
  "version": "v14 · test",
  "startBal": 20,
  "since": 1795719905877,
@@ -48,7 +48,7 @@
   "n": 1273,
   "acc": 70
  },
- "lage": "gefährlich",
+ "lage": "normal",
  "tune": null,
  "minProb": 58,
  "rt": {
@@ -61,20 +61,20 @@
  "social": {
   "test": "CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
   "err": {
-   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-11-28T14:08:16.095Z\",\"path\":\"/coins/B9wbjDJ4",
+   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-11-28T14:38:36.422Z\",\"path\":\"/coins/HAP9FcXu",
    "public.api.bsky.app": "HTTP 403 <html><head><title>403 Forbidden</title><link href='//fonts.bunny.net/css?family"
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 11,
-   "api.bsky.app": 45,
-   "a.4cdn.org": 12
+   "api.coingecko.com": 12,
+   "api.bsky.app": 47,
+   "a.4cdn.org": 13
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 17,
+   "frontend-api-v3.pump.fun": 18,
    "public.api.bsky.app": 1
   },
-  "last": "Fireball: 1 Bluesky-Beiträge/Std. (1 Leute)"
+  "last": "Split: 50 Bluesky-Beiträge/Std. (42 Leute)"
  },
  "days": [
   [
@@ -95,8 +95,50 @@
   ]
  ],
  "shadows": 8,
- "scanned": 1976965,
+ "scanned": 1992971,
  "log": [
+  [
+   1795876695169,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1795876615189,
+   "INFO",
+   "–",
+   "Scan: 138 frische Coins · 0 mit Kaufsignal · aussortiert: 69× zu alt · 26× Liquidität zu dünn · 18× zu wenig Liquidität · 8× Pump.fun-Startphase · 6× zu wenig Volumen · 4× zu jung · 1× Fake-Handel · 1× Entwickler hat 115",
+   ""
+  ],
+  [
+   1795876315163,
+   "INFO",
+   "–",
+   "Scan: 135 frische Coins · 0 mit Kaufsignal · aussortiert: 61× zu alt · 27× Liquidität zu dünn · 19× zu wenig Liquidität · 10× zu wenig Volumen · 9× Pump.fun-Startphase · 4× zu jung · 1× Entwickler hat 1159 Coins erstellt",
+   ""
+  ],
+  [
+   1795876005160,
+   "INFO",
+   "–",
+   "Scan: 135 frische Coins · 0 mit Kaufsignal · aussortiert: 65× zu alt · 25× Liquidität zu dünn · 20× zu wenig Liquidität · 10× zu wenig Volumen · 9× Pump.fun-Startphase · 2× Liquidität fällt · 1× Entwickler hat 1159 Coins",
+   ""
+  ],
+  [
+   1795875695584,
+   "INFO",
+   "–",
+   "Scan: 133 frische Coins · 0 mit Kaufsignal · aussortiert: 61× zu alt · 26× Liquidität zu dünn · 19× zu wenig Liquidität · 11× Pump.fun-Startphase · 10× zu wenig Volumen · 1× nicht jagen · 1× keine Website/Socials · 1× zu",
+   ""
+  ],
+  [
+   1795875675146,
+   "INFO",
+   "–",
+   "Marktlage wechselt: gefährlich → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
   [
    1795875385493,
    "INFO",
@@ -225,48 +267,6 @@
   ],
   [
    1795873986348,
-   "INFO",
-   "–",
-   "Marktlage wechselt: gefährlich → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1795873855206,
-   "INFO",
-   "–",
-   "Scan: 133 frische Coins · 0 mit Kaufsignal · aussortiert: 64× zu alt · 22× Liquidität zu dünn · 19× zu wenig Liquidität · 9× Pump.fun-Startphase · 9× zu wenig Volumen · 3× zu jung · 2× keine Website/Socials · 1× Verkaufs",
-   ""
-  ],
-  [
-   1795873555165,
-   "INFO",
-   "–",
-   "Scan: 141 frische Coins · 1 mit Kaufsignal · aussortiert: 66× zu alt · 26× Liquidität zu dünn · 19× zu wenig Liquidität · 12× zu wenig Volumen · 9× Pump.fun-Startphase · 4× zu jung · 1× keine Website/Socials · 1× Entwick",
-   ""
-  ],
-  [
-   1795873505394,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → gefährlich (keine Käufe)",
-   ""
-  ],
-  [
-   1795873425382,
-   "INFO",
-   "–",
-   "Marktlage wechselt: gefährlich → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1795873405213,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → gefährlich (keine Käufe)",
-   ""
-  ],
-  [
-   1795873295206,
    "INFO",
    "–",
    "Marktlage wechselt: gefährlich → kalt (halbe Größe, strengere Auswahl)",
