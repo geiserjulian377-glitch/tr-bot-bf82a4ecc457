@@ -63,6 +63,10 @@ async function main() {
     if (!seedState && brainSeed) {   // erster Lauf: frisches Testkonto, aber mit dem gelernten Gehirn
       await page.evaluate(seed => { const S = window.__memebot.S; if (!S.trades.length) Object.assign(S, JSON.parse(seed)); }, brainSeed);
     }
+    if (fs.existsSync(path.join(ST, "RESET"))) {   // neuer Testlauf: Testgeld zurücksetzen, Gelerntes behalten
+      await page.evaluate(() => { const r = document.querySelector("#reset"); r.click(); r.click(); });
+      fs.unlinkSync(path.join(ST, "RESET")); log("Testgeld zurückgesetzt (RESET-Datei)");
+    }
     await page.evaluate(() => { const b = document.querySelector("#start"); if (b && !b.hidden) b.click(); });
     log("Bot gestartet:", await page.evaluate(() => document.body.innerText.match(/v\d+ · test/)?.[0]));
   }
@@ -84,6 +88,7 @@ async function main() {
           tune: S.tune || null, minProb: window.__memebot.C.minProb,
           rt: window.__memebot.rtInfo ? window.__memebot.rtInfo() : null,
           social: window.__memebot.socialInfo ? window.__memebot.socialInfo() : null,
+          tour: S.tstats || {}, tourRunning: (S.tour || []).filter(x => !x.done).length,
           days: Object.entries(S.trades.reduce((m, t) => { const k = new Date(t.t1).toISOString().slice(0, 10); m[k] = m[k] || {n: 0, w: 0, pnl: 0}; m[k].n++; m[k].w += t.ret > 0 ? 1 : 0; m[k].pnl += t.got - t.cost; return m; }, {})).slice(-7),
           shadows: (S.shadow || []).filter(x => x.done).length, scanned: S.stats.scan,
           log: S.log.slice(-25).reverse().map(l => [l.t, l.type, l.sym, l.text.slice(0, 220), l.val])
