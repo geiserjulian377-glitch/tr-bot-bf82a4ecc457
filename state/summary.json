@@ -1,5 +1,5 @@
 {
- "updated": 1795882870543,
+ "updated": 1795883414665,
  "version": "v14 · test",
  "startBal": 20,
  "since": 1795719905877,
@@ -45,7 +45,7 @@
   }
  ],
  "brain": {
-  "n": 1403,
+  "n": 1405,
   "acc": 71
  },
  "lage": "kalt",
@@ -61,20 +61,20 @@
  "social": {
   "test": "CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
   "err": {
-   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-11-28T15:43:07.177Z\",\"path\":\"/coins/7dc3gFoy",
+   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-11-28T16:27:16.483Z\",\"path\":\"/coins/HAP9FcXu",
    "public.api.bsky.app": "HTTP 403 <html><head><title>403 Forbidden</title><link href='//fonts.bunny.net/css?family"
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 14,
-   "api.bsky.app": 51,
-   "a.4cdn.org": 15
+   "api.coingecko.com": 15,
+   "api.bsky.app": 57,
+   "a.4cdn.org": 16
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 12,
+   "frontend-api-v3.pump.fun": 14,
    "public.api.bsky.app": 1
   },
-  "last": "STEADY: 50 Bluesky-Beiträge/Std. (41 Leute)"
+  "last": "Split: 47 Bluesky-Beiträge/Std. (44 Leute)"
  },
  "days": [
   [
@@ -94,9 +94,44 @@
    }
   ]
  ],
- "shadows": 4,
- "scanned": 2072700,
+ "shadows": 6,
+ "scanned": 2079740,
  "log": [
+  [
+   1795883411642,
+   "INFO",
+   "–",
+   "Bot gestoppt",
+   ""
+  ],
+  [
+   1795883346255,
+   "INFO",
+   "–",
+   "Scan: 131 frische Coins · 0 mit Kaufsignal · aussortiert: 64× zu alt · 23× Liquidität zu dünn · 14× zu wenig Liquidität · 11× Pump.fun-Startphase · 7× zu wenig Volumen · 3× zu jung · 2× keine Website/Socials · 1× Fake-Ha",
+   ""
+  ],
+  [
+   1795883116709,
+   "INFO",
+   "Split",
+   "Schatten-Trade ausgewertet: wäre −18.3% gewesen (aussortiert wegen Insider-Netzwerk erkannt, Setup „buyers+spike“, Gehirn schätzte 20%) – Gehirn lernt daraus",
+   ""
+  ],
+  [
+   1795883116709,
+   "INFO",
+   "Vicewire",
+   "Schatten-Trade ausgewertet: wäre −14.7% gewesen (aussortiert wegen Insider-Netzwerk erkannt, Setup „buyers“, Gehirn schätzte 13%) – Gehirn lernt daraus",
+   ""
+  ],
+  [
+   1795883036759,
+   "INFO",
+   "–",
+   "Scan: 135 frische Coins · 1 mit Kaufsignal · aussortiert: 68× zu alt · 24× Liquidität zu dünn · 13× zu wenig Liquidität · 11× Pump.fun-Startphase · 7× zu wenig Volumen · 3× zu jung · 1× nicht jagen · 1× Entwickler hat 30",
+   ""
+  ],
   [
    1795882736438,
    "FILTER",
@@ -235,41 +270,6 @@
    "INFO",
    "–",
    "Scan: 139 frische Coins · 1 mit Kaufsignal · aussortiert: 67× zu alt · 26× Liquidität zu dünn · 16× zu wenig Liquidität · 12× Pump.fun-Startphase · 7× zu wenig Volumen · 2× nicht jagen · 1× zu jung · 1× Fake-Handel · 1× ",
-   ""
-  ],
-  [
-   1795880287198,
-   "INFO",
-   "–",
-   "Scan: 141 frische Coins · 1 mit Kaufsignal · aussortiert: 69× zu alt · 30× Liquidität zu dünn · 16× zu wenig Liquidität · 10× Pump.fun-Startphase · 5× zu wenig Volumen · 3× nicht jagen · 1× Fake-Handel · 1× Verkaufsdruck",
-   ""
-  ],
-  [
-   1795880176690,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1795880146453,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1795879996861,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1795879986257,
-   "INFO",
-   "–",
-   "Scan: 131 frische Coins · 1 mit Kaufsignal · aussortiert: 64× zu alt · 23× Liquidität zu dünn · 17× zu wenig Liquidität · 10× Pump.fun-Startphase · 8× zu wenig Volumen · 2× Fake-Handel · 1× nicht jagen · 1× Daten widersp",
    ""
   ]
  ]
