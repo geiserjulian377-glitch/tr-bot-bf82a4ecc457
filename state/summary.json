@@ -1,5 +1,5 @@
 {
- "updated": 1795906239223,
+ "updated": 1795907440155,
  "version": "v15 · test",
  "startBal": 20,
  "since": 1795904978156,
@@ -12,7 +12,7 @@
  "open": [],
  "last": [],
  "brain": {
-  "n": 1512,
+  "n": 1515,
   "acc": 71
  },
  "lage": "normal",
@@ -28,33 +28,103 @@
  "social": {
   "test": "CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
   "err": {
-   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-11-28T22:50:18.448Z\",\"path\":\"/coins/B4RqTTJu",
+   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-11-28T23:07:50.217Z\",\"path\":\"/coins/B4RqTTJu",
    "public.api.bsky.app": "HTTP 403 <html><head><title>403 Forbidden</title><link href='//fonts.bunny.net/css?family"
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 5,
-   "api.bsky.app": 31,
-   "a.4cdn.org": 7
+   "api.coingecko.com": 9,
+   "api.bsky.app": 59,
+   "a.4cdn.org": 10
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 9,
+   "frontend-api-v3.pump.fun": 16,
    "public.api.bsky.app": 1
   },
-  "last": "offer: 50 Bluesky-Beiträge/Std. (49 Leute)"
+  "last": "CEO: 50 Bluesky-Beiträge/Std. (47 Leute)"
  },
  "tour": {
   "A": {
-   "n": 3,
+   "n": 4,
    "w": 0,
-   "sum": -38.87681053123575
+   "sum": -72.56469980459215
   }
  },
- "tourRunning": 1,
+ "tourRunning": 2,
  "days": [],
- "shadows": 3,
- "scanned": 14705,
+ "shadows": 6,
+ "scanned": 28302,
  "log": [
+  [
+   1795907438405,
+   "INFO",
+   "–",
+   "Scan: 132 frische Coins · 2 mit Kaufsignal · aussortiert: 70× zu alt · 28× Liquidität zu dünn · 10× zu wenig Liquidität · 7× Pump.fun-Startphase · 6× zu wenig Volumen · 2× zu jung · 2× nicht jagen · 1× Entwickler hat 731",
+   ""
+  ],
+  [
+   1795907418404,
+   "FILTER",
+   "SPCX",
+   "Kaufdruck 66%, echter Handel (Score 93, 72 echte Käufer) – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control E",
+   ""
+  ],
+  [
+   1795907138394,
+   "INFO",
+   "–",
+   "Scan: 128 frische Coins · 1 mit Kaufsignal · aussortiert: 72× zu alt · 22× Liquidität zu dünn · 10× zu wenig Liquidität · 7× Pump.fun-Startphase · 5× zu wenig Volumen · 3× zu jung · 2× nicht jagen · 1× Verkaufsdruck · 1×",
+   ""
+  ],
+  [
+   1795907039273,
+   "INFO",
+   "SPCX",
+   "Schatten-Trade ausgewertet: wäre −3.7% gewesen (aussortiert wegen hart: Mint-Recht offen (neue Coins druckbar), Setup „buyers“, Gehirn schätzte 9%) – Gehirn lernt daraus",
+   ""
+  ],
+  [
+   1795906829762,
+   "INFO",
+   "–",
+   "Scan: 125 frische Coins · 1 mit Kaufsignal · aussortiert: 65× zu alt · 28× Liquidität zu dünn · 9× zu wenig Liquidität · 7× Pump.fun-Startphase · 5× zu wenig Volumen · 2× keine Website/Socials · 1× Entwickler hat 3013 Co",
+   ""
+  ],
+  [
+   1795906809757,
+   "FILTER",
+   "SPCX",
+   "echter Handel (Score 94, 96 echte Käufer) – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr:",
+   ""
+  ],
+  [
+   1795906798668,
+   "INFO",
+   "CEO",
+   "Schatten-Trade ausgewertet: wäre +5.6% gewesen (aussortiert wegen Chart: mehr Volumen auf roten Kerzen (0.7×), Setup „pullback“, Gehirn schätzte 21%) – Gehirn lernt daraus",
+   ""
+  ],
+  [
+   1795906658774,
+   "INFO",
+   "offer",
+   "Turnier: Strategie A (Momentum) wäre −33.7% gewesen",
+   ""
+  ],
+  [
+   1795906518797,
+   "INFO",
+   "–",
+   "Scan: 129 frische Coins · 2 mit Kaufsignal · aussortiert: 75× zu alt · 22× Liquidität zu dünn · 10× zu wenig Liquidität · 8× Pump.fun-Startphase · 4× zu wenig Volumen · 1× zu jung · 1× Entwickler hat 731 Coins erstellt (",
+   ""
+  ],
+  [
+   1795906248499,
+   "INFO",
+   "XRP1000",
+   "Schatten-Trade ausgewertet: wäre −14.6% gewesen (aussortiert wegen größter Halter besitzt 10%, Setup „sonstige“, Gehirn schätzte 23%) – Gehirn lernt daraus",
+   ""
+  ],
   [
    1795906208815,
    "INFO",
@@ -158,55 +228,6 @@
    "INFO",
    "–",
    "Marktlage wechselt: normal → heiß (normaler Betrieb)",
-   ""
-  ],
-  [
-   1795905288441,
-   "INFO",
-   "–",
-   "Scan: 132 frische Coins · 2 mit Kaufsignal · aussortiert: 61× zu alt · 32× Liquidität zu dünn · 14× zu wenig Liquidität · 8× zu wenig Volumen · 7× Pump.fun-Startphase · 2× nicht jagen · 1× zu jung · 1× Halter springen ab",
-   ""
-  ],
-  [
-   1795905016952,
-   "INFO",
-   "–",
-   "Social-Quellen: CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
-   ""
-  ],
-  [
-   1795904989784,
-   "FILTER",
-   "SPCX",
-   "echter Handel (Score 94, 66 echte Käufer) – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr:",
-   ""
-  ],
-  [
-   1795904978914,
-   "INFO",
-   "–",
-   "Scan: 127 frische Coins · 1 mit Kaufsignal · aussortiert: 64× zu alt · 28× Liquidität zu dünn · 13× zu wenig Liquidität · 6× Pump.fun-Startphase · 5× zu wenig Volumen · 2× nicht jagen · 1× zu jung · 1× Halter springen ab",
-   ""
-  ],
-  [
-   1795904978913,
-   "INFO",
-   "STEADY",
-   "Schatten-Trade ausgewertet: wäre +17.1% gewesen (aussortiert wegen Chart: unter der Trendlinie (EMA21), Setup „buyers“, Gehirn schätzte 24%) – Gehirn lernt daraus",
-   ""
-  ],
-  [
-   1795904978194,
-   "INFO",
-   "–",
-   "Bot gestartet (Testmodus, v15)",
-   ""
-  ],
-  [
-   1795904978170,
-   "INFO",
-   "–",
-   "Testgeld zurückgesetzt – Gehirn, Gelerntes, Schatten-Trades und Sperrliste bleiben erhalten",
    ""
   ]
  ]
