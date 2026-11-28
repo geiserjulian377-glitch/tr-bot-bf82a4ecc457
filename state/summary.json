@@ -1,5 +1,5 @@
 {
- "updated": 1795905038256,
+ "updated": 1795906239223,
  "version": "v15 · test",
  "startBal": 20,
  "since": 1795904978156,
@@ -12,7 +12,7 @@
  "open": [],
  "last": [],
  "brain": {
-  "n": 1450,
+  "n": 1512,
   "acc": 71
  },
  "lage": "normal",
@@ -28,27 +28,145 @@
  "social": {
   "test": "CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
   "err": {
-   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-11-28T22:30:16.562Z\",\"path\":\"/coins/EwUVBpdM",
+   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-11-28T22:50:18.448Z\",\"path\":\"/coins/B4RqTTJu",
    "public.api.bsky.app": "HTTP 403 <html><head><title>403 Forbidden</title><link href='//fonts.bunny.net/css?family"
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 2,
-   "api.bsky.app": 3,
-   "a.4cdn.org": 2
+   "api.coingecko.com": 5,
+   "api.bsky.app": 31,
+   "a.4cdn.org": 7
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 1,
+   "frontend-api-v3.pump.fun": 9,
    "public.api.bsky.app": 1
   },
-  "last": "CEO: 49 Bluesky-Beiträge/Std. (44 Leute)"
+  "last": "offer: 50 Bluesky-Beiträge/Std. (49 Leute)"
  },
- "tour": {},
+ "tour": {
+  "A": {
+   "n": 3,
+   "w": 0,
+   "sum": -38.87681053123575
+  }
+ },
  "tourRunning": 1,
  "days": [],
- "shadows": 1,
- "scanned": 127,
+ "shadows": 3,
+ "scanned": 14705,
  "log": [
+  [
+   1795906208815,
+   "INFO",
+   "–",
+   "Scan: 126 frische Coins · 2 mit Kaufsignal · aussortiert: 71× zu alt · 23× Liquidität zu dünn · 10× zu wenig Liquidität · 8× Pump.fun-Startphase · 3× zu wenig Volumen · 2× keine Website/Socials · 1× zu jung · 1× nicht ja",
+   ""
+  ],
+  [
+   1795906129723,
+   "FILTER",
+   "SPCX",
+   "Kaufdruck 62%, echter Handel (Score 94, 96 echte Käufer) – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control E",
+   ""
+  ],
+  [
+   1795905898842,
+   "INFO",
+   "–",
+   "Scan: 138 frische Coins · 1 mit Kaufsignal · aussortiert: 74× zu alt · 27× Liquidität zu dünn · 12× zu wenig Liquidität · 6× Pump.fun-Startphase · 6× zu wenig Volumen · 4× nicht jagen · 2× zu jung · 1× Entwickler hat 301",
+   ""
+  ],
+  [
+   1795905890030,
+   "FILTER",
+   "pippin",
+   "Trending bei Jupiter – aber (hart): größter Halter besitzt 33%; Top-10-Halter 62%",
+   ""
+  ],
+  [
+   1795905618990,
+   "INFO",
+   "STEADY",
+   "Turnier: Strategie A (Momentum) wäre −20.2% gewesen",
+   ""
+  ],
+  [
+   1795905618990,
+   "INFO",
+   "offer",
+   "Schatten-Trade ausgewertet: wäre +32.4% gewesen (aussortiert wegen zu wild: 14.2% Schwankung je Minute, Setup „momentum+spike“, Gehirn schätzte 27%) – Gehirn lernt daraus",
+   ""
+  ],
+  [
+   1795905598403,
+   "INFO",
+   "–",
+   "Marktlage wechselt: heiß → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1795905588742,
+   "INFO",
+   "–",
+   "Scan: 133 frische Coins · 0 mit Kaufsignal · aussortiert: 73× zu alt · 26× Liquidität zu dünn · 11× zu wenig Liquidität · 6× Pump.fun-Startphase · 5× zu wenig Volumen · 2× Verkaufsdruck · 2× Daten widersprüchlich · 2× ni",
+   ""
+  ],
+  [
+   1795905549287,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → heiß (normaler Betrieb)",
+   ""
+  ],
+  [
+   1795905508751,
+   "INFO",
+   "–",
+   "Marktlage wechselt: heiß → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1795905469392,
+   "INFO",
+   "CEO",
+   "Turnier: Strategie A (Momentum) wäre −0.3% gewesen",
+   ""
+  ],
+  [
+   1795905368811,
+   "INFO",
+   "BITCOINU",
+   "Turnier: Strategie A (Momentum) wäre −18.3% gewesen",
+   ""
+  ],
+  [
+   1795905368810,
+   "INFO",
+   "BITCOINU",
+   "Schatten-Trade ausgewertet: wäre −16.7% gewesen (Setup „buyers“, Gehirn schätzte 26%) – Gehirn lernt daraus",
+   ""
+  ],
+  [
+   1795905325223,
+   "INFO",
+   "–",
+   "Vortraining fertig: 153 Lernbeispiele aus 16 Coins (letzte 5 Std., mit Phantom-Kosten 3.7% je Trade) · 21% wären Gewinner gewesen, Ø −5.9% – Gehirn angepasst",
+   ""
+  ],
+  [
+   1795905318376,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → heiß (normaler Betrieb)",
+   ""
+  ],
+  [
+   1795905288441,
+   "INFO",
+   "–",
+   "Scan: 132 frische Coins · 2 mit Kaufsignal · aussortiert: 61× zu alt · 32× Liquidität zu dünn · 14× zu wenig Liquidität · 8× zu wenig Volumen · 7× Pump.fun-Startphase · 2× nicht jagen · 1× zu jung · 1× Halter springen ab",
+   ""
+  ],
   [
    1795905016952,
    "INFO",
