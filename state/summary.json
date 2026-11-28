@@ -1,5 +1,5 @@
 {
- "updated": 1795893117485,
+ "updated": 1795894318540,
  "version": "v14 · test",
  "startBal": 20,
  "since": 1795719905877,
@@ -45,7 +45,7 @@
   }
  ],
  "brain": {
-  "n": 1427,
+  "n": 1429,
   "acc": 71
  },
  "lage": "normal",
@@ -61,20 +61,20 @@
  "social": {
   "test": "CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
   "err": {
-   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-11-28T19:11:38.696Z\",\"path\":\"/coins/5jjJWZfT",
+   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-11-28T19:23:49.612Z\",\"path\":\"/coins/CQpb2WSz",
    "public.api.bsky.app": "HTTP 403 <html><head><title>403 Forbidden</title><link href='//fonts.bunny.net/css?family"
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 8,
-   "api.bsky.app": 29,
-   "a.4cdn.org": 8
+   "api.coingecko.com": 11,
+   "api.bsky.app": 41,
+   "a.4cdn.org": 12
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 9,
+   "frontend-api-v3.pump.fun": 12,
    "public.api.bsky.app": 1
   },
-  "last": "GROKSIE: kaum Erwähnungen"
+  "last": "STEADY: 44 Bluesky-Beiträge/Std. (42 Leute)"
  },
  "days": [
   [
@@ -94,9 +94,93 @@
    }
   ]
  ],
- "shadows": 6,
- "scanned": 2206074,
+ "shadows": 7,
+ "scanned": 2222015,
  "log": [
+  [
+   1795894235971,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1795894225505,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1795894085503,
+   "INFO",
+   "–",
+   "Scan: 131 frische Coins · 1 mit Kaufsignal · aussortiert: 63× zu alt · 26× Liquidität zu dünn · 17× zu wenig Liquidität · 9× Pump.fun-Startphase · 7× zu wenig Volumen · 1× zu jung · 1× Fake-Handel · 1× Entwickler hat 730",
+   ""
+  ],
+  [
+   1795894066543,
+   "FILTER",
+   "SPCX",
+   "Volumen-Spike 2.7×, Kaufdruck 60%, Trending bei Jupiter – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control En",
+   ""
+  ],
+  [
+   1795893975778,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1795893935497,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1795893775520,
+   "INFO",
+   "–",
+   "Scan: 139 frische Coins · 1 mit Kaufsignal · aussortiert: 72× zu alt · 23× Liquidität zu dünn · 16× zu wenig Liquidität · 10× Pump.fun-Startphase · 8× zu wenig Volumen · 2× zu jung · 1× Entwickler hat 730 Coins erstellt ",
+   ""
+  ],
+  [
+   1795893555494,
+   "INFO",
+   "ZK6900",
+   "Schatten-Trade ausgewertet: wäre +12.2% gewesen (aussortiert wegen zu wild: 21.2% Schwankung je Minute, Setup „buyers+pullback“, Gehirn schätzte 31%) – Gehirn lernt daraus",
+   ""
+  ],
+  [
+   1795893466118,
+   "INFO",
+   "–",
+   "Scan: 126 frische Coins · 0 mit Kaufsignal · aussortiert: 62× zu alt · 24× Liquidität zu dünn · 16× zu wenig Liquidität · 9× Pump.fun-Startphase · 5× zu wenig Volumen · 3× zu jung · 1× Entwickler hat 730 Coins erstellt (",
+   ""
+  ],
+  [
+   1795893445880,
+   "INFO",
+   "WINTER",
+   "Schatten-Trade ausgewertet: wäre −2.0% gewesen (aussortiert wegen Insider-Netzwerk erkannt, Setup „buyers+momentum“, Gehirn schätzte 22%) – Gehirn lernt daraus",
+   ""
+  ],
+  [
+   1795893375992,
+   "FILTER",
+   "SPCX",
+   "Volumen-Spike 2.9×, Kaufdruck 60% – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze ",
+   ""
+  ],
+  [
+   1795893165871,
+   "INFO",
+   "–",
+   "Scan: 143 frische Coins · 0 mit Kaufsignal · aussortiert: 79× zu alt · 20× Liquidität zu dünn · 16× zu wenig Liquidität · 10× Pump.fun-Startphase · 8× zu wenig Volumen · 3× nicht jagen · 1× zu jung · 1× Liquidität fällt ",
+   ""
+  ],
   [
    1795892865499,
    "INFO",
@@ -186,90 +270,6 @@
    "INFO",
    "–",
    "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1795891235807,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1795891195513,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1795891105491,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1795891076305,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1795891006081,
-   "INFO",
-   "–",
-   "Scan: 131 frische Coins · 2 mit Kaufsignal · aussortiert: 71× zu alt · 18× Liquidität zu dünn · 14× zu wenig Liquidität · 11× Pump.fun-Startphase · 6× zu wenig Volumen · 2× Fake-Handel · 2× nicht jagen · 2× keine Website",
-   ""
-  ],
-  [
-   1795890865736,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1795890855547,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1795890796874,
-   "FILTER",
-   "SPCX",
-   "Kaufdruck 68%, 50 Netto-Käufer, Kaufvol. 1.3× Verkauf – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enab",
-   ""
-  ],
-  [
-   1795890736362,
-   "INFO",
-   "–",
-   "Vortraining fertig: 33 Lernbeispiele aus 3 Coins (letzte 5 Std., mit Phantom-Kosten 3.8% je Trade) · 21% wären Gewinner gewesen, Ø −2.9% – Gehirn angepasst",
-   ""
-  ],
-  [
-   1795890705677,
-   "INFO",
-   "–",
-   "Scan: 126 frische Coins · 0 mit Kaufsignal · aussortiert: 64× zu alt · 16× Liquidität zu dünn · 15× zu wenig Liquidität · 10× Pump.fun-Startphase · 10× zu wenig Volumen · 2× nicht jagen · 2× Fake-Handel · 2× keine Websit",
-   ""
-  ],
-  [
-   1795890694872,
-   "INFO",
-   "–",
-   "Social-Quellen: CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
-   ""
-  ],
-  [
-   1795890655234,
-   "INFO",
-   "–",
-   "Bot gestartet (Testmodus, v14)",
    ""
   ]
  ]
