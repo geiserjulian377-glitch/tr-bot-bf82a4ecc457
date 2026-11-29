@@ -1,5 +1,5 @@
 {
- "updated": 1795909842163,
+ "updated": 1795911043126,
  "version": "v15 · test",
  "startBal": 20,
  "since": 1795904978156,
@@ -28,20 +28,20 @@
  "social": {
   "test": "CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
   "err": {
-   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-11-28T23:41:29.807Z\",\"path\":\"/coins/B4RqTTJu",
+   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-11-29T00:09:36.735Z\",\"path\":\"/coins/B4RqTTJu",
    "public.api.bsky.app": "HTTP 403 <html><head><title>403 Forbidden</title><link href='//fonts.bunny.net/css?family"
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 15,
-   "api.bsky.app": 91,
-   "a.4cdn.org": 19
+   "api.coingecko.com": 18,
+   "api.bsky.app": 103,
+   "a.4cdn.org": 22
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 22,
+   "frontend-api-v3.pump.fun": 24,
    "public.api.bsky.app": 1
   },
-  "last": "CEO: 50 Bluesky-Beiträge/Std. (46 Leute)"
+  "last": "offer: 50 Bluesky-Beiträge/Std. (48 Leute)"
  },
  "tour": {
   "A": {
@@ -60,11 +60,39 @@
    "sum": -18.28024691358024
   }
  },
- "tourRunning": 0,
+ "tourRunning": 1,
  "days": [],
  "shadows": 6,
- "scanned": 59751,
+ "scanned": 76449,
  "log": [
+  [
+   1795910789725,
+   "INFO",
+   "–",
+   "Scan: 145 frische Coins · 0 mit Kaufsignal · aussortiert: 84× zu alt · 28× Liquidität zu dünn · 12× zu wenig Liquidität · 6× Pump.fun-Startphase · 5× zu wenig Volumen · 2× Liquidität fällt · 1× Fake-Handel · 1× zu jung ·",
+   ""
+  ],
+  [
+   1795910488403,
+   "INFO",
+   "–",
+   "Scan: 137 frische Coins · 0 mit Kaufsignal · aussortiert: 73× zu alt · 30× Liquidität zu dünn · 11× zu wenig Liquidität · 7× zu wenig Volumen · 5× Pump.fun-Startphase · 3× Liquidität fällt · 2× nicht jagen · 1× Fake-Hand",
+   ""
+  ],
+  [
+   1795910188386,
+   "INFO",
+   "–",
+   "Scan: 143 frische Coins · 1 mit Kaufsignal · aussortiert: 75× zu alt · 32× Liquidität zu dünn · 12× zu wenig Liquidität · 7× zu wenig Volumen · 5× Pump.fun-Startphase · 3× keine Website/Socials · 2× Liquidität fällt · 1×",
+   ""
+  ],
+  [
+   1795909879096,
+   "INFO",
+   "–",
+   "Scan: 141 frische Coins · 0 mit Kaufsignal · aussortiert: 80× zu alt · 28× Liquidität zu dünn · 11× zu wenig Liquidität · 6× Pump.fun-Startphase · 5× zu wenig Volumen · 3× keine Website/Socials · 2× Liquidität fällt · 1×",
+   ""
+  ],
   [
    1795909578409,
    "INFO",
@@ -210,34 +238,6 @@
    "FILTER",
    "SPCX",
    "Kaufdruck 66%, echter Handel (Score 93, 72 echte Käufer) – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control E",
-   ""
-  ],
-  [
-   1795907138394,
-   "INFO",
-   "–",
-   "Scan: 128 frische Coins · 1 mit Kaufsignal · aussortiert: 72× zu alt · 22× Liquidität zu dünn · 10× zu wenig Liquidität · 7× Pump.fun-Startphase · 5× zu wenig Volumen · 3× zu jung · 2× nicht jagen · 1× Verkaufsdruck · 1×",
-   ""
-  ],
-  [
-   1795907039273,
-   "INFO",
-   "SPCX",
-   "Schatten-Trade ausgewertet: wäre −3.7% gewesen (aussortiert wegen hart: Mint-Recht offen (neue Coins druckbar), Setup „buyers“, Gehirn schätzte 9%) – Gehirn lernt daraus",
-   ""
-  ],
-  [
-   1795906829762,
-   "INFO",
-   "–",
-   "Scan: 125 frische Coins · 1 mit Kaufsignal · aussortiert: 65× zu alt · 28× Liquidität zu dünn · 9× zu wenig Liquidität · 7× Pump.fun-Startphase · 5× zu wenig Volumen · 2× keine Website/Socials · 1× Entwickler hat 3013 Co",
-   ""
-  ],
-  [
-   1795906809757,
-   "FILTER",
-   "SPCX",
-   "echter Handel (Score 94, 96 echte Käufer) – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr:",
    ""
   ]
  ]
