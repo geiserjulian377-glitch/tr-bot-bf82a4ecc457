@@ -1,5 +1,5 @@
 {
- "updated": 1795920659669,
+ "updated": 1795939126615,
  "version": "v15 · test",
  "startBal": 20,
  "since": 1795904978156,
@@ -12,10 +12,10 @@
  "open": [],
  "last": [],
  "brain": {
-  "n": 1584,
+  "n": 1604,
   "acc": 71
  },
- "lage": "normal",
+ "lage": "kalt",
  "tune": null,
  "minProb": 58,
  "rt": {
@@ -28,7 +28,7 @@
  "social": {
   "test": "CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
   "err": {
-   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-11-29T02:30:37.700Z\",\"path\":\"/coins/92f4YuXA",
+   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-11-29T04:22:21.196Z\",\"path\":\"/coins/8s11PkgQ",
    "public.api.bsky.app": "HTTP 403 <html><head><title>403 Forbidden</title><link href='//fonts.bunny.net/css?family"
   },
   "via": "function",
@@ -68,8 +68,36 @@
  "tourRunning": 0,
  "days": [],
  "shadows": 8,
- "scanned": 204823,
+ "scanned": 205627,
  "log": [
+  [
+   1795939106289,
+   "INFO",
+   "–",
+   "Social-Quellen: CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
+   ""
+  ],
+  [
+   1795939076717,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1795939067187,
+   "INFO",
+   "–",
+   "Scan: 134 frische Coins · 1 mit Kaufsignal · aussortiert: 68× zu alt · 28× Liquidität zu dünn · 10× zu wenig Liquidität · 10× Pump.fun-Startphase · 7× zu wenig Volumen · 2× zu jung · 1× Entwickler hat 3013 Coins erstellt",
+   ""
+  ],
+  [
+   1795939066547,
+   "INFO",
+   "–",
+   "Bot gestartet (Testmodus, v15)",
+   ""
+  ],
   [
    1795920598777,
    "INFO",
@@ -215,34 +243,6 @@
    "INFO",
    "–",
    "Scan: 132 frische Coins · 1 mit Kaufsignal · aussortiert: 72× zu alt · 21× Liquidität zu dünn · 13× zu wenig Liquidität · 9× zu wenig Volumen · 5× Pump.fun-Startphase · 2× Fake-Handel · 1× zu wenig Netto-Käufer · 1× Date",
-   ""
-  ],
-  [
-   1795917379744,
-   "FILTER",
-   "SPCX",
-   "Kaufdruck 89%, Trending bei Jupiter, echter Handel (Score 95, 15 echte Käufer) – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefah",
-   ""
-  ],
-  [
-   1795917278819,
-   "INFO",
-   "–",
-   "Marktlage wechselt: heiß → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1795917258515,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → heiß (normaler Betrieb)",
-   ""
-  ],
-  [
-   1795917228524,
-   "INFO",
-   "–",
-   "Scan: 136 frische Coins · 0 mit Kaufsignal · aussortiert: 65× zu alt · 30× Liquidität zu dünn · 14× zu wenig Liquidität · 8× zu wenig Volumen · 5× Pump.fun-Startphase · 2× Liquidität fällt · 2× nicht jagen · 2× keine Web",
    ""
   ]
  ]
