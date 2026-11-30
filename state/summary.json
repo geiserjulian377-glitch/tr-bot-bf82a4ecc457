@@ -1,5 +1,5 @@
 {
- "updated": 1796017925636,
+ "updated": 1796018469772,
  "version": "v15 · test",
  "startBal": 20,
  "since": 1795904978156,
@@ -12,10 +12,10 @@
  "open": [],
  "last": [],
  "brain": {
-  "n": 2086,
+  "n": 2088,
   "acc": 71
  },
- "lage": "normal",
+ "lage": "kalt",
  "tune": null,
  "minProb": 58,
  "rt": {
@@ -28,26 +28,26 @@
  "social": {
   "test": "CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
   "err": {
-   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-11-29T13:01:42.683Z\",\"path\":\"/coins/MkjKUZCm",
+   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-11-30T05:21:26.259Z\",\"path\":\"/coins/F1oKTHQR",
    "public.api.bsky.app": "HTTP 403 <html><head><title>403 Forbidden</title><link href='//fonts.bunny.net/css?family"
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 10,
-   "api.bsky.app": 19,
-   "a.4cdn.org": 10
+   "api.coingecko.com": 11,
+   "api.bsky.app": 23,
+   "a.4cdn.org": 11
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 8,
+   "frontend-api-v3.pump.fun": 9,
    "public.api.bsky.app": 1
   },
   "last": "BOPZOP: kaum Erwähnungen"
  },
  "tour": {
   "A": {
-   "n": 54,
-   "w": 19,
-   "sum": -124.14274103395003
+   "n": 55,
+   "w": 20,
+   "sum": -89.97345046057782
   },
   "B": {
    "n": 7,
@@ -65,11 +65,88 @@
    "sum": -94.36934726388766
   }
  },
- "tourRunning": 0,
+ "tourRunning": 1,
  "days": [],
- "shadows": 3,
- "scanned": 1212249,
+ "shadows": 5,
+ "scanned": 1219235,
  "log": [
+  [
+   1796018466745,
+   "INFO",
+   "–",
+   "Bot gestoppt",
+   ""
+  ],
+  [
+   1796018422655,
+   "FILTER",
+   "SPCX",
+   "24 Netto-Käufer, Kaufvol. 1.9× Verkauf – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Fr",
+   ""
+  ],
+  [
+   1796018382432,
+   "FILTER",
+   "BIRB",
+   "Kaufdruck 65%, Trending bei Jupiter – aber (hart): Top-10-Halter 88%",
+   ""
+  ],
+  [
+   1796018301464,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1796018281405,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1796018221405,
+   "INFO",
+   "NPC",
+   "Turnier: Strategie A (Momentum) wäre +34.2% gewesen",
+   ""
+  ],
+  [
+   1796018221405,
+   "INFO",
+   "NPC",
+   "Schatten-Trade ausgewertet: wäre +34.2% gewesen (aussortiert wegen zu wild: 31.0% Schwankung je Minute, Setup „buyers“, Gehirn schätzte 27%) – Gehirn lernt daraus",
+   ""
+  ],
+  [
+   1796018171598,
+   "INFO",
+   "–",
+   "Scan: 129 frische Coins · 1 mit Kaufsignal · aussortiert: 64× zu alt · 24× Liquidität zu dünn · 14× zu wenig Liquidität · 12× Pump.fun-Startphase · 3× zu wenig Volumen · 3× keine Website/Socials · 1× nicht jagen · 1× Ent",
+   ""
+  ],
+  [
+   1796018052231,
+   "FILTER",
+   "pippin",
+   " – aber (hart): Top-10-Halter 61%",
+   ""
+  ],
+  [
+   1796017981410,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1796017941450,
+   "INFO",
+   "pippin",
+   "Schatten-Trade ausgewertet: wäre −3.0% gewesen (aussortiert wegen hart: Top-10-Halter 61%, Setup „spike“, Gehirn schätzte 17%) – Gehirn lernt daraus",
+   ""
+  ],
   [
    1796017871455,
    "INFO",
@@ -166,83 +243,6 @@
    "INFO",
    "–",
    "Scan: 126 frische Coins · 0 mit Kaufsignal · aussortiert: 65× zu alt · 23× Liquidität zu dünn · 12× zu wenig Liquidität · 10× Pump.fun-Startphase · 5× zu wenig Volumen · 4× keine Website/Socials · 1× zu jung · 1× Fake-Ha",
-   ""
-  ],
-  [
-   1796016612200,
-   "FILTER",
-   "SPCX",
-   " – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled",
-   ""
-  ],
-  [
-   1796016341875,
-   "INFO",
-   "–",
-   "Scan: 132 frische Coins · 0 mit Kaufsignal · aussortiert: 65× zu alt · 28× Liquidität zu dünn · 14× zu wenig Liquidität · 12× Pump.fun-Startphase · 5× keine Website/Socials · 2× zu wenig Volumen · 1× zu jung · 1× zu weni",
-   ""
-  ],
-  [
-   1796016332227,
-   "FILTER",
-   "BIRB",
-   " – aber (hart): Top-10-Halter 88%",
-   ""
-  ],
-  [
-   1796016132429,
-   "FILTER",
-   "pippin",
-   "Volumen-Spike 2.9×, Trending bei Jupiter – aber (hart): Top-10-Halter 61%",
-   ""
-  ],
-  [
-   1796016031483,
-   "INFO",
-   "–",
-   "Scan: 132 frische Coins · 0 mit Kaufsignal · aussortiert: 65× zu alt · 26× Liquidität zu dünn · 12× zu wenig Liquidität · 11× Pump.fun-Startphase · 5× keine Website/Socials · 5× zu wenig Volumen · 2× zu jung · 2× zu weni",
-   ""
-  ],
-  [
-   1796015731419,
-   "INFO",
-   "–",
-   "Scan: 135 frische Coins · 1 mit Kaufsignal · aussortiert: 67× zu alt · 26× Liquidität zu dünn · 11× zu wenig Liquidität · 11× Pump.fun-Startphase · 7× zu wenig Volumen · 5× keine Website/Socials · 3× zu jung · 1× nicht j",
-   ""
-  ],
-  [
-   1796015572686,
-   "FILTER",
-   "BIRB",
-   " – aber (hart): Top-10-Halter 88%",
-   ""
-  ],
-  [
-   1796015431405,
-   "INFO",
-   "–",
-   "Scan: 129 frische Coins · 2 mit Kaufsignal · aussortiert: 59× zu alt · 30× Liquidität zu dünn · 11× Pump.fun-Startphase · 10× zu wenig Liquidität · 5× keine Website/Socials · 4× zu jung · 4× zu wenig Volumen · 1× Liquidi",
-   ""
-  ],
-  [
-   1796015403448,
-   "FILTER",
-   "SPCX",
-   " – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled",
-   ""
-  ],
-  [
-   1796015261418,
-   "INFO",
-   "Bully",
-   "Turnier: Strategie A (Momentum) wäre +3.0% gewesen",
-   ""
-  ],
-  [
-   1796015121416,
-   "INFO",
-   "–",
-   "Scan: 124 frische Coins · 1 mit Kaufsignal · aussortiert: 52× zu alt · 29× Liquidität zu dünn · 12× Pump.fun-Startphase · 12× zu wenig Liquidität · 6× keine Website/Socials · 6× zu wenig Volumen · 2× zu jung · 1× Entwick",
    ""
   ]
  ]
