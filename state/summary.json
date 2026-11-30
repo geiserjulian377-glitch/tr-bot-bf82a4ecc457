@@ -1,5 +1,5 @@
 {
- "updated": 1796080014665,
+ "updated": 1796080101317,
  "version": "v15 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -28,20 +28,20 @@
  "social": {
   "test": "CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
   "err": {
-   "frontend-api-v3.pump.fun": "HTTP 403 {\n  \"error\": \"access_denied\",\n  \"rule_id\": \"0.07\",\n  \"host\": \"pump.fun\",\n  \"mess",
+   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-11-30T22:54:38.957Z\",\"path\":\"/coins/7H7JvvgJ",
    "public.api.bsky.app": "HTTP 403 <html><head><title>403 Forbidden</title><link href='//fonts.bunny.net/css?family"
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 6,
-   "api.bsky.app": 11,
-   "a.4cdn.org": 6
+   "api.coingecko.com": 1,
+   "api.bsky.app": 1,
+   "a.4cdn.org": 1
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 6,
+   "frontend-api-v3.pump.fun": 1,
    "public.api.bsky.app": 1
   },
-  "last": "geeg: 1 Bluesky-Beiträge/Std. (1 Leute)"
+  "last": ""
  },
  "tour": {
   "A": {
@@ -68,8 +68,36 @@
  "tourRunning": 0,
  "days": [],
  "shadows": 5,
- "scanned": 491091,
+ "scanned": 491805,
  "log": [
+  [
+   1796080083765,
+   "FILTER",
+   "SPCX",
+   "Volumen-Spike 3.1×, Kaufdruck 87%, Trending bei Jupiter, 22 Netto-Käufer, Kaufvol. 1.5× Verkauf – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority sti",
+   ""
+  ],
+  [
+   1796080082667,
+   "INFO",
+   "–",
+   "Scan: 119 frische Coins · 1 mit Kaufsignal · aussortiert: 54× zu alt · 27× Liquidität zu dünn · 14× Pump.fun-Startphase · 7× keine Website/Socials · 4× zu wenig Liquidität · 3× zu jung · 3× zu wenig Volumen · 2× nicht ja",
+   ""
+  ],
+  [
+   1796080080527,
+   "INFO",
+   "–",
+   "Social-Quellen: CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
+   ""
+  ],
+  [
+   1796080041216,
+   "INFO",
+   "–",
+   "Bot gestartet (Testmodus, v15)",
+   ""
+  ],
   [
    1796080011641,
    "INFO",
@@ -215,34 +243,6 @@
    "INFO",
    "–",
    "Scan: 128 frische Coins · 1 mit Kaufsignal · aussortiert: 61× zu alt · 30× Liquidität zu dünn · 11× Pump.fun-Startphase · 7× zu wenig Liquidität · 6× keine Website/Socials · 4× zu jung · 4× zu wenig Volumen · 1× Liquidit",
-   ""
-  ],
-  [
-   1796077556321,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → heiß (normaler Betrieb)",
-   ""
-  ],
-  [
-   1796077456232,
-   "INFO",
-   "–",
-   "Marktlage wechselt: heiß → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1796077438513,
-   "FILTER",
-   "SPCX",
-   "Trending bei Jupiter, 60 Netto-Käufer, Kaufvol. 2.1× Verkauf – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Contr",
-   ""
-  ],
-  [
-   1796077408367,
-   "FILTER",
-   "swarms",
-   "Kaufdruck 97%, Trending bei Jupiter – aber (hart): größter Halter besitzt 33%",
    ""
   ]
  ]
