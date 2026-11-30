@@ -1,5 +1,5 @@
 {
- "updated": 1796043972006,
+ "updated": 1796045173778,
  "version": "v15 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -12,7 +12,7 @@
  "open": [],
  "last": [],
  "brain": {
-  "n": 2299,
+  "n": 2302,
   "acc": 72
  },
  "lage": "normal",
@@ -28,26 +28,26 @@
  "social": {
   "test": "CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
   "err": {
-   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-11-29T13:01:44.242Z\",\"path\":\"/coins/MkjKUZCm",
+   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-11-30T13:01:52.433Z\",\"path\":\"/coins/MkjKUZCm",
    "public.api.bsky.app": "HTTP 403 <html><head><title>403 Forbidden</title><link href='//fonts.bunny.net/css?family"
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 8,
-   "api.bsky.app": 23,
-   "a.4cdn.org": 10
+   "api.coingecko.com": 9,
+   "api.bsky.app": 29,
+   "a.4cdn.org": 13
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 9,
+   "frontend-api-v3.pump.fun": 11,
    "public.api.bsky.app": 1
   },
-  "last": "FLOAT: 16 Bluesky-Beiträge/Std. (14 Leute)"
+  "last": "Bully: 24 Bluesky-Beiträge/Std. (22 Leute)"
  },
  "tour": {
   "A": {
-   "n": 65,
+   "n": 66,
    "w": 25,
-   "sum": -63.9903936824945
+   "sum": -71.85898305999308
   },
   "B": {
    "n": 7,
@@ -65,11 +65,102 @@
    "sum": -109.45045098877164
   }
  },
- "tourRunning": 1,
+ "tourRunning": 0,
  "days": [],
- "shadows": 4,
- "scanned": 45695,
+ "shadows": 7,
+ "scanned": 60811,
  "log": [
+  [
+   1796044927605,
+   "INFO",
+   "–",
+   "Scan: 133 frische Coins · 0 mit Kaufsignal · aussortiert: 66× zu alt · 32× Liquidität zu dünn · 11× Pump.fun-Startphase · 10× zu wenig Liquidität · 3× zu wenig Volumen · 3× keine Website/Socials · 2× zu jung · 2× Verkauf",
+   ""
+  ],
+  [
+   1796044828321,
+   "FILTER",
+   "swarms",
+   " – aber (hart): größter Halter besitzt 33%; Top-10-Halter 60%",
+   ""
+  ],
+  [
+   1796044737828,
+   "FILTER",
+   "arc",
+   "Kaufdruck 100%, Trending bei Jupiter – aber (hart): Top-10-Halter 63%",
+   ""
+  ],
+  [
+   1796044617055,
+   "INFO",
+   "–",
+   "Scan: 122 frische Coins · 0 mit Kaufsignal · aussortiert: 54× zu alt · 32× Liquidität zu dünn · 11× zu wenig Liquidität · 8× Pump.fun-Startphase · 5× zu wenig Volumen · 3× keine Website/Socials · 2× zu wenig Netto-Käufer",
+   ""
+  ],
+  [
+   1796044526557,
+   "FILTER",
+   "BIRB",
+   "Kaufdruck 67%, Trending bei Jupiter – aber (hart): Top-10-Halter 88%",
+   ""
+  ],
+  [
+   1796044496678,
+   "INFO",
+   "swarms",
+   "Schatten-Trade ausgewertet: wäre −2.5% gewesen (aussortiert wegen hart: größter Halter besitzt 33%, Setup „buyers“, Gehirn schätzte 23%) – Gehirn lernt daraus",
+   ""
+  ],
+  [
+   1796044438422,
+   "FILTER",
+   "SPCX",
+   "Kaufdruck 63%, Trending bei Jupiter – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freez",
+   ""
+  ],
+  [
+   1796044356548,
+   "INFO",
+   "FLOAT",
+   "Turnier: Strategie A (Momentum) wäre −7.9% gewesen",
+   ""
+  ],
+  [
+   1796044306690,
+   "INFO",
+   "–",
+   "Scan: 129 frische Coins · 0 mit Kaufsignal · aussortiert: 66× zu alt · 24× Liquidität zu dünn · 12× zu wenig Liquidität · 10× Pump.fun-Startphase · 6× zu wenig Volumen · 3× keine Website/Socials · 2× zu wenig Netto-Käufe",
+   ""
+  ],
+  [
+   1796044186556,
+   "INFO",
+   "Bully",
+   "Schatten-Trade ausgewertet: wäre +3.5% gewesen (aussortiert wegen Chart: unter der Trendlinie (EMA21), Setup „sonstige“, Gehirn schätzte 22%) – Gehirn lernt daraus",
+   ""
+  ],
+  [
+   1796044116593,
+   "FILTER",
+   "swarms",
+   "Kaufdruck 64%, Trending bei Jupiter, 11 Netto-Käufer, Kaufvol. 1.5× Verkauf – aber (hart): größter Halter besitzt 33%; Top-10-Halter 60%",
+   ""
+  ],
+  [
+   1796044116535,
+   "INFO",
+   "FLOAT",
+   "Schatten-Trade ausgewertet: wäre −7.9% gewesen (aussortiert wegen Chart: überdehnt (+10.5% über Trendlinie) – warte, Setup „spike“, Gehirn schätzte 23%) – Gehirn lernt daraus",
+   ""
+  ],
+  [
+   1796044006534,
+   "INFO",
+   "–",
+   "Scan: 123 frische Coins · 0 mit Kaufsignal · aussortiert: 61× zu alt · 27× Liquidität zu dünn · 12× zu wenig Liquidität · 8× Pump.fun-Startphase · 3× keine Website/Socials · 3× zu wenig Volumen · 1× zu jung · 1× nicht ja",
+   ""
+  ],
   [
    1796043967842,
    "FILTER",
@@ -152,97 +243,6 @@
    "FILTER",
    "PYUSD",
    "Volumen-Spike 4.8× – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Liquidität nur 0% gesperrt; nur 0 Halter",
-   ""
-  ],
-  [
-   1796042807210,
-   "FILTER",
-   "SPCX",
-   " – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled",
-   ""
-  ],
-  [
-   1796042806514,
-   "INFO",
-   "SPCX",
-   "Schatten-Trade ausgewertet: wäre −2.5% gewesen (aussortiert wegen hart: Mint-Recht offen (neue Coins druckbar), Setup „buyers“, Gehirn schätzte 7%) – Gehirn lernt daraus",
-   ""
-  ],
-  [
-   1796042776526,
-   "INFO",
-   "–",
-   "Scan: 117 frische Coins · 0 mit Kaufsignal · aussortiert: 57× zu alt · 26× Liquidität zu dünn · 10× zu wenig Liquidität · 8× Pump.fun-Startphase · 3× zu wenig Volumen · 3× keine Website/Socials · 2× zu wenig Netto-Käufer",
-   ""
-  ],
-  [
-   1796042776525,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1796042666602,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1796042637820,
-   "FILTER",
-   "arc",
-   " – aber (hart): Top-10-Halter 63%",
-   ""
-  ],
-  [
-   1796042466551,
-   "INFO",
-   "–",
-   "Scan: 129 frische Coins · 0 mit Kaufsignal · aussortiert: 65× zu alt · 28× Liquidität zu dünn · 10× zu wenig Liquidität · 7× Pump.fun-Startphase · 6× zu wenig Volumen · 3× Verkaufsdruck · 3× keine Website/Socials · 1× zu",
-   ""
-  ],
-  [
-   1796042366512,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1796042326536,
-   "INFO",
-   "VINE",
-   "Schatten-Trade ausgewertet: wäre −2.1% gewesen (aussortiert wegen Insider-Netzwerk erkannt, Setup „sonstige“, Gehirn schätzte 0%) – Gehirn lernt daraus",
-   ""
-  ],
-  [
-   1796042307030,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1796042296518,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1796042287320,
-   "FILTER",
-   "swarms",
-   " – aber (hart): größter Halter besitzt 33%; Top-10-Halter 60%",
-   ""
-  ],
-  [
-   1796042197725,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
    ""
   ]
  ]
