@@ -1,5 +1,5 @@
 {
- "updated": 1796161972167,
+ "updated": 1796163173558,
  "version": "v15 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -12,10 +12,10 @@
  "open": [],
  "last": [],
  "brain": {
-  "n": 3052,
+  "n": 3053,
   "acc": 71
  },
- "lage": "kalt",
+ "lage": "normal",
  "tune": null,
  "minProb": 58,
  "rt": {
@@ -33,21 +33,21 @@
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 8,
-   "api.bsky.app": 27,
-   "a.4cdn.org": 8
+   "api.coingecko.com": 10,
+   "api.bsky.app": 39,
+   "a.4cdn.org": 12
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 14,
+   "frontend-api-v3.pump.fun": 20,
    "public.api.bsky.app": 1
   },
   "last": "WEIRDCORE: 1 Bluesky-Beiträge/Std. (1 Leute)"
  },
  "tour": {
   "A": {
-   "n": 131,
+   "n": 132,
    "w": 42,
-   "sum": -338.9275656817106
+   "sum": -342.76975481745563
   },
   "B": {
    "n": 8,
@@ -65,11 +65,95 @@
    "sum": -133.4071753166375
   }
  },
- "tourRunning": 1,
+ "tourRunning": 2,
  "days": [],
- "shadows": 7,
- "scanned": 1544805,
+ "shadows": 8,
+ "scanned": 1560532,
  "log": [
+  [
+   1796163122597,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1796163082414,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1796163069758,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1796162969753,
+   "INFO",
+   "–",
+   "Scan: 131 frische Coins · 0 mit Kaufsignal · aussortiert: 59× zu alt · 27× Liquidität zu dünn · 13× zu wenig Liquidität · 10× zu wenig Volumen · 8× Pump.fun-Startphase · 4× keine Website/Socials · 3× zu jung · 3× nicht j",
+   ""
+  ],
+  [
+   1796162859859,
+   "INFO",
+   "VINE",
+   "Turnier: Strategie A (Momentum) wäre −3.8% gewesen",
+   ""
+  ],
+  [
+   1796162820946,
+   "FILTER",
+   "CASH",
+   "echter Handel (Score 97, 17 echte Käufer) – aber (hart): Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled; größter Halter besitzt 62%; Top-10-Halter 79%",
+   ""
+  ],
+  [
+   1796162662466,
+   "INFO",
+   "–",
+   "Scan: 136 frische Coins · 0 mit Kaufsignal · aussortiert: 65× zu alt · 27× Liquidität zu dünn · 12× zu wenig Liquidität · 9× zu wenig Volumen · 7× Pump.fun-Startphase · 5× keine Website/Socials · 3× nicht jagen · 2× zu j",
+   ""
+  ],
+  [
+   1796162551047,
+   "FILTER",
+   "SPCX",
+   " – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled",
+   ""
+  ],
+  [
+   1796162479743,
+   "INFO",
+   "VINE",
+   "Schatten-Trade ausgewertet: wäre −1.9% gewesen (aussortiert wegen Insider-Netzwerk erkannt, Setup „spike“, Gehirn schätzte 16%) – Gehirn lernt daraus",
+   ""
+  ],
+  [
+   1796162352042,
+   "INFO",
+   "–",
+   "Scan: 127 frische Coins · 0 mit Kaufsignal · aussortiert: 56× zu alt · 29× Liquidität zu dünn · 11× zu wenig Liquidität · 8× zu wenig Volumen · 7× Pump.fun-Startphase · 4× keine Website/Socials · 3× zu jung · 2× Fake-Han",
+   ""
+  ],
+  [
+   1796162213422,
+   "FILTER",
+   "CASH",
+   "echter Handel (Score 97, 17 echte Käufer) – aber (hart): Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled; größter Halter besitzt 62%; Top-10-Halter 79%",
+   ""
+  ],
+  [
+   1796162039928,
+   "INFO",
+   "–",
+   "Scan: 129 frische Coins · 0 mit Kaufsignal · aussortiert: 59× zu alt · 29× Liquidität zu dünn · 12× zu wenig Liquidität · 7× Pump.fun-Startphase · 5× zu wenig Volumen · 4× zu jung · 4× keine Website/Socials · 2× nicht ja",
+   ""
+  ],
   [
    1796161950904,
    "FILTER",
@@ -159,90 +243,6 @@
    "FILTER",
    "SPCX",
    " – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled",
-   ""
-  ],
-  [
-   1796160680465,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1796160520204,
-   "INFO",
-   "–",
-   "Scan: 124 frische Coins · 1 mit Kaufsignal · aussortiert: 59× zu alt · 25× Liquidität zu dünn · 14× zu wenig Liquidität · 7× Pump.fun-Startphase · 6× keine Website/Socials · 6× zu wenig Volumen · 2× nicht jagen · 1× Fake",
-   ""
-  ],
-  [
-   1796160509731,
-   "INFO",
-   "FI",
-   "Schatten-Trade ausgewertet: wäre +8.7% gewesen (aussortiert wegen Chart: unter der Trendlinie (EMA21), Setup „sonstige“, Gehirn schätzte 22%) – Gehirn lernt daraus",
-   ""
-  ],
-  [
-   1796160399946,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1796160379681,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1796160282328,
-   "FILTER",
-   "pippin",
-   "Trending bei Jupiter – aber (hart): größter Halter besitzt 32%; Top-10-Halter 61%",
-   ""
-  ],
-  [
-   1796160280928,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1796160230763,
-   "FILTER",
-   "CASH",
-   "echter Handel (Score 97, 23 echte Käufer) – aber (hart): Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled; größter Halter besitzt 62%; Top-10-Halter 79%",
-   ""
-  ],
-  [
-   1796160215925,
-   "INFO",
-   "–",
-   "Scan: 125 frische Coins · 0 mit Kaufsignal · aussortiert: 58× zu alt · 29× Liquidität zu dünn · 15× zu wenig Liquidität · 7× Pump.fun-Startphase · 5× keine Website/Socials · 4× zu wenig Volumen · 1× zu jung · 1× Fake-Han",
-   ""
-  ],
-  [
-   1796160073768,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1796160059748,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1796160019767,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
    ""
   ]
  ]
