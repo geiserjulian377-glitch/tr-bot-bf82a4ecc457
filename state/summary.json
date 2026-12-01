@@ -1,5 +1,5 @@
 {
- "updated": 1796115587710,
+ "updated": 1796116789270,
  "version": "v15 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -28,26 +28,26 @@
  "social": {
   "test": "CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
   "err": {
-   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-01T04:24:38.904Z\",\"path\":\"/coins/74SBV4zD",
+   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-01T05:48:26.376Z\",\"path\":\"/coins/7zrK5g6g",
    "public.api.bsky.app": "HTTP 403 <html><head><title>403 Forbidden</title><link href='//fonts.bunny.net/css?family"
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 5,
-   "api.bsky.app": 27,
-   "a.4cdn.org": 6
+   "api.coingecko.com": 8,
+   "api.bsky.app": 41,
+   "a.4cdn.org": 9
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 14,
+   "frontend-api-v3.pump.fun": 21,
    "public.api.bsky.app": 1
   },
-  "last": "swarms: 5 Bluesky-Beiträge/Std. (5 Leute)"
+  "last": "xoxa: kaum Erwähnungen"
  },
  "tour": {
   "A": {
-   "n": 92,
+   "n": 93,
    "w": 31,
-   "sum": -180.35294141409423
+   "sum": -202.38159638485448
   },
   "B": {
    "n": 8,
@@ -65,11 +65,74 @@
    "sum": -112.4645772885434
   }
  },
- "tourRunning": 2,
+ "tourRunning": 1,
  "days": [],
  "shadows": 10,
- "scanned": 951501,
+ "scanned": 967151,
  "log": [
+  [
+   1796116777291,
+   "INFO",
+   "–",
+   "Scan: 132 frische Coins · 0 mit Kaufsignal · aussortiert: 64× zu alt · 28× Liquidität zu dünn · 11× Pump.fun-Startphase · 8× zu wenig Liquidität · 7× zu wenig Volumen · 6× keine Website/Socials · 1× zu jung · 1× Fake-Han",
+   ""
+  ],
+  [
+   1796116499246,
+   "FILTER",
+   "pippin",
+   " – aber (hart): größter Halter besitzt 32%; Top-10-Halter 61%",
+   ""
+  ],
+  [
+   1796116476831,
+   "INFO",
+   "–",
+   "Scan: 130 frische Coins · 1 mit Kaufsignal · aussortiert: 61× zu alt · 27× Liquidität zu dünn · 12× Pump.fun-Startphase · 10× zu wenig Volumen · 8× zu wenig Liquidität · 5× keine Website/Socials · 1× zu jung · 1× nicht j",
+   ""
+  ],
+  [
+   1796116206753,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1796116176745,
+   "INFO",
+   "–",
+   "Scan: 122 frische Coins · 1 mit Kaufsignal · aussortiert: 56× zu alt · 27× Liquidität zu dünn · 12× Pump.fun-Startphase · 8× zu wenig Liquidität · 8× zu wenig Volumen · 4× keine Website/Socials · 1× zu jung · 1× Fake-Han",
+   ""
+  ],
+  [
+   1796116166791,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1796115868900,
+   "INFO",
+   "–",
+   "Scan: 129 frische Coins · 0 mit Kaufsignal · aussortiert: 57× zu alt · 28× Liquidität zu dünn · 13× Pump.fun-Startphase · 12× zu wenig Volumen · 8× zu wenig Liquidität · 4× keine Website/Socials · 3× Verkaufsdruck · 1× n",
+   ""
+  ],
+  [
+   1796115820866,
+   "FILTER",
+   "pippin",
+   " – aber (hart): größter Halter besitzt 32%; Top-10-Halter 71%",
+   ""
+  ],
+  [
+   1796115727295,
+   "INFO",
+   "xoxa",
+   "Turnier: Strategie A (Momentum) wäre −22.0% gewesen",
+   ""
+  ],
   [
    1796115557276,
    "INFO",
@@ -180,69 +243,6 @@
    "INFO",
    "–",
    "Scan: 133 frische Coins · 1 mit Kaufsignal · aussortiert: 65× zu alt · 24× Liquidität zu dünn · 15× Pump.fun-Startphase · 10× zu wenig Liquidität · 6× keine Website/Socials · 4× zu wenig Volumen · 1× Fake-Handel · 1× nic",
-   ""
-  ],
-  [
-   1796114577363,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1796114437305,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1796114365729,
-   "INFO",
-   "–",
-   "Social-Quellen: CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
-   ""
-  ],
-  [
-   1796114333638,
-   "FILTER",
-   "ACT",
-   "Kaufdruck 96%, Trending bei Jupiter – aber (hart): größter Halter besitzt 41%; Top-10-Halter 74%",
-   ""
-  ],
-  [
-   1796114328289,
-   "INFO",
-   "–",
-   "Scan: 140 frische Coins · 4 mit Kaufsignal · aussortiert: 60× zu alt · 31× Liquidität zu dünn · 15× Pump.fun-Startphase · 11× zu wenig Liquidität · 6× zu wenig Volumen · 6× keine Website/Socials · 2× zu jung · 1× Fake-Ha",
-   ""
-  ],
-  [
-   1796114328288,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1796114326396,
-   "INFO",
-   "–",
-   "Bot gestartet (Testmodus, v15)",
-   ""
-  ],
-  [
-   1796114322020,
-   "INFO",
-   "–",
-   "Bot gestoppt",
-   ""
-  ],
-  [
-   1796114295359,
-   "INFO",
-   "MUUNGKEY",
-   "Turnier: Strategie A (Momentum) wäre +34.9% gewesen",
    ""
   ]
  ]
