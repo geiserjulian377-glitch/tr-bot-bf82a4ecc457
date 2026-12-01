@@ -1,5 +1,5 @@
 {
- "updated": 1796119192005,
+ "updated": 1796119736401,
  "version": "v15 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -15,7 +15,7 @@
   "n": 2797,
   "acc": 71
  },
- "lage": "normal",
+ "lage": "kalt",
  "tune": null,
  "minProb": 58,
  "rt": {
@@ -28,20 +28,20 @@
  "social": {
   "test": "CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
   "err": {
-   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-01T04:24:38.904Z\",\"path\":\"/coins/74SBV4zD",
+   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-01T06:07:00.204Z\",\"path\":\"/coins/9MXb2p3F",
    "public.api.bsky.app": "HTTP 403 <html><head><title>403 Forbidden</title><link href='//fonts.bunny.net/css?family"
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 16,
-   "api.bsky.app": 77,
-   "a.4cdn.org": 17
+   "api.coingecko.com": 17,
+   "api.bsky.app": 83,
+   "a.4cdn.org": 18
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 39,
+   "frontend-api-v3.pump.fun": 42,
    "public.api.bsky.app": 1
   },
-  "last": "swarms: 5 Bluesky-Beiträge/Std. (5 Leute)"
+  "last": "MUUNGKEY: kaum Erwähnungen"
  },
  "tour": {
   "A": {
@@ -68,8 +68,57 @@
  "tourRunning": 2,
  "days": [],
  "shadows": 10,
- "scanned": 999162,
+ "scanned": 1006318,
  "log": [
+  [
+   1796119733375,
+   "INFO",
+   "–",
+   "Bot gestoppt",
+   ""
+  ],
+  [
+   1796119676739,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1796119651425,
+   "FILTER",
+   "pippin",
+   "Trending bei Jupiter – aber (hart): größter Halter besitzt 32%; Top-10-Halter 61%",
+   ""
+  ],
+  [
+   1796119536742,
+   "INFO",
+   "–",
+   "Scan: 132 frische Coins · 2 mit Kaufsignal · aussortiert: 67× zu alt · 24× Liquidität zu dünn · 12× Pump.fun-Startphase · 10× zu wenig Liquidität · 5× keine Website/Socials · 4× zu wenig Volumen · 2× nicht jagen · 2× zu ",
+   ""
+  ],
+  [
+   1796119526875,
+   "FILTER",
+   "SPCX",
+   "Kaufdruck 96%, Trending bei Jupiter, 18 Netto-Käufer, Kaufvol. 2.2× Verkauf – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: ",
+   ""
+  ],
+  [
+   1796119300779,
+   "FILTER",
+   "ACT",
+   "Trending bei Jupiter – aber (hart): größter Halter besitzt 41%; Top-10-Halter 74%",
+   ""
+  ],
+  [
+   1796119228287,
+   "INFO",
+   "–",
+   "Scan: 139 frische Coins · 1 mit Kaufsignal · aussortiert: 71× zu alt · 25× Liquidität zu dünn · 12× Pump.fun-Startphase · 11× zu wenig Liquidität · 6× keine Website/Socials · 5× zu wenig Volumen · 2× Liquidität fällt · 1",
+   ""
+  ],
   [
    1796119048391,
    "FILTER",
@@ -194,55 +243,6 @@
    "INFO",
    "swarms",
    "Turnier: Strategie A (Momentum) wäre −5.2% gewesen",
-   ""
-  ],
-  [
-   1796117030925,
-   "FILTER",
-   "ACT",
-   "Volumen-Spike 7.6×, Trending bei Jupiter – aber (hart): größter Halter besitzt 41%; Top-10-Halter 74%",
-   ""
-  ],
-  [
-   1796116777291,
-   "INFO",
-   "–",
-   "Scan: 132 frische Coins · 0 mit Kaufsignal · aussortiert: 64× zu alt · 28× Liquidität zu dünn · 11× Pump.fun-Startphase · 8× zu wenig Liquidität · 7× zu wenig Volumen · 6× keine Website/Socials · 1× zu jung · 1× Fake-Han",
-   ""
-  ],
-  [
-   1796116499246,
-   "FILTER",
-   "pippin",
-   " – aber (hart): größter Halter besitzt 32%; Top-10-Halter 61%",
-   ""
-  ],
-  [
-   1796116476831,
-   "INFO",
-   "–",
-   "Scan: 130 frische Coins · 1 mit Kaufsignal · aussortiert: 61× zu alt · 27× Liquidität zu dünn · 12× Pump.fun-Startphase · 10× zu wenig Volumen · 8× zu wenig Liquidität · 5× keine Website/Socials · 1× zu jung · 1× nicht j",
-   ""
-  ],
-  [
-   1796116206753,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1796116176745,
-   "INFO",
-   "–",
-   "Scan: 122 frische Coins · 1 mit Kaufsignal · aussortiert: 56× zu alt · 27× Liquidität zu dünn · 12× Pump.fun-Startphase · 8× zu wenig Liquidität · 8× zu wenig Volumen · 4× keine Website/Socials · 1× zu jung · 1× Fake-Han",
-   ""
-  ],
-  [
-   1796116166791,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
    ""
   ]
  ]
