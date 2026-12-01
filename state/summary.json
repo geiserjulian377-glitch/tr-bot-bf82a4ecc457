@@ -1,5 +1,5 @@
 {
- "updated": 1796095725032,
+ "updated": 1796096926108,
  "version": "v15 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -12,7 +12,7 @@
  "open": [],
  "last": [],
  "brain": {
-  "n": 2629,
+  "n": 2630,
   "acc": 71
  },
  "lage": "normal",
@@ -28,26 +28,26 @@
  "social": {
   "test": "CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
   "err": {
-   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-11-30T23:03:58.248Z\",\"path\":\"/coins/4NgxkTkp",
+   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-01T03:01:39.023Z\",\"path\":\"/coins/G3CvZq9P",
    "public.api.bsky.app": "HTTP 403 <html><head><title>403 Forbidden</title><link href='//fonts.bunny.net/css?family"
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 1,
-   "api.bsky.app": 1,
-   "a.4cdn.org": 1
+   "api.coingecko.com": 3,
+   "api.bsky.app": 5,
+   "a.4cdn.org": 3
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 1,
+   "frontend-api-v3.pump.fun": 3,
    "public.api.bsky.app": 1
   },
-  "last": ""
+  "last": "jack: 50 Bluesky-Beiträge/Std. (37 Leute)"
  },
  "tour": {
   "A": {
-   "n": 79,
-   "w": 27,
-   "sum": -163.75811487015133
+   "n": 80,
+   "w": 28,
+   "sum": -130.38488066940783
   },
   "B": {
    "n": 7,
@@ -67,9 +67,93 @@
  },
  "tourRunning": 0,
  "days": [],
- "shadows": 9,
- "scanned": 692116,
+ "shadows": 8,
+ "scanned": 707873,
  "log": [
+  [
+   1796096904589,
+   "INFO",
+   "–",
+   "Scan: 125 frische Coins · 0 mit Kaufsignal · aussortiert: 50× zu alt · 32× Liquidität zu dünn · 13× Pump.fun-Startphase · 9× zu wenig Liquidität · 6× keine Website/Socials · 6× zu wenig Volumen · 2× Fake-Handel · 2× zu j",
+   ""
+  ],
+  [
+   1796096636055,
+   "FILTER",
+   "ACT",
+   "Trending bei Jupiter – aber (hart): größter Halter besitzt 41%; Top-10-Halter 73%",
+   ""
+  ],
+  [
+   1796096635432,
+   "FILTER",
+   "BIRB",
+   "Kaufdruck 69%, Trending bei Jupiter – aber (hart): Top-10-Halter 88%",
+   ""
+  ],
+  [
+   1796096614743,
+   "FILTER",
+   "swarms",
+   "Trending bei Jupiter – aber (hart): größter Halter besitzt 33%; Top-10-Halter 60%",
+   ""
+  ],
+  [
+   1796096594438,
+   "INFO",
+   "–",
+   "Scan: 131 frische Coins · 1 mit Kaufsignal · aussortiert: 59× zu alt · 28× Liquidität zu dünn · 12× Pump.fun-Startphase · 10× zu wenig Liquidität · 7× zu wenig Volumen · 6× keine Website/Socials · 2× nicht jagen · 1× Fak",
+   ""
+  ],
+  [
+   1796096425263,
+   "FILTER",
+   "SPCX",
+   " – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled",
+   ""
+  ],
+  [
+   1796096294172,
+   "INFO",
+   "jack",
+   "Turnier: Strategie A (Momentum) wäre +33.4% gewesen",
+   ""
+  ],
+  [
+   1796096294169,
+   "INFO",
+   "jack",
+   "Schatten-Trade ausgewertet: wäre +33.4% gewesen (aussortiert wegen zu wild: 21.9% Schwankung je Minute, Setup „pullback“, Gehirn schätzte 26%) – Gehirn lernt daraus",
+   ""
+  ],
+  [
+   1796096285014,
+   "INFO",
+   "–",
+   "Scan: 132 frische Coins · 0 mit Kaufsignal · aussortiert: 60× zu alt · 29× Liquidität zu dünn · 12× Pump.fun-Startphase · 8× zu wenig Liquidität · 7× zu wenig Volumen · 7× keine Website/Socials · 2× zu jung · 2× Fake-Han",
+   ""
+  ],
+  [
+   1796096024501,
+   "FILTER",
+   "BIRB",
+   "Kaufdruck 60% – aber (hart): Top-10-Halter 88%",
+   ""
+  ],
+  [
+   1796096009019,
+   "FILTER",
+   "swarms",
+   " – aber (hart): größter Halter besitzt 33%; Top-10-Halter 60%",
+   ""
+  ],
+  [
+   1796095976741,
+   "INFO",
+   "–",
+   "Scan: 139 frische Coins · 1 mit Kaufsignal · aussortiert: 65× zu alt · 29× Liquidität zu dünn · 12× Pump.fun-Startphase · 8× zu wenig Liquidität · 7× keine Website/Socials · 6× zu wenig Volumen · 2× zu jung · 2× Fake-Han",
+   ""
+  ],
   [
    1796095674164,
    "INFO",
@@ -159,90 +243,6 @@
    "FILTER",
    "BIRB",
    " – aber (hart): Top-10-Halter 88%",
-   ""
-  ],
-  [
-   1796094635157,
-   "FILTER",
-   "swarms",
-   " – aber (hart): größter Halter besitzt 33%; Top-10-Halter 60%",
-   ""
-  ],
-  [
-   1796094536442,
-   "FILTER",
-   "pippin",
-   "Trending bei Jupiter – aber (hart): Top-10-Halter 61%",
-   ""
-  ],
-  [
-   1796094503542,
-   "INFO",
-   "–",
-   "Social-Quellen: CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
-   ""
-  ],
-  [
-   1796094467390,
-   "FILTER",
-   "SPCX",
-   "Kaufdruck 71%, 40 Netto-Käufer, Kaufvol. 1.2× Verkauf – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enab",
-   ""
-  ],
-  [
-   1796094463903,
-   "INFO",
-   "–",
-   "Bot gestartet (Testmodus, v15)",
-   ""
-  ],
-  [
-   1796094459650,
-   "INFO",
-   "–",
-   "Bot gestoppt",
-   ""
-  ],
-  [
-   1796094444335,
-   "INFO",
-   "–",
-   "Scan: 125 frische Coins · 1 mit Kaufsignal · aussortiert: 49× zu alt · 33× Liquidität zu dünn · 12× Pump.fun-Startphase · 10× zu wenig Liquidität · 7× zu wenig Volumen · 6× keine Website/Socials · 2× zu jung · 2× nicht j",
-   ""
-  ],
-  [
-   1796094254286,
-   "FILTER",
-   "SPCX",
-   " – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled",
-   ""
-  ],
-  [
-   1796094142660,
-   "INFO",
-   "–",
-   "Scan: 133 frische Coins · 1 mit Kaufsignal · aussortiert: 59× zu alt · 32× Liquidität zu dünn · 12× Pump.fun-Startphase · 10× zu wenig Liquidität · 6× zu wenig Volumen · 6× keine Website/Socials · 2× Liquidität fällt · 1",
-   ""
-  ],
-  [
-   1796094046229,
-   "FILTER",
-   "ACT",
-   " – aber (hart): größter Halter besitzt 41%; Top-10-Halter 73%",
-   ""
-  ],
-  [
-   1796093974559,
-   "FILTER",
-   "swarms",
-   "Trending bei Jupiter – aber (hart): größter Halter besitzt 33%",
-   ""
-  ],
-  [
-   1796093835940,
-   "INFO",
-   "–",
-   "Scan: 134 frische Coins · 1 mit Kaufsignal · aussortiert: 62× zu alt · 33× Liquidität zu dünn · 12× Pump.fun-Startphase · 8× zu wenig Volumen · 7× zu wenig Liquidität · 5× keine Website/Socials · 2× Liquidität fällt · 1×",
    ""
   ]
  ]
