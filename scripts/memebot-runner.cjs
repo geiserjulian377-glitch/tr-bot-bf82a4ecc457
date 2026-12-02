@@ -89,6 +89,7 @@ async function main() {
           rt: window.__memebot.rtInfo ? window.__memebot.rtInfo() : null,
           social: window.__memebot.socialInfo ? window.__memebot.socialInfo() : null,
           tour: S.tstats || {}, tourRunning: (S.tour || []).filter(x => !x.done).length,
+          sm: window.__memebot.smInfo ? window.__memebot.smInfo() : null,
           days: Object.entries(S.trades.reduce((m, t) => { const k = new Date(t.t1).toISOString().slice(0, 10); m[k] = m[k] || {n: 0, w: 0, pnl: 0}; m[k].n++; m[k].w += t.ret > 0 ? 1 : 0; m[k].pnl += t.got - t.cost; return m; }, {})).slice(-7),
           shadows: (S.shadow || []).filter(x => x.done).length, scanned: S.stats.scan,
           log: S.log.slice(-25).reverse().map(l => [l.t, l.type, l.sym, l.text.slice(0, 220), l.val])

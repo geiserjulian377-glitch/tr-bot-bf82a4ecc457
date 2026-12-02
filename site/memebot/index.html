@@ -92,7 +92,7 @@ a{color:var(--b)}
   <div class="head">
     <div class="logo" aria-hidden="true"></div>
     <div>
-      <div class="title"><b>Meme-Bot</b> Terminal<span class="ver">v16 · test</span></div>
+      <div class="title"><b>Meme-Bot</b> Terminal<span class="ver">v17 · test</span></div>
       <div class="status" id="status"><span class="dot"></span>gestoppt</div>
       <div class="chip" id="phase">bereit</div>
     </div>
@@ -567,17 +567,70 @@ async function socialSelftest() {
 }
 setTimeout(() => socialSelftest().catch(() => {}), 40000);   // nach dem ersten Scan (dann gibt es echte Coins zum Testen)
 
+// ---------------- SMART-MONEY-AGENT: findet selbst Wallets, die über mehrere Coins wiederholt mit Gewinn handeln
+// Datenquelle: GeckoTerminal-Trades (letzte 300 Trades je Pool, mit Wallet-Adresse). Kostenlos.
+const SMX = {seen: new Set(), trades: {}, rr: 0};
+function smState() { S.sm = S.sm || {w: {}, list: [], t: 0}; return S.sm; }
+function smIngest(mint, list) {
+  const M = smState();
+  for (const x of list) {
+    const a = x.attributes || x; if (!a.tx_hash || SMX.seen.has(a.tx_hash)) continue;
+    SMX.seen.add(a.tx_hash); if (SMX.seen.size > 40000) SMX.seen = new Set([...SMX.seen].slice(-20000));
+    const usdv = parseFloat(a.volume_in_usd || 0); if (!(usdv >= 20)) continue;   // Kleinst-Trades (Bots) ignorieren
+    const buy = a.kind === "buy" && a.to_token_address === mint, sell = a.kind === "sell" && a.from_token_address === mint;
+    if (!buy && !sell) continue;
+    const w = M.w[a.tx_from_address] = M.w[a.tx_from_address] || {t: {}, last: 0};
+    const r = w.t[mint] = w.t[mint] || [0, 0, 0, 0];   // [Kauf $, Kauf Menge, Verkauf $, Verkauf Menge]
+    if (buy) { r[0] += usdv; r[1] += parseFloat(a.to_token_amount || 0); } else { r[2] += usdv; r[3] += parseFloat(a.from_token_amount || 0); }
+    w.last = Date.now();
+  }
+}
+function smRank() {   // Smart-Money-Liste neu berechnen + Speicher klein halten
+  const M = smState(), out = [];
+  for (const [addr, w] of Object.entries(M.w)) {
+    const toks = Object.values(w.t);
+    if (toks.length <= 1 && Date.now() - w.last > 24 * 3600000) { delete M.w[addr]; continue; }
+    let closed = 0, wins = 0, pnl = 0, vol = 0;
+    for (const [bu, ba, su, sa] of toks) { vol += bu; if (bu > 0 && ba > 0 && sa > 0) { const real = su - bu * Math.min(1, sa / ba); closed++; pnl += real; if (real > 0) wins++; } }
+    if (closed >= 3 && wins / closed >= 0.6 && pnl >= 100 && vol / toks.length >= 30) out.push({a: addr, closed, wins, pnl: Math.round(pnl)});
+  }
+  const keys = Object.keys(M.w); if (keys.length > 2500) keys.sort((a, b) => M.w[a].last - M.w[b].last).slice(0, keys.length - 2500).forEach(k => delete M.w[k]);
+  M.list = out.sort((a, b) => b.pnl - a.pnl).slice(0, 60); M.t = Date.now();
+  agentNote.sm = `${Object.keys(M.w).length} Wallets beobachtet · ${M.list.length} Smart-Money`;
+}
+async function smTrades(pool, mint, maxAge = 60000) {
+  const c = SMX.trades[pool]; if (c && Date.now() - c.t < maxAge) return c.d;
+  const j = await getJSON(`https://api.geckoterminal.com/api/v2/networks/solana/pools/${pool}/trades`).catch(() => null);
+  const d = j?.data || []; SMX.trades[pool] = {t: Date.now(), d}; smIngest(mint, d); return d;
+}
+async function smPoll() {   // je Durchlauf ein aktiver Pool reihum → Wallet-Erfahrung wächst ständig
+  const pools = Object.values(lastPairs).sort((a, b) => (b.volume?.h1 || 0) - (a.volume?.h1 || 0)).slice(0, 40);
+  if (!pools.length) return; const p = pools[SMX.rr++ % pools.length];
+  await smTrades(p.pairAddress, p.baseToken.address, 120000);
+  if (Date.now() - (smState().t || 0) > 5 * 60000) smRank();
+}
+async function smSignal(p) {   // kaufen gerade Smart-Money-Wallets diesen Coin?
+  const M = smState(); if (!M.list.length) return {buys: 0, sells: 0, usd: 0, who: 0};
+  const set = new Set(M.list.map(x => x.a)), d = await smTrades(p.pairAddress, p.baseToken.address);
+  let buys = 0, sells = 0, usd = 0; const who = new Set();
+  for (const x of d) { const a = x.attributes || {}; if (!set.has(a.tx_from_address) || Date.now() - new Date(a.block_timestamp) > 10 * 60000) continue;
+    if (a.kind === "buy") { buys++; usd += parseFloat(a.volume_in_usd || 0); who.add(a.tx_from_address); } else sells++; }
+  return {buys, sells, usd, who: who.size};
+}
+
 // ---------------- STRATEGIE-TURNIER: vier Einstiegs-Strategien werden parallel (ohne Geld) getestet.
 // Testgeld wird nur mit einer Strategie eingesetzt, die nachweislich im Plus liegt.
 const STRATS = {
   A: {name: "Momentum", d: "starker Kaufdruck, kaufen in die Welle (alte Strategie)"},
   B: {name: "Beruhigung", d: "nach Anstieg: Kurs ruht nahe am Hoch, enge Spanne"},
   C: {name: "Dip-Kauf", d: "nach Pump 20–45 % zurückgefallen und fängt sich"},
-  D: {name: "Ruhiger Trend", d: "stetiger Anstieg ohne wilde Ausschläge"}
+  D: {name: "Ruhiger Trend", d: "stetiger Anstieg ohne wilde Ausschläge"},
+  E: {name: "Smart Money", d: "nachweislich erfolgreiche Wallets kaufen gerade"}
 };
-function strategies(p, ch, sig) {
+function strategies(p, ch, sig, sm) {
   const out = [], tx = p.txns?.m5 || {}, br = (tx.buys || 0) / Math.max((tx.buys || 0) + (tx.sells || 0), 1) * 100, h1 = p.priceChange?.h1 || 0, m5 = p.priceChange?.m5 || 0;
   if (sig.length >= 3 && sig.some(s => s.k === "buyers" || s.k === "pullback")) out.push("A");
+  if (sm && sm.who >= 1 && sm.usd >= 100 && sm.sells === 0) out.push("E");
   if (!ch) return out;
   if (h1 >= 25 && ch.fromHi >= -8 && ch.range10 <= Math.max(6, ch.atr * 3) && ch.last > ch.ema21 && ch.volUp >= 1 && m5 > -3 && m5 < 4) out.push("B");
   if (ch.pump2h >= 1.5 && ch.fromHi2h <= -20 && ch.fromHi2h >= -45 && ch.higherLow && ch.m5c >= 0 && br >= 50 && ch.atr <= C.maxAtr) out.push("C");
@@ -961,6 +1014,7 @@ async function cycle() {
     if (!S.paused && eq < S.dayPeak * (1 - C.ddLimit / 100)) { S.paused = true; log("RISK", "–", `Tageslimit −${C.ddLimit}% vom Tageshoch – keine neuen Käufe bis morgen`); push("Bot pausiert", `Tageslimit -${C.ddLimit}% erreicht`); }
     await shadowUpdate(pairs);
     await tourUpdate(pairs).catch(() => {});
+    await smPoll().catch(() => {});
     if (!S.tune || Date.now() - S.tune.t > 30 * 60000) autotune();
     await guard().catch(() => {});
     flow = [];
@@ -986,7 +1040,7 @@ async function cycle() {
     S.buys = S.buys.filter(t => Date.now() - t < 3600000);
     S.explores = (S.explores || []).filter(t => Date.now() - t < 3600000); S.rej = S.rej || {};
     S.tEval = S.tEval || {};
-    const extra = elig.filter(e => !S.tEval[e.p.baseToken.address] || Date.now() - S.tEval[e.p.baseToken.address] > 10 * 60000).sort((a, b) => (b.p.volume?.h1 || 0) - (a.p.volume?.h1 || 0)).slice(0, 3);
+    const extra = elig.filter(e => !S.tEval[e.p.baseToken.address] || Date.now() - S.tEval[e.p.baseToken.address] > 10 * 60000).sort((a, b) => (b.p.volume?.h1 || 0) - (a.p.volume?.h1 || 0)).slice(0, 2);
     extra.forEach(e => S.tEval[e.p.baseToken.address] = Date.now());
     const best = tourBest();
     for (const {p, sig, j} of [...cands.slice(0, 6), ...extra]) {
@@ -1003,7 +1057,9 @@ async function cycle() {
       const f = features(p, j, ch, sig, rc, lage.score, so), soft = [...rc.soft, ...(cr && !hardChart ? [cr] : [])];
       const prob = Math.max(0, think(f) - 0.06 * soft.length), need = (C.minProb + lage.probAdd) / 100;
       const reason = !rc.ok ? "hart: " + rc.hard[0] : hardChart ? cr : soft.length ? soft[0] : null;
-      const fired = rc.ok && !/Verkäufer dominieren/.test(cr || "") ? strategies(p, ch, sig) : [];
+      const sm = rc.ok ? await smSignal(p).catch(() => null) : null;
+      if (sm && sm.who) sig.push({k: "smart", t: `Smart Money: ${sm.who} erfolgreiche Wallet(s) kauften ${usd(sm.usd, 0)} in 10 Min.`});
+      const fired = rc.ok && !/Verkäufer dominieren/.test(cr || "") ? strategies(p, ch, sig, sm) : [];
       fired.forEach(st => tourAdd(p, st, ch));
       let bought = false;
       const decide = async () => {
@@ -1190,6 +1246,7 @@ function render(light) {
     ["⚡", "ECHTZEIT", "Helius: Kurs live aus dem Pool, Reaktion in < 1 Sek.", agentNote.rt || (KEYS.helius ? "bereit" : "kein Helius-Schlüssel"), "#fde047"],
     ["🛡", "WÄCHTER", "Entwickler-/Großhalter-Verkauf, Käuferstrom", S.pos.length ? "bewacht " + S.pos.length : "bereit", "#34d399"],
     ["📣", "SOCIAL", window.__socialFetch ? "pump.fun, Bluesky, 4chan /biz/, CoinGecko-Trends" : "CoinGecko-Trends (mehr Quellen nur auf dem Server)", agentNote.social || "wartet auf Kandidaten", "#fb7185"],
+    ["🐋", "SMART MONEY", "lernt aus echten Trades, welche Wallets wiederholt gewinnen", agentNote.sm || "sammelt Wallet-Erfahrung …", "#22d3ee"],
     ["🏆", "TURNIER", "4 Strategien parallel – nur die beste bekommt Testgeld", (() => { const b = tourBest(); return b ? `${STRATS[b.k].name} + ${EXITS[b.e].name} handelt (Ø ${pct(b.avg)})` : `${(S.tour || []).filter(x => !x.done).length} Tests laufen · noch keine Strategie im Plus`; })(), "#f59e0b"],
     ["🧠", "GEHIRN", `${FEAT.length} Merkmale → Gewinnchance, lernt aus jedem Ergebnis`, `${Math.round(brain().n)} gelernt`, "#e879f9"],
     ["👻", "SCHATTEN", "verfolgt nicht gekaufte Setups → lernt schneller", `${(S.shadow || []).filter(x => !x.done).length} laufen`, "#94a3b8"],
@@ -1203,10 +1260,12 @@ function render(light) {
   $("#since").textContent = "seit " + new Date(S.start).toLocaleString("de-DE", {day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit"});
   drawEq();
   const T = S.tstats || {}, bestT = tourBest(), runT = (S.tour || []).filter(x => !x.done);
+  const SMs = smState();
   const rows = Object.entries(T).filter(([k]) => k.includes("|")).map(([k, v]) => ({k, st: k.split("|")[0], e: k.split("|")[1], n: v.n, avg: v.sum / v.n, wr: v.w / v.n * 100})).sort((a, b) => b.avg - a.avg);
   $("#tour").innerHTML = (rows.length ? `<div class="log" style="height:auto;max-height:300px">${rows.slice(0, 12).map(r => { const status = bestT && bestT.key === r.k ? `<b class="up">✓ handelt</b>` : r.n < 15 ? `sammelt (${r.n}/15)` : r.avg >= 1.5 && r.wr >= 40 ? "im Plus" : `<span class="down">kein Einsatz</span>`;
       return `<div style="grid-template-columns:minmax(0,1fr) 60px 80px 80px 110px"><span><b>${r.st} ${esc(STRATS[r.st].name)}</b> + ${esc(EXITS[r.e].name)}</span><span>${r.n}×</span><span class="${r.wr >= 40 ? "up" : "down"}">${r.wr.toFixed(0)}% Treffer</span><span class="${r.avg >= 0 ? "up" : "down"}">Ø ${pct(r.avg)}</span><span>${status}</span></div>`; }).join("")}</div>` : `<div class="note">Neue Ausstiegs-Auswertung läuft – erste Ergebnisse nach ca. 30 Min.</div>`)
-    + `<div class="mut" style="margin-top:6px">20 Kombinationen (4 Einstiege × 5 Ausstiege) · ${runT.length} Tests laufen · Testgeld erst ab ≥ 15 Tests, Ø ≥ +1,5 % nach Phantom-Kosten und ≥ 40 % Treffer. Alte Werte (nur Standard-Ausstieg): ${["A", "B", "C", "D"].map(k => T[k] ? `${k} Ø ${pct(T[k].sum / T[k].n)} (${T[k].n})` : "").filter(Boolean).join(" · ")}</div>`;
+    + `<div class="mut" style="margin-top:6px">🐋 Smart Money: ${Object.keys(SMs.w).length} Wallets beobachtet, ${SMs.list.length} nachweislich erfolgreich${SMs.list[0] ? ` (beste: ${SMs.list[0].wins}/${SMs.list[0].closed} Coins mit Gewinn, ${usd(SMs.list[0].pnl, 0)})` : ""}</div>`
+    + `<div class="mut" style="margin-top:6px">25 Kombinationen (5 Einstiege × 5 Ausstiege) · ${runT.length} Tests laufen · Testgeld erst ab ≥ 15 Tests, Ø ≥ +1,5 % nach Phantom-Kosten und ≥ 40 % Treffer. Alte Werte (nur Standard-Ausstieg): ${["A", "B", "C", "D"].map(k => T[k] ? `${k} Ø ${pct(T[k].sum / T[k].n)} (${T[k].n})` : "").filter(Boolean).join(" · ")}</div>`;
   const keys = [...new Set([...Object.keys(S.learn), ...Object.keys(S.slearn || {})])].map(k => [k, learned(k)]).filter(x => x[1]).sort((a, b) => b[1].n - a[1].n);
   const sh = (S.shadow || []).filter(x => !x.done).length;
   const B = brain(), acc = B.seen ? Math.round(B.hits / B.seen * 100) : null;
@@ -1253,12 +1312,12 @@ document.addEventListener("change", e => {
 });
 
 // ---------------- Bedienung
-$("#start").onclick = () => { running = true; $("#start").hidden = true; $("#stop").hidden = false; log("INFO", "–", "Bot gestartet (Testmodus, v16)"); try { Notification.requestPermission(); } catch (e) {} startLoop(); render();
+$("#start").onclick = () => { running = true; $("#start").hidden = true; $("#stop").hidden = false; log("INFO", "–", "Bot gestartet (Testmodus, v17)"); try { Notification.requestPermission(); } catch (e) {} startLoop(); render();
   if (!S.pretrained || Date.now() - S.pretrained.t > 2 * 3600000) setTimeout(() => pretrain(false), 3000);
   clearInterval(window.__ptI); window.__ptI = setInterval(() => { if (running) pretrain(false); }, 2 * 3600000); };
 $("#stop").onclick = () => { running = false; if (worker) worker.postMessage("stop"); $("#start").hidden = false; $("#stop").hidden = true; log("INFO", "–", "Bot gestoppt"); save(); render(); setPhase("gestoppt"); };
 $("#reset").onclick = () => { const b = $("#reset"); if (b.dataset.sure !== "1") { b.dataset.sure = "1"; b.textContent = "Wirklich zurücksetzen?"; setTimeout(() => { b.dataset.sure = ""; b.textContent = "Testgeld zurücksetzen"; }, 4000); return; }
-  b.dataset.sure = ""; b.textContent = "Testgeld zurücksetzen"; const keep = {tour: S.tour, tstats: S.tstats, evals: S.evals, tune: S.tune, calib: S.calib, learn: S.learn, block: S.block, brain: S.brain, slearn: S.slearn, rej: S.rej, pretrained: S.pretrained, pretrainSeen: S.pretrainSeen, shadow: (S.shadow || []).filter(x => !x.done)};
+  b.dataset.sure = ""; b.textContent = "Testgeld zurücksetzen"; const keep = {sm: S.sm, tour: S.tour, tstats: S.tstats, evals: S.evals, tune: S.tune, calib: S.calib, learn: S.learn, block: S.block, brain: S.brain, slearn: S.slearn, rej: S.rej, pretrained: S.pretrained, pretrainSeen: S.pretrainSeen, shadow: (S.shadow || []).filter(x => !x.done)};
   S = fresh(); Object.assign(S, keep); log("INFO", "–", "Testgeld zurückgesetzt – Gehirn, Gelerntes, Schatten-Trades und Sperrliste bleiben erhalten"); save(); render(); };
 $("#recap").onclick = () => {
   const eq = equity(), best = [...S.trades].sort((a, b) => b.ret - a.ret)[0], worst = [...S.trades].sort((a, b) => a.ret - b.ret)[0];
@@ -1289,7 +1348,7 @@ async function serverView() {
 }
 serverView(); setInterval(serverView, 60000);
 
-window.__memebot = {socialInfo: () => ({test: SOC.selftest || "", err: SOC.err || {}, via: typeof window.__socialFetch, ok: SOC.ok, fail: SOC.fail, last: agentNote.social || ""}), rtInfo: () => ({key: !!KEYS.helius, jup: !!KEYS.jup && !JUP.bad, jupFails: JUP.fails || 0, note: agentNote.rt || "", updates: RT.n}), think: f => think(f), train: (f, w) => train(f, w), FEAT, rugCheck, filterReason, signals, manage, get S(){ return S; }, C};   // für Tests
+window.__memebot = {smInfo: () => { const M = smState(); return {wallets: Object.keys(M.w).length, smart: M.list.length, top: M.list.slice(0, 3)}; }, socialInfo: () => ({test: SOC.selftest || "", err: SOC.err || {}, via: typeof window.__socialFetch, ok: SOC.ok, fail: SOC.fail, last: agentNote.social || ""}), rtInfo: () => ({key: !!KEYS.helius, jup: !!KEYS.jup && !JUP.bad, jupFails: JUP.fails || 0, note: agentNote.rt || "", updates: RT.n}), think: f => think(f), train: (f, w) => train(f, w), FEAT, rugCheck, filterReason, signals, manage, get S(){ return S; }, C};   // für Tests
 renderSettings(); render();
 }
 </script>
