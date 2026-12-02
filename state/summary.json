@@ -1,5 +1,5 @@
 {
- "updated": 1796191455041,
+ "updated": 1796192656472,
  "version": "v15 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -12,10 +12,10 @@
  "open": [],
  "last": [],
  "brain": {
-  "n": 3166,
+  "n": 3167,
   "acc": 71
  },
- "lage": "kalt",
+ "lage": "normal",
  "tune": null,
  "minProb": 58,
  "rt": {
@@ -33,21 +33,21 @@
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 10,
-   "api.bsky.app": 23,
-   "a.4cdn.org": 10
+   "api.coingecko.com": 13,
+   "api.bsky.app": 33,
+   "a.4cdn.org": 14
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 11,
+   "frontend-api-v3.pump.fun": 16,
    "public.api.bsky.app": 1
   },
   "last": "WEIRDCORE: kaum Erwähnungen"
  },
  "tour": {
   "A": {
-   "n": 152,
+   "n": 153,
    "w": 45,
-   "sum": -524.750149310692
+   "sum": -545.7022178965029
   },
   "B": {
    "n": 11,
@@ -67,9 +67,58 @@
  },
  "tourRunning": 1,
  "days": [],
- "shadows": 8,
- "scanned": 1923711,
+ "shadows": 3,
+ "scanned": 1939262,
  "log": [
+  [
+   1796192620654,
+   "INFO",
+   "–",
+   "Scan: 139 frische Coins · 1 mit Kaufsignal · aussortiert: 68× zu alt · 30× Liquidität zu dünn · 12× zu wenig Volumen · 11× zu wenig Liquidität · 5× keine Website/Socials · 4× Pump.fun-Startphase · 3× nicht jagen · 2× Fak",
+   ""
+  ],
+  [
+   1796192450175,
+   "INFO",
+   "HOLD",
+   "Schatten-Trade ausgewertet: wäre −21.9% gewesen (aussortiert wegen zu wild: 29.1% Schwankung je Minute, Setup „pullback+spike“, Gehirn schätzte 38%) – Gehirn lernt daraus",
+   ""
+  ],
+  [
+   1796192410167,
+   "INFO",
+   "HOLD",
+   "Turnier: Strategie A (Momentum) wäre −21.0% gewesen",
+   ""
+  ],
+  [
+   1796192402675,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1796192320191,
+   "INFO",
+   "–",
+   "Scan: 135 frische Coins · 0 mit Kaufsignal · aussortiert: 71× zu alt · 29× Liquidität zu dünn · 11× zu wenig Liquidität · 8× zu wenig Volumen · 4× keine Website/Socials · 3× Pump.fun-Startphase · 2× Fake-Handel · 2× Date",
+   ""
+  ],
+  [
+   1796192010171,
+   "INFO",
+   "–",
+   "Scan: 131 frische Coins · 0 mit Kaufsignal · aussortiert: 66× zu alt · 26× Liquidität zu dünn · 14× zu wenig Liquidität · 11× zu wenig Volumen · 4× keine Website/Socials · 3× Pump.fun-Startphase · 2× zu jung · 1× nicht j",
+   ""
+  ],
+  [
+   1796191701675,
+   "INFO",
+   "–",
+   "Scan: 125 frische Coins · 0 mit Kaufsignal · aussortiert: 62× zu alt · 24× Liquidität zu dünn · 12× zu wenig Liquidität · 11× zu wenig Volumen · 6× keine Website/Socials · 3× Pump.fun-Startphase · 2× zu jung · 2× nicht j",
+   ""
+  ],
   [
    1796191400180,
    "INFO",
@@ -194,55 +243,6 @@
    "INFO",
    "–",
    "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1796188950125,
-   "INFO",
-   "–",
-   "Scan: 125 frische Coins · 0 mit Kaufsignal · aussortiert: 64× zu alt · 24× Liquidität zu dünn · 13× zu wenig Liquidität · 9× zu wenig Volumen · 8× keine Website/Socials · 4× Pump.fun-Startphase · 2× nicht jagen · 1× Fake",
-   ""
-  ],
-  [
-   1796188780129,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1796188650094,
-   "INFO",
-   "–",
-   "Scan: 124 frische Coins · 0 mit Kaufsignal · aussortiert: 60× zu alt · 28× Liquidität zu dünn · 12× zu wenig Liquidität · 10× zu wenig Volumen · 7× keine Website/Socials · 4× Pump.fun-Startphase · 2× nicht jagen · 1× Ver",
-   ""
-  ],
-  [
-   1796188551335,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1796188500127,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1796188341873,
-   "INFO",
-   "–",
-   "Scan: 120 frische Coins · 0 mit Kaufsignal · aussortiert: 50× zu alt · 32× Liquidität zu dünn · 11× zu wenig Liquidität · 11× zu wenig Volumen · 6× keine Website/Socials · 4× Pump.fun-Startphase · 1× zu jung · 1× Fake-Ha",
-   ""
-  ],
-  [
-   1796188205536,
-   "FILTER",
-   "1WIN",
-   "Trending bei Jupiter – aber (hart): Top-10-Halter 82%; Liquidität nur 0% gesperrt",
    ""
   ]
  ]
