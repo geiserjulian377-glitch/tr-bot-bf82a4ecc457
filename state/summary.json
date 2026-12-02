@@ -1,5 +1,5 @@
 {
- "updated": 1796229999390,
+ "updated": 1796231200695,
  "version": "v15 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -12,10 +12,10 @@
  "open": [],
  "last": [],
  "brain": {
-  "n": 3402,
+  "n": 3403,
   "acc": 71
  },
- "lage": "normal",
+ "lage": "heiß",
  "tune": null,
  "minProb": 58,
  "rt": {
@@ -33,21 +33,21 @@
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 10,
-   "api.bsky.app": 37,
-   "a.4cdn.org": 11
+   "api.coingecko.com": 13,
+   "api.bsky.app": 51,
+   "a.4cdn.org": 14
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 19,
+   "frontend-api-v3.pump.fun": 26,
    "public.api.bsky.app": 1
   },
   "last": "GROKIA: kaum Erwähnungen"
  },
  "tour": {
   "A": {
-   "n": 177,
-   "w": 52,
-   "sum": -593.8885076482447
+   "n": 178,
+   "w": 53,
+   "sum": -558.0195819092397
   },
   "B": {
    "n": 12,
@@ -60,16 +60,100 @@
    "sum": -119.0579248806182
   },
   "D": {
-   "n": 20,
+   "n": 21,
    "w": 3,
-   "sum": -155.37042430870477
+   "sum": -167.72112853405687
   }
  },
- "tourRunning": 0,
+ "tourRunning": 1,
  "days": [],
- "shadows": 7,
- "scanned": 2398986,
+ "shadows": 6,
+ "scanned": 2411858,
  "log": [
+  [
+   1796231105795,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → heiß (normaler Betrieb)",
+   ""
+  ],
+  [
+   1796231066130,
+   "INFO",
+   "BLACKOUT",
+   "Turnier: Strategie A (Momentum) wäre +35.9% gewesen",
+   ""
+  ],
+  [
+   1796231066129,
+   "INFO",
+   "BLACKOUT",
+   "Schatten-Trade ausgewertet: wäre +50.2% gewesen (aussortiert wegen Chart: unter der Trendlinie (EMA21), Setup „sonstige“, Gehirn schätzte 23%) – Gehirn lernt daraus",
+   ""
+  ],
+  [
+   1796231015800,
+   "INFO",
+   "–",
+   "Scan: 128 frische Coins · 2 mit Kaufsignal · aussortiert: 56× zu alt · 32× Liquidität zu dünn · 8× zu wenig Liquidität · 8× zu wenig Volumen · 7× Pump.fun-Startphase · 5× keine Website/Socials · 4× zu jung · 2× nicht jag",
+   ""
+  ],
+  [
+   1796230905818,
+   "FILTER",
+   "SPCX",
+   "Kaufdruck 89%, Trending bei Jupiter – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freez",
+   ""
+  ],
+  [
+   1796230725794,
+   "INFO",
+   "–",
+   "Marktlage wechselt: heiß → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1796230706479,
+   "INFO",
+   "–",
+   "Scan: 126 frische Coins · 0 mit Kaufsignal · aussortiert: 58× zu alt · 29× Liquidität zu dünn · 11× zu wenig Liquidität · 7× zu wenig Volumen · 6× Pump.fun-Startphase · 6× keine Website/Socials · 2× zu jung · 2× Fake-Han",
+   ""
+  ],
+  [
+   1796230566280,
+   "INFO",
+   "GROKIA",
+   "Turnier: Strategie D (Ruhiger Trend) wäre −12.4% gewesen",
+   ""
+  ],
+  [
+   1796230396259,
+   "INFO",
+   "–",
+   "Scan: 125 frische Coins · 0 mit Kaufsignal · aussortiert: 48× zu alt · 37× Liquidität zu dünn · 10× zu wenig Liquidität · 8× zu wenig Volumen · 7× keine Website/Socials · 6× Pump.fun-Startphase · 2× nicht jagen · 2× zu j",
+   ""
+  ],
+  [
+   1796230301739,
+   "FILTER",
+   "SPCX",
+   " – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled",
+   ""
+  ],
+  [
+   1796230107079,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → heiß (normaler Betrieb)",
+   ""
+  ],
+  [
+   1796230095786,
+   "INFO",
+   "–",
+   "Scan: 122 frische Coins · 0 mit Kaufsignal · aussortiert: 55× zu alt · 31× Liquidität zu dünn · 8× zu wenig Liquidität · 8× keine Website/Socials · 7× Pump.fun-Startphase · 6× zu wenig Volumen · 2× zu jung · 1× nicht jag",
+   ""
+  ],
   [
    1796229826358,
    "INFO",
@@ -159,90 +243,6 @@
    "INFO",
    "–",
    "Scan: 123 frische Coins · 1 mit Kaufsignal · aussortiert: 55× zu alt · 30× Liquidität zu dünn · 8× Pump.fun-Startphase · 7× zu wenig Liquidität · 6× zu wenig Volumen · 5× keine Website/Socials · 4× zu jung · 2× nicht jag",
-   ""
-  ],
-  [
-   1796228555817,
-   "INFO",
-   "–",
-   "Scan: 126 frische Coins · 1 mit Kaufsignal · aussortiert: 57× zu alt · 32× Liquidität zu dünn · 8× Pump.fun-Startphase · 6× zu wenig Liquidität · 6× keine Website/Socials · 5× zu jung · 4× zu wenig Volumen · 2× Fake-Hand",
-   ""
-  ],
-  [
-   1796228497752,
-   "FILTER",
-   "CASH",
-   " – aber (hart): Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled; größter Halter besitzt 62%; Top-10-Halter 79%",
-   ""
-  ],
-  [
-   1796228466301,
-   "INFO",
-   "–",
-   "Marktlage wechselt: heiß → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1796228385825,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → heiß (normaler Betrieb)",
-   ""
-  ],
-  [
-   1796228255791,
-   "INFO",
-   "–",
-   "Scan: 127 frische Coins · 2 mit Kaufsignal · aussortiert: 60× zu alt · 27× Liquidität zu dünn · 9× zu wenig Liquidität · 7× Pump.fun-Startphase · 7× keine Website/Socials · 6× zu jung · 2× nicht jagen · 2× zu wenig Volum",
-   ""
-  ],
-  [
-   1796227946310,
-   "INFO",
-   "–",
-   "Scan: 118 frische Coins · 2 mit Kaufsignal · aussortiert: 54× zu alt · 27× Liquidität zu dünn · 10× zu wenig Liquidität · 7× Pump.fun-Startphase · 4× zu wenig Volumen · 4× keine Website/Socials · 2× zu jung · 2× nicht ja",
-   ""
-  ],
-  [
-   1796227936104,
-   "FILTER",
-   "SPCX",
-   "Kaufdruck 100%, Trending bei Jupiter, 26 Netto-Käufer, Kaufvol. 1.7× Verkauf – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr:",
-   ""
-  ],
-  [
-   1796227840791,
-   "FILTER",
-   "CASH",
-   "echter Handel (Score 95, 15 echte Käufer) – aber (hart): Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled; größter Halter besitzt 62%; Top-10-Halter 79%",
-   ""
-  ],
-  [
-   1796227625801,
-   "INFO",
-   "–",
-   "Scan: 122 frische Coins · 2 mit Kaufsignal · aussortiert: 57× zu alt · 27× Liquidität zu dünn · 12× zu wenig Liquidität · 8× Pump.fun-Startphase · 4× zu wenig Volumen · 4× keine Website/Socials · 2× Fake-Handel · 1× nich",
-   ""
-  ],
-  [
-   1796227335803,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1796227316143,
-   "FILTER",
-   "SPCX",
-   "Kaufdruck 100%, Trending bei Jupiter – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Free",
-   ""
-  ],
-  [
-   1796227316143,
-   "INFO",
-   "–",
-   "Scan: 123 frische Coins · 1 mit Kaufsignal · aussortiert: 55× zu alt · 28× Liquidität zu dünn · 12× zu wenig Liquidität · 8× Pump.fun-Startphase · 5× keine Website/Socials · 4× zu wenig Volumen · 3× nicht jagen · 2× Date",
    ""
   ]
  ]
