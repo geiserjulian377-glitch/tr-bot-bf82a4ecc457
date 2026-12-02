@@ -92,7 +92,7 @@ a{color:var(--b)}
   <div class="head">
     <div class="logo" aria-hidden="true"></div>
     <div>
-      <div class="title"><b>Meme-Bot</b> Terminal<span class="ver">v15 · test</span></div>
+      <div class="title"><b>Meme-Bot</b> Terminal<span class="ver">v16 · test</span></div>
       <div class="status" id="status"><span class="dot"></span>gestoppt</div>
       <div class="chip" id="phase">bereit</div>
     </div>
@@ -584,34 +584,54 @@ function strategies(p, ch, sig) {
   if (ch.ema9 > ch.ema21 && ch.last > ch.ema21 && ch.atr <= 3 && h1 >= 5 && h1 <= 30 && ch.volUp >= 1 && ch.t5 !== false) out.push("D");
   return out;
 }
+// Fünf Ausstiegs-Varianten – jede wird auf demselben echten Kursverlauf ausgewertet
+const EXITS = {
+  E1: {name: "Standard", d: "Stop 8–12 %, Hälfte bei +35 %, Gewinn nicht zurückgeben"},
+  E2: {name: "Schnell +12", d: "+12 % mitnehmen, Stop −7 %"},
+  E3: {name: "Scalp +8", d: "+8 % mitnehmen, Stop −5 %, max. 20 Min."},
+  E4: {name: "Zeit 10 Min.", d: "nach 10 Min. raus, Notstop −10 %"},
+  E5: {name: "Nachziehen", d: "ab +10 % Stop 10 % unter Hoch, sonst −8 %"}
+};
+function exitSim(e, g, hi, min, stop) {   // gibt Ergebnis in % zurück oder null (noch offen)
+  if (e === "E1") { if (g <= -stop) return Math.min(g, -stop); if (hi >= C.tp1) return C.tp1 * C.tp1Pct / 100 + Math.max(g, 0) * (1 - C.tp1Pct / 100); if (hi >= 20 && g <= 5) return Math.max(g, 0); return min > C.shadowMin ? g : null; }
+  if (e === "E2") { if (g <= -7) return Math.min(g, -7); if (hi >= 12) return 12; return min > 30 ? g : null; }
+  if (e === "E3") { if (g <= -5) return Math.min(g, -5); if (hi >= 8) return 8; return min > 20 ? g : null; }
+  if (e === "E4") { if (g <= -10) return Math.min(g, -10); return min >= 10 ? g : null; }
+  if (e === "E5") { if (hi >= 10 && g <= hi - 10) return g; if (hi < 10 && g <= -8) return Math.min(g, -8); return min > 45 ? g : null; }
+  return null;
+}
 function tourAdd(p, st, ch) {
   const m = p.baseToken.address; S.tour = S.tour || [];
   if (S.tour.some(x => x.mint === m && x.st === st && (!x.done || Date.now() - x.t0 < 3600000))) return;
-  S.tour.push({mint: m, sym: p.baseToken.symbol, st, p0: parseFloat(p.priceUsd), t0: Date.now(), stop: Math.min(12, Math.max(8, (ch?.atr || 4) * C.atrStop)), hi: 0, done: false});
+  S.tour.push({mint: m, sym: p.baseToken.symbol, st, p0: parseFloat(p.priceUsd), t0: Date.now(), stop: Math.min(12, Math.max(8, (ch?.atr || 4) * C.atrStop)), hi: 0, done: false, ex: {}});
   S.tour = S.tour.slice(-400);
 }
 async function tourUpdate(pairs) {
   const open = (S.tour || []).filter(x => !x.done); if (!open.length) return;
   const miss = [...new Set(open.filter(x => !pairs[x.mint]).map(x => x.mint))];
   if (miss.length) Object.assign(pairs, await pairsFor(miss).catch(() => ({})));
+  S.tstats = S.tstats || {};
   for (const x of open) {
     const p = pairs[x.mint]; if (!p) continue;
-    const g = (parseFloat(p.priceUsd) / x.p0 - 1) * 100; x.hi = Math.max(x.hi, g);
-    let r = null;
-    if (g <= -x.stop) r = Math.min(g, -x.stop) - 1;
-    else if (x.hi >= C.tp1) r = C.tp1 * C.tp1Pct / 100 + Math.max(g, 0) * (1 - C.tp1Pct / 100);
-    else if (x.hi >= 20 && g <= 5) r = Math.max(g, 0);
-    else if (Date.now() - x.t0 > C.shadowMin * 60000) r = g;
-    if (r == null) continue;
-    r -= costPct(); x.done = true; x.ret = r;
-    S.tstats = S.tstats || {}; const T = S.tstats[x.st] = S.tstats[x.st] || {n: 0, w: 0, sum: 0};
-    T.n++; T.w += r > 0 ? 1 : 0; T.sum += r;
-    log("INFO", x.sym, `Turnier: Strategie ${x.st} (${STRATS[x.st].name}) wäre ${pct(r)} gewesen`);
+    const g = (parseFloat(p.priceUsd) / x.p0 - 1) * 100, min = (Date.now() - x.t0) / 60000; x.hi = Math.max(x.hi, g); x.ex = x.ex || {};
+    for (const e of Object.keys(EXITS)) {
+      if (x.ex[e] != null) continue;
+      let r = exitSim(e, g, x.hi, min, x.stop); if (r == null) continue;
+      r -= costPct(); x.ex[e] = r;
+      const key = x.st + "|" + e, T = S.tstats[key] = S.tstats[key] || {n: 0, w: 0, sum: 0};
+      T.n++; T.w += r > 0 ? 1 : 0; T.sum += r;
+    }
+    if (Object.keys(EXITS).every(e => x.ex[e] != null)) {
+      x.done = true; x.ret = x.ex.E1;
+      const best = Object.entries(x.ex).sort((a, b) => b[1] - a[1])[0];
+      log("INFO", x.sym, `Turnier ${x.st} (${STRATS[x.st].name}): ${Object.entries(x.ex).map(([e, r]) => `${EXITS[e].name} ${pct(r)}`).join(" · ")} – am besten: ${EXITS[best[0]].name}`);
+    }
   }
 }
-function tourBest() {
+function tourBest() {   // beste Kombination aus Einstieg + Ausstieg, nur wenn nachweislich im Plus
   const T = S.tstats || {};
-  const ok = Object.entries(T).map(([k, v]) => ({k, n: v.n, avg: v.sum / v.n, wr: v.w / v.n * 100})).filter(x => x.n >= 12 && x.avg >= 2 && x.wr >= 40).sort((a, b) => b.avg - a.avg);
+  const ok = Object.entries(T).filter(([k]) => k.includes("|")).map(([k, v]) => ({k: k.split("|")[0], e: k.split("|")[1], key: k, n: v.n, avg: v.sum / v.n, wr: v.w / v.n * 100}))
+    .filter(x => x.n >= 15 && x.avg >= 1.5 && x.wr >= 40).sort((a, b) => b.avg * Math.sqrt(b.n) - a.avg * Math.sqrt(a.n));
   return ok[0] || null;
 }
 
@@ -782,6 +802,13 @@ function manage(pairs) {
     const price = parseFloat(p.priceUsd); if (!(price > 0)) continue;
     pos.last = price; pos.peak = Math.max(pos.peak, price);
     const gain = (price / pos.entry - 1) * 100, liq = p.liquidity?.usd || 0;
+    if (pos.exitMode && pos.exitMode !== "E1") {   // vom Turnier gewählter Ausstieg
+      const hiG = (pos.peak / pos.entry - 1) * 100, minH = (Date.now() - pos.t0) / 60000;
+      if (liq < pos.liq0 * (1 - C.liqDrop / 100)) { sell(pos, 1, price, `Liquidität abgezogen`, "liq"); continue; }
+      const r = exitSim(pos.exitMode, gain, hiG, minH, pos.stopPct);
+      if (r != null) { sell(pos, 1, price, `Ausstieg „${EXITS[pos.exitMode].name}“: ${pct(gain)}`); continue; }
+      continue;
+    }
     const b = p.txns?.m5?.buys || 0, s = p.txns?.m5?.sells || 0;
     // Sofort raus nur bei echtem Notfall
     if (liq < pos.liq0 * (1 - C.liqDrop / 100)) { sell(pos, 1, price, `Liquidität abgezogen (${usd(liq, 0)} statt ${usd(pos.liq0, 0)})`, "liq"); continue; }
@@ -998,7 +1025,7 @@ async function cycle() {
         let mode = null;
         if (best && fired.includes(best.k) && !weak && !soft.some(x => /Insider/.test(x))) mode = "normal";
         if (!mode) { flow.push({p, st: fired.length ? `🏆 ${fired.map(k => STRATS[k].name).join(" + ")} – wird getestet (noch kein Einsatz)` : `keine Strategie passt${soft.length ? " · " + soft[0] : ""}`, c: "var(--mut)"}); return; }
-        sz = sizeFor(key, null, lage); sz.note += ` · Strategie ${STRATS[best.k].name} (Turnier: Ø ${pct(best.avg)}, ${best.wr.toFixed(0)}% Treffer aus ${best.n})`;
+        sz = sizeFor(key, null, lage); sz.note += ` · ${STRATS[best.k].name} + Ausstieg „${EXITS[best.e].name}“ (Turnier: Ø ${pct(best.avg)}, ${best.wr.toFixed(0)}% Treffer aus ${best.n})`;
         if (sz.size < 0.5) { flow.push({p, st: "zu wenig Guthaben", c: "var(--a)"}); return; }
         // Letzter Blick direkt vor dem Kauf: frischer Kurs – nicht nachjagen, nicht in einen Absturz kaufen
         const fr = (await pairsFor([m]).catch(() => ({})))[m];
@@ -1009,6 +1036,7 @@ async function cycle() {
         if ((fr.liquidity?.usd || 0) < (p.liquidity?.usd || 0) * 0.9) { flow.push({p, st: "Liquidität sinkt gerade – abgebrochen", c: "var(--r)"}); return; }
         S.stats.rug++; flow.push({p, st: mode === "lern" ? "✓ Lern-Trade gekauft" : "✓ gekauft", c: "var(--g)"}); agentNote.size = `${usd(sz.size)} (${sz.note})`;
         rc.org = j?.organicScore || 0; buy(fr, sz, rc, sig, ch, f, prob, "strat-" + best.k); bought = true;
+        const np = S.pos[S.pos.length - 1]; if (np && np.mint === m) { np.exitMode = best.e; np.stopPct = best.e === "E2" ? 7 : best.e === "E3" ? 5 : best.e === "E4" ? 10 : best.e === "E5" ? 8 : np.stopPct; np.stopAt = np.entry * (1 - np.stopPct / 100); }
         log("INFO", p.baseToken.symbol, `Gehirn: Gewinnchance ${Math.round(prob * 100)}%${soft.length ? ` (Abzug für: ${soft.join("; ")})` : ""} – Gründe: ${brainWhy(f)} · Markt ${lage.name}`);
       };
       await decide();
@@ -1162,7 +1190,7 @@ function render(light) {
     ["⚡", "ECHTZEIT", "Helius: Kurs live aus dem Pool, Reaktion in < 1 Sek.", agentNote.rt || (KEYS.helius ? "bereit" : "kein Helius-Schlüssel"), "#fde047"],
     ["🛡", "WÄCHTER", "Entwickler-/Großhalter-Verkauf, Käuferstrom", S.pos.length ? "bewacht " + S.pos.length : "bereit", "#34d399"],
     ["📣", "SOCIAL", window.__socialFetch ? "pump.fun, Bluesky, 4chan /biz/, CoinGecko-Trends" : "CoinGecko-Trends (mehr Quellen nur auf dem Server)", agentNote.social || "wartet auf Kandidaten", "#fb7185"],
-    ["🏆", "TURNIER", "4 Strategien parallel – nur die beste bekommt Testgeld", (() => { const b = tourBest(); return b ? `${STRATS[b.k].name} handelt (Ø ${pct(b.avg)})` : `${(S.tour || []).filter(x => !x.done).length} Tests laufen · noch keine Strategie im Plus`; })(), "#f59e0b"],
+    ["🏆", "TURNIER", "4 Strategien parallel – nur die beste bekommt Testgeld", (() => { const b = tourBest(); return b ? `${STRATS[b.k].name} + ${EXITS[b.e].name} handelt (Ø ${pct(b.avg)})` : `${(S.tour || []).filter(x => !x.done).length} Tests laufen · noch keine Strategie im Plus`; })(), "#f59e0b"],
     ["🧠", "GEHIRN", `${FEAT.length} Merkmale → Gewinnchance, lernt aus jedem Ergebnis`, `${Math.round(brain().n)} gelernt`, "#e879f9"],
     ["👻", "SCHATTEN", "verfolgt nicht gekaufte Setups → lernt schneller", `${(S.shadow || []).filter(x => !x.done).length} laufen`, "#94a3b8"],
     ["🧠", "LERNEN", "Setup-Statistik, Sperrliste", `${Object.keys(S.learn).length} Setups · ${Object.keys(S.block).length} gesperrt`, "#f472b6"],
@@ -1175,10 +1203,10 @@ function render(light) {
   $("#since").textContent = "seit " + new Date(S.start).toLocaleString("de-DE", {day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit"});
   drawEq();
   const T = S.tstats || {}, bestT = tourBest(), runT = (S.tour || []).filter(x => !x.done);
-  $("#tour").innerHTML = `<div class="log" style="height:auto">${Object.entries(STRATS).map(([k, st]) => { const v = T[k], n = v ? v.n : 0, avg = n ? v.sum / n : 0, wr = n ? v.w / n * 100 : 0, laufen = runT.filter(x => x.st === k).length;
-      const status = bestT && bestT.k === k ? `<b class="up">✓ handelt</b>` : n < 12 ? `sammelt (${n}/12)` : avg >= 2 && wr >= 40 ? "im Plus" : `<span class="down">im Minus – kein Einsatz</span>`;
-      return `<div style="grid-template-columns:minmax(0,1fr) 70px 80px 80px 130px"><span><b>${k} · ${esc(st.name)}</b> <span class="mut">${esc(st.d)}</span></span><span>${n} Tests</span><span class="${wr >= 40 ? "up" : "down"}">${n ? wr.toFixed(0) + "% Treffer" : "–"}</span><span class="${avg >= 0 ? "up" : "down"}">${n ? "Ø " + pct(avg) : "–"}</span><span>${status}${laufen ? ` · ${laufen} laufen` : ""}</span></div>`; }).join("")}</div>
-    <div class="mut" style="margin-top:6px">Testgeld wird erst eingesetzt, wenn eine Strategie nach mind. 12 Tests im Schnitt ≥ +2 % (nach Phantom-Kosten) und ≥ 40 % Treffer hat.</div>`;
+  const rows = Object.entries(T).filter(([k]) => k.includes("|")).map(([k, v]) => ({k, st: k.split("|")[0], e: k.split("|")[1], n: v.n, avg: v.sum / v.n, wr: v.w / v.n * 100})).sort((a, b) => b.avg - a.avg);
+  $("#tour").innerHTML = (rows.length ? `<div class="log" style="height:auto;max-height:300px">${rows.slice(0, 12).map(r => { const status = bestT && bestT.key === r.k ? `<b class="up">✓ handelt</b>` : r.n < 15 ? `sammelt (${r.n}/15)` : r.avg >= 1.5 && r.wr >= 40 ? "im Plus" : `<span class="down">kein Einsatz</span>`;
+      return `<div style="grid-template-columns:minmax(0,1fr) 60px 80px 80px 110px"><span><b>${r.st} ${esc(STRATS[r.st].name)}</b> + ${esc(EXITS[r.e].name)}</span><span>${r.n}×</span><span class="${r.wr >= 40 ? "up" : "down"}">${r.wr.toFixed(0)}% Treffer</span><span class="${r.avg >= 0 ? "up" : "down"}">Ø ${pct(r.avg)}</span><span>${status}</span></div>`; }).join("")}</div>` : `<div class="note">Neue Ausstiegs-Auswertung läuft – erste Ergebnisse nach ca. 30 Min.</div>`)
+    + `<div class="mut" style="margin-top:6px">20 Kombinationen (4 Einstiege × 5 Ausstiege) · ${runT.length} Tests laufen · Testgeld erst ab ≥ 15 Tests, Ø ≥ +1,5 % nach Phantom-Kosten und ≥ 40 % Treffer. Alte Werte (nur Standard-Ausstieg): ${["A", "B", "C", "D"].map(k => T[k] ? `${k} Ø ${pct(T[k].sum / T[k].n)} (${T[k].n})` : "").filter(Boolean).join(" · ")}</div>`;
   const keys = [...new Set([...Object.keys(S.learn), ...Object.keys(S.slearn || {})])].map(k => [k, learned(k)]).filter(x => x[1]).sort((a, b) => b[1].n - a[1].n);
   const sh = (S.shadow || []).filter(x => !x.done).length;
   const B = brain(), acc = B.seen ? Math.round(B.hits / B.seen * 100) : null;
@@ -1225,7 +1253,7 @@ document.addEventListener("change", e => {
 });
 
 // ---------------- Bedienung
-$("#start").onclick = () => { running = true; $("#start").hidden = true; $("#stop").hidden = false; log("INFO", "–", "Bot gestartet (Testmodus, v15)"); try { Notification.requestPermission(); } catch (e) {} startLoop(); render();
+$("#start").onclick = () => { running = true; $("#start").hidden = true; $("#stop").hidden = false; log("INFO", "–", "Bot gestartet (Testmodus, v16)"); try { Notification.requestPermission(); } catch (e) {} startLoop(); render();
   if (!S.pretrained || Date.now() - S.pretrained.t > 2 * 3600000) setTimeout(() => pretrain(false), 3000);
   clearInterval(window.__ptI); window.__ptI = setInterval(() => { if (running) pretrain(false); }, 2 * 3600000); };
 $("#stop").onclick = () => { running = false; if (worker) worker.postMessage("stop"); $("#start").hidden = false; $("#stop").hidden = true; log("INFO", "–", "Bot gestoppt"); save(); render(); setPhase("gestoppt"); };
@@ -1253,7 +1281,8 @@ async function serverView() {
     $("#srv").innerHTML = `<div class="row"><b>Konto: <span class="${d.equity >= d.startBal ? "up" : "down"}">${usd(d.equity)}</span> (Start ${usd(d.startBal)}, ${pct(r)})</b><span class="mut">${esc(d.version)} · seit ${new Date(d.since).toLocaleString("de-DE", {day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit"})}</span></div>
       <div class="row mut"><span>${d.trades} Trades · ${d.wins} Gewinne / ${d.losses} Verluste · Bilanz ${usd(d.pnl)}</span><span>Gehirn ${d.brain.n} gelernt · ${d.brain.acc}% richtig · Markt ${esc(d.lage)}</span></div>
       ${d.minProb ? `<div class="mut">Kaufschwelle ${d.minProb}%${d.tune ? " (selbst eingestellt)" : ""}${(d.days || []).length ? " · Tage: " + d.days.map(([k, v]) => `${k.slice(8, 10)}.${k.slice(5, 7)}. <span class="${v.pnl >= 0 ? "up" : "down"}">${usd(v.pnl)}</span> (${v.n})`).join(" · ") : ""}</div>` : ""}
-      ${d.tour ? `<div class="mut">🏆 Turnier: ${["A", "B", "C", "D"].map(k => { const v = d.tour[k]; return `${k} ${v ? `${v.n}× Ø <span class="${v.sum >= 0 ? "up" : "down"}">${pct(v.sum / v.n)}</span>` : "–"}`; }).join(" · ")}${d.tourRunning ? ` · ${d.tourRunning} laufen` : ""}</div>` : ""}
+      ${d.tour ? (() => { const R = Object.entries(d.tour).filter(([k]) => k.includes("|")).map(([k, v]) => ({k, n: v.n, avg: v.sum / v.n, wr: v.w / v.n * 100})).sort((a, b) => b.avg - a.avg).slice(0, 4);
+        return `<div class="mut">🏆 Beste Kombinationen: ${R.length ? R.map(r => `${r.k.split("|")[0]} ${esc(STRATS[r.k.split("|")[0]]?.name || "")} + ${esc(EXITS[r.k.split("|")[1]]?.name || "")}: <span class="${r.avg >= 0 ? "up" : "down"}">Ø ${pct(r.avg)}</span> (${r.n}×, ${r.wr.toFixed(0)}%)`).join(" · ") : "erste Ergebnisse in ca. 30 Min."}${d.tourRunning ? ` · ${d.tourRunning} laufen` : ""}</div>`; })() : ""}
       ${d.open.length ? `<div class="mut">Offen: ${d.open.map(o => `<b>$${esc(o.sym)}</b> ${o.mode === "lern" ? "(Lern-Trade) " : ""}<span class="${o.gain >= 0 ? "up" : "down"}">${pct(o.gain)}</span> seit ${o.min} Min.`).join(" · ")}</div>` : ""}
       ${d.last.length ? `<div class="log" style="height:auto;max-height:180px;margin-top:6px">${d.last.map(t => `<div style="grid-template-columns:60px 90px 70px minmax(0,1fr)"><span class="mut">${hhmm(t.t1)}</span><span><b>$${esc(t.sym)}</b></span><span class="${t.ret >= 0 ? "up" : "down"}">${pct(t.ret)}</span><span class="mut">${t.mode === "lern" ? "Lern-Trade · " : ""}${esc(t.why)}</span></div>`).join("")}</div>` : `<div class="note">Noch kein abgeschlossener Trade auf dem Server.</div>`}`;
   } catch (e) { $("#srv").innerHTML = `<div class="note">Server-Stand gerade nicht erreichbar.</div>`; }
