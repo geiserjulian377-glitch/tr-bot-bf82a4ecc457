@@ -1,5 +1,5 @@
 {
- "updated": 1796350508056,
+ "updated": 1796351709721,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -12,10 +12,10 @@
  "open": [],
  "last": [],
  "brain": {
-  "n": 3974,
+  "n": 4022,
   "acc": 71
  },
- "lage": "gefährlich",
+ "lage": "kalt",
  "tune": null,
  "minProb": 58,
  "rt": {
@@ -28,17 +28,17 @@
  "social": {
   "test": "CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
   "err": {
-   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-04T02:00:46.435Z\",\"path\":\"/coins/FAyVbACR",
+   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-03T17:36:39.552Z\",\"path\":\"/coins/9NrYqxtu",
    "public.api.bsky.app": "HTTP 403 <html><head><title>403 Forbidden</title><link href='//fonts.bunny.net/css?family"
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 2,
-   "api.bsky.app": 3,
-   "a.4cdn.org": 2
+   "api.coingecko.com": 5,
+   "api.bsky.app": 15,
+   "a.4cdn.org": 5
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 2,
+   "frontend-api-v3.pump.fun": 8,
    "public.api.bsky.app": 1
   },
   "last": "SQI: kaum Erwähnungen"
@@ -190,35 +190,133 @@
    "sum": 2.5326923076922996
   }
  },
- "tourRunning": 0,
+ "tourRunning": 1,
  "sm": {
-  "wallets": 2734,
+  "wallets": 2684,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 53,
     "wins": 38,
-    "pnl": 4568204
+    "pnl": 4743398
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 27,
-    "wins": 21,
-    "pnl": 804785
+    "wins": 22,
+    "pnl": 858152
    },
    {
     "a": "5g1mPDQMYUc7ic4DwaSGHkvgdykbFZsjiswR8eKfdn8E",
     "closed": 33,
     "wins": 26,
-    "pnl": 608313
+    "pnl": 613956
    }
   ]
  },
  "days": [],
- "shadows": 7,
- "scanned": 3861605,
+ "shadows": 8,
+ "scanned": 3878604,
  "log": [
+  [
+   1796351648420,
+   "INFO",
+   "–",
+   "Marktlage wechselt: gefährlich → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1796351600750,
+   "FILTER",
+   "BIRB",
+   " – aber (hart): Top-10-Halter 89%",
+   ""
+  ],
+  [
+   1796351459002,
+   "INFO",
+   "–",
+   "Scan: 139 frische Coins · 2 mit Kaufsignal · aussortiert: 67× zu alt · 30× Liquidität zu dünn · 9× Pump.fun-Startphase · 9× zu wenig Liquidität · 7× keine Website/Socials · 4× Fake-Handel · 4× zu wenig Volumen · 2× nicht",
+   ""
+  ],
+  [
+   1796351308240,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → gefährlich (keine Käufe)",
+   ""
+  ],
+  [
+   1796351278205,
+   "INFO",
+   "–",
+   "Marktlage wechselt: gefährlich → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1796351248207,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → gefährlich (keine Käufe)",
+   ""
+  ],
+  [
+   1796351149796,
+   "INFO",
+   "–",
+   "Scan: 136 frische Coins · 2 mit Kaufsignal · aussortiert: 63× zu alt · 33× Liquidität zu dünn · 9× Pump.fun-Startphase · 9× zu wenig Liquidität · 6× keine Website/Socials · 4× Fake-Handel · 3× zu wenig Volumen · 2× zu ju",
+   ""
+  ],
+  [
+   1796351148593,
+   "INFO",
+   "–",
+   "Marktlage wechselt: gefährlich → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1796351138275,
+   "INFO",
+   "WUDOLPH",
+   "Schatten-Trade ausgewertet: wäre −15.9% gewesen (Setup „momentum“, Gehirn schätzte 27%) – Gehirn lernt daraus",
+   ""
+  ],
+  [
+   1796351040717,
+   "FILTER",
+   "SPCX",
+   " – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled",
+   ""
+  ],
+  [
+   1796350895276,
+   "INFO",
+   "–",
+   "Vortraining fertig: 94 Lernbeispiele aus 9 Coins (letzte 5 Std., mit Phantom-Kosten 2.9% je Trade) · 35% wären Gewinner gewesen, Ø +0.2% – Gehirn angepasst",
+   ""
+  ],
+  [
+   1796350841031,
+   "FILTER",
+   "BIRB",
+   " – aber (hart): Top-10-Halter 89%",
+   ""
+  ],
+  [
+   1796350839343,
+   "INFO",
+   "–",
+   "Scan: 144 frische Coins · 1 mit Kaufsignal · aussortiert: 72× zu alt · 31× Liquidität zu dünn · 11× zu wenig Liquidität · 7× Pump.fun-Startphase · 6× keine Website/Socials · 4× zu wenig Volumen · 3× zu jung · 3× Fake-Han",
+   ""
+  ],
+  [
+   1796350529335,
+   "INFO",
+   "–",
+   "Scan: 144 frische Coins · 1 mit Kaufsignal · aussortiert: 70× zu alt · 32× Liquidität zu dünn · 12× zu wenig Liquidität · 5× Pump.fun-Startphase · 5× keine Website/Socials · 4× zu jung · 4× zu wenig Volumen · 3× Fake-Han",
+   ""
+  ],
   [
    1796350487512,
    "INFO",
@@ -294,104 +392,6 @@
    "INFO",
    "–",
    "Marktlage wechselt: gefährlich → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1796349834821,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → gefährlich (keine Käufe)",
-   ""
-  ],
-  [
-   1796349804853,
-   "INFO",
-   "SPCX",
-   "Schatten-Trade ausgewertet: wäre −3.3% gewesen (aussortiert wegen hart: Mint-Recht offen (neue Coins druckbar), Setup „sonstige“, Gehirn schätzte 15%) – Gehirn lernt daraus",
-   ""
-  ],
-  [
-   1796349615832,
-   "INFO",
-   "–",
-   "Scan: 134 frische Coins · 1 mit Kaufsignal · aussortiert: 63× zu alt · 31× Liquidität zu dünn · 13× zu wenig Liquidität · 6× keine Website/Socials · 5× Pump.fun-Startphase · 5× zu wenig Volumen · 2× nicht jagen · 2× Fake",
-   ""
-  ],
-  [
-   1796349406613,
-   "FILTER",
-   "pippin",
-   "Trending bei Jupiter – aber (hart): größter Halter besitzt 32%; Top-10-Halter 60%",
-   ""
-  ],
-  [
-   1796349384520,
-   "INFO",
-   "GRIFFAIN",
-   "Schatten-Trade ausgewertet: wäre −3.0% gewesen (aussortiert wegen Insider-Netzwerk erkannt, Setup „buyers“, Gehirn schätzte 9%) – Gehirn lernt daraus",
-   ""
-  ],
-  [
-   1796349367907,
-   "FILTER",
-   "BIRB",
-   "Kaufdruck 72%, Trending bei Jupiter – aber (hart): Top-10-Halter 89%",
-   ""
-  ],
-  [
-   1796349327838,
-   "FILTER",
-   "SPCX",
-   " – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled",
-   ""
-  ],
-  [
-   1796349315152,
-   "INFO",
-   "–",
-   "Scan: 125 frische Coins · 1 mit Kaufsignal · aussortiert: 56× zu alt · 30× Liquidität zu dünn · 13× zu wenig Liquidität · 6× keine Website/Socials · 5× Pump.fun-Startphase · 5× zu wenig Volumen · 2× zu jung · 1× Fake-Han",
-   ""
-  ],
-  [
-   1796349005979,
-   "INFO",
-   "–",
-   "Scan: 133 frische Coins · 0 mit Kaufsignal · aussortiert: 70× zu alt · 26× Liquidität zu dünn · 14× zu wenig Liquidität · 7× zu wenig Volumen · 5× Pump.fun-Startphase · 3× keine Website/Socials · 2× nicht jagen · 2× zu w",
-   ""
-  ],
-  [
-   1796348874793,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1796348804753,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1796348767633,
-   "FILTER",
-   "BIRB",
-   "Trending bei Jupiter – aber (hart): Top-10-Halter 89%",
-   ""
-  ],
-  [
-   1796348754605,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1796348696573,
-   "INFO",
-   "–",
-   "Scan: 129 frische Coins · 1 mit Kaufsignal · aussortiert: 52× zu alt · 36× Liquidität zu dünn · 13× zu wenig Liquidität · 7× Pump.fun-Startphase · 6× zu wenig Volumen · 6× keine Website/Socials · 2× zu jung · 2× nicht ja",
    ""
   ]
  ]
