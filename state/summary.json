@@ -1,5 +1,5 @@
 {
- "updated": 1796421845223,
+ "updated": 1796422629815,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -15,7 +15,7 @@
   "n": 4295,
   "acc": 70
  },
- "lage": "gefährlich",
+ "lage": "kalt",
  "tune": null,
  "minProb": 58,
  "rt": {
@@ -33,15 +33,15 @@
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 11,
-   "api.bsky.app": 47,
-   "a.4cdn.org": 14
+   "api.coingecko.com": 13,
+   "api.bsky.app": 51,
+   "a.4cdn.org": 16
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 18,
+   "frontend-api-v3.pump.fun": 20,
    "public.api.bsky.app": 1
   },
-  "last": "CHAD: 7 Bluesky-Beiträge/Std. (7 Leute)"
+  "last": "CHAD: 5 Bluesky-Beiträge/Std. (5 Leute)"
  },
  "tour": {
   "A": {
@@ -190,35 +190,91 @@
    "sum": 2.5326923076922996
   }
  },
- "tourRunning": 0,
+ "tourRunning": 1,
  "sm": {
-  "wallets": 2500,
+  "wallets": 2649,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 59,
     "wins": 43,
-    "pnl": 7116572
+    "pnl": 7146960
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 32,
-    "wins": 22,
-    "pnl": 1582782
+    "wins": 21,
+    "pnl": 1586319
    },
    {
     "a": "5g1mPDQMYUc7ic4DwaSGHkvgdykbFZsjiswR8eKfdn8E",
     "closed": 37,
     "wins": 32,
-    "pnl": 1011001
+    "pnl": 1005291
    }
   ]
  },
  "days": [],
  "shadows": 8,
- "scanned": 4804915,
+ "scanned": 4815949,
  "log": [
+  [
+   1796422626772,
+   "INFO",
+   "–",
+   "Bot gestoppt",
+   ""
+  ],
+  [
+   1796422528927,
+   "INFO",
+   "–",
+   "Marktlage wechselt: gefährlich → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1796422498958,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → gefährlich (keine Käufe)",
+   ""
+  ],
+  [
+   1796422458926,
+   "INFO",
+   "–",
+   "Marktlage wechselt: gefährlich → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1796422430813,
+   "INFO",
+   "–",
+   "Scan: 142 frische Coins · 0 mit Kaufsignal · aussortiert: 63× zu alt · 33× Liquidität zu dünn · 17× zu wenig Liquidität · 14× Pump.fun-Startphase · 5× zu wenig Volumen · 4× keine Website/Socials · 2× zu wenig Netto-Käufe",
+   ""
+  ],
+  [
+   1796422288981,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → gefährlich (keine Käufe)",
+   ""
+  ],
+  [
+   1796422278922,
+   "INFO",
+   "–",
+   "Marktlage wechselt: gefährlich → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1796422130060,
+   "INFO",
+   "–",
+   "Scan: 143 frische Coins · 0 mit Kaufsignal · aussortiert: 62× zu alt · 34× Liquidität zu dünn · 16× zu wenig Liquidität · 14× Pump.fun-Startphase · 6× zu wenig Volumen · 5× keine Website/Socials · 2× zu jung",
+   ""
+  ],
   [
    1796421831195,
    "FILTER",
@@ -336,62 +392,6 @@
    "INFO",
    "Buttcoin",
    "Schatten-Trade ausgewertet: wäre −3.2% gewesen (aussortiert wegen Insider-Netzwerk erkannt, Setup „momentum“, Gehirn schätzte 21%) – Gehirn lernt daraus",
-   ""
-  ],
-  [
-   1796420462335,
-   "FILTER",
-   "BIRB",
-   " – aber (hart): Top-10-Halter 87%",
-   ""
-  ],
-  [
-   1796420460471,
-   "FILTER",
-   "SPCX",
-   "Kaufdruck 60%, Trending bei Jupiter, 19 Netto-Käufer, Kaufvol. 1.5× Verkauf – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: ",
-   ""
-  ],
-  [
-   1796420338973,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1796420308950,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1796420299782,
-   "INFO",
-   "–",
-   "Scan: 134 frische Coins · 1 mit Kaufsignal · aussortiert: 54× zu alt · 38× Liquidität zu dünn · 14× zu wenig Liquidität · 11× Pump.fun-Startphase · 5× zu wenig Volumen · 4× keine Website/Socials · 3× zu jung · 1× Halter ",
-   ""
-  ],
-  [
-   1796420278979,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1796420248946,
-   "INFO",
-   "VINE",
-   "Turnier A (Momentum): Zeit 10 Min. −0.7% · Scalp +8 −1.2% · Standard −3.3% · Schnell +12 −3.3% · Nachziehen −3.8% – am besten: Zeit 10 Min.",
-   ""
-  ],
-  [
-   1796420039017,
-   "INFO",
-   "TROLL",
-   "Turnier A (Momentum): Zeit 10 Min. −1.7% · Scalp +8 +0.4% · Standard +1.7% · Schnell +12 +1.7% · Nachziehen +1.5% – am besten: Standard",
    ""
   ]
  ]
