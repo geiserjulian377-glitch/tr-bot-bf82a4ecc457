@@ -1,5 +1,5 @@
 {
- "updated": 1796343199292,
+ "updated": 1796343294267,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -28,17 +28,17 @@
  "social": {
   "test": "CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
   "err": {
-   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-03T17:36:39.552Z\",\"path\":\"/coins/9NrYqxtu",
+   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-03T03:23:31.179Z\",\"path\":\"/coins/AXprSUbB",
    "public.api.bsky.app": "HTTP 403 <html><head><title>403 Forbidden</title><link href='//fonts.bunny.net/css?family"
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 18,
-   "api.bsky.app": 63,
-   "a.4cdn.org": 19
+   "api.coingecko.com": 2,
+   "api.bsky.app": 3,
+   "a.4cdn.org": 2
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 21,
+   "frontend-api-v3.pump.fun": 2,
    "public.api.bsky.app": 1
   },
   "last": "SQI: kaum Erwähnungen"
@@ -75,9 +75,9 @@
    "sum": -304.3171147083525
   },
   "A|E4": {
-   "n": 61,
+   "n": 62,
    "w": 13,
-   "sum": -220.3261511327162
+   "sum": -223.66667976707743
   },
   "A|E5": {
    "n": 60,
@@ -187,7 +187,7 @@
  },
  "tourRunning": 5,
  "sm": {
-  "wallets": 2516,
+  "wallets": 2554,
   "smart": 60,
   "top": [
    {
@@ -212,8 +212,22 @@
  },
  "days": [],
  "shadows": 10,
- "scanned": 3767090,
+ "scanned": 3767852,
  "log": [
+  [
+   1796343273286,
+   "INFO",
+   "–",
+   "Social-Quellen: CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
+   ""
+  ],
+  [
+   1796343234060,
+   "INFO",
+   "–",
+   "Bot gestartet (Testmodus, v17)",
+   ""
+  ],
   [
    1796343196233,
    "INFO",
@@ -373,20 +387,6 @@
    "INFO",
    "–",
    "Scan: 127 frische Coins · 3 mit Kaufsignal · aussortiert: 47× zu alt · 35× Liquidität zu dünn · 11× Pump.fun-Startphase · 11× zu wenig Liquidität · 6× zu wenig Volumen · 5× keine Website/Socials · 2× Fake-Handel · 2× zu ",
-   ""
-  ],
-  [
-   1796340955434,
-   "INFO",
-   "FALQ",
-   "Turnier A (Momentum): Schnell +12 −10.3% · Scalp +8 −10.3% · Standard −16.9% · Zeit 10 Min. −16.9% · Nachziehen −16.9% – am besten: Schnell +12",
-   ""
-  ],
-  [
-   1796340955434,
-   "INFO",
-   "FALQ",
-   "Schatten-Trade ausgewertet: wäre −15.9% gewesen (Setup „buyers+momentum“, Gehirn schätzte 29%) – Gehirn lernt daraus",
    ""
   ]
  ]
