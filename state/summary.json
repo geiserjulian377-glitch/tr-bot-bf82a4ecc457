@@ -1,5 +1,5 @@
 {
- "updated": 1796458214965,
+ "updated": 1796459416533,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -34,12 +34,12 @@
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 5,
+   "api.coingecko.com": 9,
    "api.bsky.app": 5,
-   "a.4cdn.org": 5
+   "a.4cdn.org": 9
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 3,
+   "frontend-api-v3.pump.fun": 6,
    "public.api.bsky.app": 1,
    "api.bsky.app": 2
   },
@@ -72,14 +72,14 @@
    "sum": -586.918915842693
   },
   "A|E3": {
-   "n": 143,
+   "n": 145,
    "w": 29,
-   "sum": -658.2087803992856
+   "sum": -663.840001342935
   },
   "A|E4": {
-   "n": 143,
+   "n": 145,
    "w": 22,
-   "sum": -615.0079687897089
+   "sum": -621.9441670449073
   },
   "A|E5": {
    "n": 143,
@@ -117,9 +117,9 @@
    "sum": 10.117045569180714
   },
   "E|E4": {
-   "n": 16,
+   "n": 17,
    "w": 0,
-   "sum": -83.499226612555
+   "sum": -86.7704809217568
   },
   "E|E3": {
    "n": 16,
@@ -192,35 +192,112 @@
    "sum": 2.5326923076922996
   }
  },
- "tourRunning": 2,
+ "tourRunning": 4,
  "sm": {
-  "wallets": 2599,
+  "wallets": 2532,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 60,
-    "wins": 45,
-    "pnl": 8137383
+    "wins": 46,
+    "pnl": 8135369
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 35,
     "wins": 21,
-    "pnl": 2335819
+    "pnl": 2367891
    },
    {
     "a": "5g1mPDQMYUc7ic4DwaSGHkvgdykbFZsjiswR8eKfdn8E",
     "closed": 38,
     "wins": 34,
-    "pnl": 1175248
+    "pnl": 1175679
    }
   ]
  },
  "days": [],
  "shadows": 11,
- "scanned": 5303804,
+ "scanned": 5318877,
  "log": [
+  [
+   1796459374471,
+   "INFO",
+   "–",
+   "Scan: 128 frische Coins · 2 mit Kaufsignal · aussortiert: 48× zu alt · 34× Liquidität zu dünn · 23× zu wenig Liquidität · 9× zu wenig Volumen · 5× Pump.fun-Startphase · 1× nicht jagen · 1× keine Website/Socials",
+   ""
+  ],
+  [
+   1796459264879,
+   "FILTER",
+   "ZEREBRO",
+   "Kaufdruck 84%, Trending bei Jupiter – aber (hart): größter Halter besitzt 46%; Top-10-Halter 72%",
+   ""
+  ],
+  [
+   1796459145852,
+   "FILTER",
+   "arc",
+   " – aber (hart): Top-10-Halter 66%",
+   ""
+  ],
+  [
+   1796459074268,
+   "INFO",
+   "–",
+   "Scan: 126 frische Coins · 1 mit Kaufsignal · aussortiert: 48× zu alt · 35× Liquidität zu dünn · 22× zu wenig Liquidität · 6× Pump.fun-Startphase · 5× zu wenig Volumen · 5× zu wenig Netto-Käufer · 1× Fake-Handel · 1× Verk",
+   ""
+  ],
+  [
+   1796458865649,
+   "FILTER",
+   "BIRB",
+   "Kaufdruck 74%, Trending bei Jupiter – aber (hart): Top-10-Halter 88%",
+   ""
+  ],
+  [
+   1796458847017,
+   "FILTER",
+   "SPCX",
+   " – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled",
+   ""
+  ],
+  [
+   1796458773834,
+   "INFO",
+   "–",
+   "Scan: 121 frische Coins · 2 mit Kaufsignal · aussortiert: 52× zu alt · 28× Liquidität zu dünn · 22× zu wenig Liquidität · 6× zu wenig Volumen · 5× Pump.fun-Startphase · 1× Entwickler hat 26897 Coins erstellt (Serien-Laun",
+   ""
+  ],
+  [
+   1796458656391,
+   "FILTER",
+   "ZEREBRO",
+   " – aber (hart): größter Halter besitzt 46%; Top-10-Halter 72%",
+   ""
+  ],
+  [
+   1796458464645,
+   "INFO",
+   "–",
+   "Scan: 124 frische Coins · 1 mit Kaufsignal · aussortiert: 47× zu alt · 34× Liquidität zu dünn · 20× zu wenig Liquidität · 6× zu wenig Volumen · 4× Pump.fun-Startphase · 3× zu wenig Netto-Käufer · 2× zu jung · 2× keine We",
+   ""
+  ],
+  [
+   1796458256564,
+   "FILTER",
+   "BIRB",
+   "Kaufdruck 62% – aber (hart): Top-10-Halter 88%",
+   ""
+  ],
+  [
+   1796458235308,
+   "FILTER",
+   "SPCX",
+   "echter Handel (Score 91, 20 echte Käufer) – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr:",
+   ""
+  ],
   [
    1796458193617,
    "INFO",
@@ -317,83 +394,6 @@
    "FILTER",
    "BIRB",
    " – aber (hart): Top-10-Halter 88%",
-   ""
-  ],
-  [
-   1796457254042,
-   "INFO",
-   "–",
-   "Scan: 123 frische Coins · 2 mit Kaufsignal · aussortiert: 48× zu alt · 38× Liquidität zu dünn · 22× zu wenig Liquidität · 5× zu wenig Volumen · 3× Pump.fun-Startphase · 2× zu wenig Netto-Käufer · 1× nicht jagen · 1× kein",
-   ""
-  ],
-  [
-   1796457163254,
-   "INFO",
-   "–",
-   "Vortraining fertig: 53 Lernbeispiele aus 6 Coins (letzte 5 Std., mit Phantom-Kosten 2.9% je Trade) · 26% wären Gewinner gewesen, Ø −3.7% – Gehirn angepasst",
-   ""
-  ],
-  [
-   1796457134119,
-   "INFO",
-   "VINE",
-   "Turnier D (Ruhiger Trend): Zeit 10 Min. −0.4% · Scalp +8 +0.6% · Standard −0.6% · Schnell +12 −0.6% · Nachziehen −2.8% – am besten: Scalp +8",
-   ""
-  ],
-  [
-   1796457096732,
-   "FILTER",
-   "ZEREBRO",
-   "Kaufdruck 68%, Trending bei Jupiter – aber (hart): größter Halter besitzt 46%; Top-10-Halter 72%",
-   ""
-  ],
-  [
-   1796456992810,
-   "INFO",
-   "–",
-   "Social-Quellen: CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
-   ""
-  ],
-  [
-   1796456985304,
-   "FILTER",
-   "SPCX",
-   "echter Handel (Score 91, 22 echte Käufer) – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr:",
-   ""
-  ],
-  [
-   1796456953325,
-   "INFO",
-   "–",
-   "Bot gestartet (Testmodus, v17)",
-   ""
-  ],
-  [
-   1796456949933,
-   "INFO",
-   "–",
-   "Scan: 123 frische Coins · 0 mit Kaufsignal · aussortiert: 48× zu alt · 36× Liquidität zu dünn · 21× zu wenig Liquidität · 7× zu wenig Volumen · 3× Pump.fun-Startphase · 3× zu wenig Netto-Käufer · 1× zu jung · 1× Fake-Han",
-   ""
-  ],
-  [
-   1796456949049,
-   "INFO",
-   "–",
-   "Bot gestoppt",
-   ""
-  ],
-  [
-   1796456919015,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1796456729238,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
    ""
   ]
  ]
