@@ -1,5 +1,5 @@
 {
- "updated": 1796552784652,
+ "updated": 1796553986700,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -12,10 +12,10 @@
  "open": [],
  "last": [],
  "brain": {
-  "n": 4830,
+  "n": 4831,
   "acc": 70
  },
- "lage": "heiß",
+ "lage": "normal",
  "tune": null,
  "minProb": 58,
  "rt": {
@@ -33,15 +33,15 @@
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 5,
-   "api.bsky.app": 11,
-   "a.4cdn.org": 6
+   "api.coingecko.com": 8,
+   "api.bsky.app": 19,
+   "a.4cdn.org": 10
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 5,
+   "frontend-api-v3.pump.fun": 9,
    "public.api.bsky.app": 1
   },
-  "last": "pippin: 3 Bluesky-Beiträge/Std. (3 Leute)"
+  "last": "pippin: 2 Bluesky-Beiträge/Std. (2 Leute)"
  },
  "tour": {
   "A": {
@@ -65,14 +65,14 @@
    "sum": -200.14453298157864
   },
   "A|E2": {
-   "n": 194,
+   "n": 196,
    "w": 43,
-   "sum": -857.6570562190524
+   "sum": -870.4374736332072
   },
   "A|E3": {
-   "n": 195,
+   "n": 196,
    "w": 38,
-   "sum": -854.9681957253326
+   "sum": -863.6896378266081
   },
   "A|E4": {
    "n": 195,
@@ -100,9 +100,9 @@
    "sum": 16.14977334542157
   },
   "A|E1": {
-   "n": 194,
+   "n": 195,
    "w": 36,
-   "sum": -1113.4106258956626
+   "sum": -1116.2446990744343
   },
   "C|E1": {
    "n": 4,
@@ -135,9 +135,9 @@
    "sum": -98.24605387990377
   },
   "E|E5": {
-   "n": 28,
+   "n": 29,
    "w": 5,
-   "sum": -99.90403883046629
+   "sum": -101.12663380935986
   },
   "D|E3": {
    "n": 20,
@@ -192,33 +192,138 @@
  },
  "tourRunning": 2,
  "sm": {
-  "wallets": 2566,
+  "wallets": 2506,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 62,
     "wins": 48,
-    "pnl": 10204990
+    "pnl": 10160922
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 35,
     "wins": 22,
-    "pnl": 2751067
+    "pnl": 2721253
    },
    {
     "a": "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT",
     "closed": 231,
     "wins": 161,
-    "pnl": 1390818
+    "pnl": 1389610
    }
   ]
  },
  "days": [],
- "shadows": 6,
- "scanned": 6532596,
+ "shadows": 7,
+ "scanned": 6547772,
  "log": [
+  [
+   1796553969497,
+   "INFO",
+   "–",
+   "Scan: 130 frische Coins · 2 mit Kaufsignal · aussortiert: 54× zu alt · 32× Liquidität zu dünn · 18× zu wenig Liquidität · 8× Pump.fun-Startphase · 5× zu wenig Volumen · 5× keine Website/Socials · 2× zu jung · 1× nicht ja",
+   ""
+  ],
+  [
+   1796553941500,
+   "FILTER",
+   "BIRB",
+   "Kaufdruck 62% – aber (hart): Top-10-Halter 88%",
+   ""
+  ],
+  [
+   1796553718769,
+   "INFO",
+   "–",
+   "Marktlage wechselt: heiß → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1796553659631,
+   "INFO",
+   "–",
+   "Scan: 118 frische Coins · 2 mit Kaufsignal · aussortiert: 42× zu alt · 34× Liquidität zu dünn · 16× zu wenig Liquidität · 8× Pump.fun-Startphase · 4× zu wenig Volumen · 4× keine Website/Socials · 3× zu jung · 2× nicht ja",
+   ""
+  ],
+  [
+   1796553658907,
+   "INFO",
+   "ZEREBRO",
+   "Schatten-Trade ausgewertet: wäre −2.2% gewesen (aussortiert wegen hart: größter Halter besitzt 46%, Setup „buyers“, Gehirn schätzte 1%) – Gehirn lernt daraus",
+   ""
+  ],
+  [
+   1796553608752,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → heiß (normaler Betrieb)",
+   ""
+  ],
+  [
+   1796553572012,
+   "FILTER",
+   "arc",
+   "Kaufdruck 63%, Trending bei Jupiter – aber (hart): Top-10-Halter 65%",
+   ""
+  ],
+  [
+   1796553569165,
+   "INFO",
+   "–",
+   "Marktlage wechselt: heiß → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1796553491677,
+   "FILTER",
+   "AVA",
+   "Kaufdruck 61% – aber (hart): Top-10-Halter 72%",
+   ""
+  ],
+  [
+   1796553350734,
+   "INFO",
+   "–",
+   "Scan: 127 frische Coins · 2 mit Kaufsignal · aussortiert: 52× zu alt · 34× Liquidität zu dünn · 17× zu wenig Liquidität · 7× Pump.fun-Startphase · 6× zu wenig Volumen · 5× keine Website/Socials · 2× zu jung · 1× Liquidit",
+   ""
+  ],
+  [
+   1796553340346,
+   "FILTER",
+   "BIRB",
+   "Trending bei Jupiter – aber (hart): Top-10-Halter 88%",
+   ""
+  ],
+  [
+   1796553248980,
+   "INFO",
+   "pippin",
+   "Turnier E (Smart Money): Zeit 10 Min. −3.0% · Scalp +8 −2.1% · Standard −1.3% · Schnell +12 −1.3% · Nachziehen −1.2% – am besten: Nachziehen",
+   ""
+  ],
+  [
+   1796553049800,
+   "INFO",
+   "–",
+   "Scan: 129 frische Coins · 1 mit Kaufsignal · aussortiert: 57× zu alt · 30× Liquidität zu dünn · 17× zu wenig Liquidität · 8× Pump.fun-Startphase · 6× zu wenig Volumen · 5× keine Website/Socials · 1× zu jung · 1× Liquidit",
+   ""
+  ],
+  [
+   1796552900720,
+   "FILTER",
+   "arc",
+   "Kaufdruck 93%, Trending bei Jupiter – aber (hart): Top-10-Halter 65%",
+   ""
+  ],
+  [
+   1796552891130,
+   "FILTER",
+   "AVA",
+   " – aber (hart): Top-10-Halter 72%",
+   ""
+  ],
   [
    1796552739337,
    "INFO",
@@ -287,111 +392,6 @@
    "FILTER",
    "AVA",
    "Trending bei Jupiter – aber (hart): Top-10-Halter 72%",
-   ""
-  ],
-  [
-   1796551851000,
-   "FILTER",
-   "ZEREBRO",
-   "Kaufdruck 78%, Trending bei Jupiter – aber (hart): größter Halter besitzt 46%; Top-10-Halter 72%",
-   ""
-  ],
-  [
-   1796551809709,
-   "INFO",
-   "–",
-   "Scan: 139 frische Coins · 0 mit Kaufsignal · aussortiert: 61× zu alt · 39× Liquidität zu dünn · 17× zu wenig Liquidität · 7× zu wenig Volumen · 6× Pump.fun-Startphase · 3× keine Website/Socials · 2× zu jung · 1× Liquidit",
-   ""
-  ],
-  [
-   1796551709121,
-   "INFO",
-   "–",
-   "Marktlage wechselt: heiß → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1796551658772,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → heiß (normaler Betrieb)",
-   ""
-  ],
-  [
-   1796551648782,
-   "INFO",
-   "–",
-   "Marktlage wechselt: heiß → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1796551598767,
-   "INFO",
-   "arc",
-   "Schatten-Trade ausgewertet: wäre −1.9% gewesen (aussortiert wegen hart: Top-10-Halter 65%, Setup „spike“, Gehirn schätzte 0%) – Gehirn lernt daraus",
-   ""
-  ],
-  [
-   1796551500018,
-   "INFO",
-   "–",
-   "Scan: 124 frische Coins · 1 mit Kaufsignal · aussortiert: 52× zu alt · 36× Liquidität zu dünn · 17× zu wenig Liquidität · 6× Pump.fun-Startphase · 5× zu wenig Volumen · 3× keine Website/Socials · 1× zu jung · 1× Verkaufs",
-   ""
-  ],
-  [
-   1796551458755,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → heiß (normaler Betrieb)",
-   ""
-  ],
-  [
-   1796551331336,
-   "FILTER",
-   "BIRB",
-   " – aber (hart): Top-10-Halter 88%",
-   ""
-  ],
-  [
-   1796551191272,
-   "FILTER",
-   "arc",
-   "Kaufdruck 100% – aber (hart): Top-10-Halter 65%",
-   ""
-  ],
-  [
-   1796551190046,
-   "INFO",
-   "–",
-   "Scan: 127 frische Coins · 0 mit Kaufsignal · aussortiert: 58× zu alt · 30× Liquidität zu dünn · 15× zu wenig Liquidität · 9× zu wenig Volumen · 7× Pump.fun-Startphase · 3× keine Website/Socials · 1× zu jung · 1× Liquidit",
-   ""
-  ],
-  [
-   1796550889578,
-   "INFO",
-   "–",
-   "Scan: 131 frische Coins · 1 mit Kaufsignal · aussortiert: 63× zu alt · 30× Liquidität zu dünn · 16× zu wenig Liquidität · 9× zu wenig Volumen · 6× Pump.fun-Startphase · 2× keine Website/Socials · 1× Liquidität fällt · 1×",
-   ""
-  ],
-  [
-   1796550698771,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1796550629759,
-   "FILTER",
-   "BIRB",
-   "Trending bei Jupiter – aber (hart): Top-10-Halter 88%",
-   ""
-  ],
-  [
-   1796550590800,
-   "FILTER",
-   "AVA",
-   "Volumen-Spike 7.1× – aber (hart): Top-10-Halter 72%",
    ""
   ]
  ]
