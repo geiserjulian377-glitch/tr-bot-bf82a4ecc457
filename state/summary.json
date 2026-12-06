@@ -1,5 +1,5 @@
 {
- "updated": 1796581079558,
+ "updated": 1796581624339,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -33,15 +33,15 @@
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 15,
-   "api.bsky.app": 45,
-   "a.4cdn.org": 15
+   "api.coingecko.com": 16,
+   "api.bsky.app": 47,
+   "a.4cdn.org": 16
   },
   "fail": {
    "frontend-api-v3.pump.fun": 9,
    "public.api.bsky.app": 1
   },
-  "last": "pippin: 2 Bluesky-Beiträge/Std. (2 Leute)"
+  "last": "MINT: 22 Bluesky-Beiträge/Std. (22 Leute)"
  },
  "tour": {
   "A": {
@@ -65,9 +65,9 @@
    "sum": -200.14453298157864
   },
   "A|E2": {
-   "n": 213,
+   "n": 214,
    "w": 46,
-   "sum": -1003.0543335035826
+   "sum": -1005.0543335035826
   },
   "A|E3": {
    "n": 214,
@@ -100,9 +100,9 @@
    "sum": 16.14977334542157
   },
   "A|E1": {
-   "n": 213,
+   "n": 214,
    "w": 39,
-   "sum": -1302.3565409778894
+   "sum": -1304.3565409778894
   },
   "C|E1": {
    "n": 4,
@@ -115,9 +115,9 @@
    "sum": 10.117045569180714
   },
   "E|E4": {
-   "n": 29,
+   "n": 30,
    "w": 0,
-   "sum": -126.40185274646879
+   "sum": -130.2570766270658
   },
   "E|E3": {
    "n": 29,
@@ -192,33 +192,68 @@
  },
  "tourRunning": 2,
  "sm": {
-  "wallets": 2786,
+  "wallets": 2564,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 62,
     "wins": 48,
-    "pnl": 11220138
+    "pnl": 11164284
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 35,
     "wins": 24,
-    "pnl": 2984707
+    "pnl": 3053651
    },
    {
     "a": "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT",
-    "closed": 241,
-    "wins": 165,
-    "pnl": 1424761
+    "closed": 242,
+    "wins": 166,
+    "pnl": 1424152
    }
   ]
  },
  "days": [],
  "shadows": 8,
- "scanned": 6900947,
+ "scanned": 6908181,
  "log": [
+  [
+   1796581621288,
+   "INFO",
+   "–",
+   "Bot gestoppt",
+   ""
+  ],
+  [
+   1796581492290,
+   "INFO",
+   "–",
+   "Scan: 126 frische Coins · 0 mit Kaufsignal · aussortiert: 56× zu alt · 29× Liquidität zu dünn · 11× zu wenig Liquidität · 8× Pump.fun-Startphase · 8× zu wenig Volumen · 5× keine Website/Socials · 3× Fake-Handel · 2× nich",
+   ""
+  ],
+  [
+   1796581293118,
+   "FILTER",
+   "ZEREBRO",
+   "Kaufdruck 75%, Trending bei Jupiter – aber (hart): größter Halter besitzt 46%; Top-10-Halter 72%",
+   ""
+  ],
+  [
+   1796581274693,
+   "FILTER",
+   "SPCX",
+   "Trending bei Jupiter – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority sti",
+   ""
+  ],
+  [
+   1796581181940,
+   "INFO",
+   "–",
+   "Scan: 138 frische Coins · 2 mit Kaufsignal · aussortiert: 71× zu alt · 30× Liquidität zu dünn · 12× zu wenig Liquidität · 8× Pump.fun-Startphase · 4× keine Website/Socials · 4× zu wenig Volumen · 3× Fake-Handel · 1× Entw",
+   ""
+  ],
   [
    1796580872095,
    "INFO",
@@ -357,41 +392,6 @@
    "INFO",
    "–",
    "Scan: 125 frische Coins · 1 mit Kaufsignal · aussortiert: 58× zu alt · 32× Liquidität zu dünn · 14× zu wenig Liquidität · 6× Pump.fun-Startphase · 6× zu wenig Volumen · 2× zu jung · 1× Fake-Handel · 1× nicht jagen · 1× k",
-   ""
-  ],
-  [
-   1796578943391,
-   "FILTER",
-   "BIRB",
-   " – aber (hart): Top-10-Halter 87%",
-   ""
-  ],
-  [
-   1796578843372,
-   "FILTER",
-   "SPCX",
-   "echter Handel (Score 91, 48 echte Käufer) – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr:",
-   ""
-  ],
-  [
-   1796578742378,
-   "INFO",
-   "–",
-   "Scan: 120 frische Coins · 1 mit Kaufsignal · aussortiert: 53× zu alt · 30× Liquidität zu dünn · 13× zu wenig Liquidität · 6× Pump.fun-Startphase · 4× keine Website/Socials · 3× zu wenig Volumen · 2× nicht jagen · 2× zu j",
-   ""
-  ],
-  [
-   1796578692700,
-   "INFO",
-   "SPCX",
-   "Schatten-Trade ausgewertet: wäre −3.0% gewesen (aussortiert wegen hart: Mint-Recht offen (neue Coins druckbar), Setup „buyers+spike“, Gehirn schätzte 11%) – Gehirn lernt daraus",
-   ""
-  ],
-  [
-   1796578651726,
-   "INFO",
-   "BIRB",
-   "Schatten-Trade ausgewertet: wäre −3.8% gewesen (aussortiert wegen hart: Top-10-Halter 87%, Setup „buyers“, Gehirn schätzte 0%) – Gehirn lernt daraus",
    ""
   ]
  ]
