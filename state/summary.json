@@ -1,5 +1,5 @@
 {
- "updated": 1796815895808,
+ "updated": 1796817097783,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -12,7 +12,7 @@
  "open": [],
  "last": [],
  "brain": {
-  "n": 5817,
+  "n": 5818,
   "acc": 71
  },
  "lage": "normal",
@@ -28,20 +28,20 @@
  "social": {
   "test": "CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
   "err": {
-   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-09T05:17:38.529Z\",\"path\":\"/coins/63SErNtB",
+   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-09T04:21:39.600Z\",\"path\":\"/coins/6AJcP7wu",
    "public.api.bsky.app": "HTTP 403 <html><head><title>403 Forbidden</title><link href='//fonts.bunny.net/css?family"
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 3,
-   "api.bsky.app": 7,
-   "a.4cdn.org": 3
+   "api.coingecko.com": 7,
+   "api.bsky.app": 21,
+   "a.4cdn.org": 7
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 4,
+   "frontend-api-v3.pump.fun": 11,
    "public.api.bsky.app": 1
   },
-  "last": "LDR: kaum Erwähnungen"
+  "last": "VINE: 10 Bluesky-Beiträge/Std. (10 Leute)"
  },
  "tour": {
   "A": {
@@ -75,14 +75,14 @@
    "sum": -1269.8273776614383
   },
   "A|E4": {
-   "n": 306,
+   "n": 307,
    "w": 43,
-   "sum": -1159.2728683622704
+   "sum": -1160.829750112478
   },
   "A|E5": {
-   "n": 305,
+   "n": 306,
    "w": 56,
-   "sum": -1362.3716268077176
+   "sum": -1373.4914711656943
   },
   "C|E3": {
    "n": 7,
@@ -100,9 +100,9 @@
    "sum": 2.188665068148836
   },
   "A|E1": {
-   "n": 305,
+   "n": 306,
    "w": 60,
-   "sum": -1510.5033363734572
+   "sum": -1514.667927813146
   },
   "C|E1": {
    "n": 7,
@@ -192,33 +192,131 @@
  },
  "tourRunning": 1,
  "sm": {
-  "wallets": 2691,
+  "wallets": 2968,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 67,
     "wins": 50,
-    "pnl": 13461338
+    "pnl": 13491384
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
-    "closed": 35,
+    "closed": 36,
     "wins": 25,
-    "pnl": 5119375
+    "pnl": 5159974
    },
    {
     "a": "5g1mPDQMYUc7ic4DwaSGHkvgdykbFZsjiswR8eKfdn8E",
     "closed": 42,
     "wins": 36,
-    "pnl": 1738837
+    "pnl": 1755320
    }
   ]
  },
  "days": [],
- "shadows": 4,
- "scanned": 9908827,
+ "shadows": 5,
+ "scanned": 9924296,
  "log": [
+  [
+   1796817048689,
+   "INFO",
+   "LDR",
+   "Turnier A (Momentum): Zeit 10 Min. −7.2% · Schnell +12 −10.8% · Scalp +8 −10.8% · Nachziehen −11.1% · Standard −4.2% – am besten: Standard",
+   ""
+  ],
+  [
+   1796816994342,
+   "INFO",
+   "CASH",
+   "Schatten-Trade ausgewertet: wäre −2.9% gewesen (aussortiert wegen hart: Gefahr: Mint Authority still enabled, Setup „buyers“, Gehirn schätzte 5%) – Gehirn lernt daraus",
+   ""
+  ],
+  [
+   1796816934935,
+   "INFO",
+   "–",
+   "Scan: 124 frische Coins · 1 mit Kaufsignal · aussortiert: 59× zu alt · 28× Liquidität zu dünn · 14× zu wenig Liquidität · 8× Pump.fun-Startphase · 6× zu wenig Volumen · 3× keine Website/Socials · 1× nicht jagen · 1× Liqu",
+   ""
+  ],
+  [
+   1796816857204,
+   "FILTER",
+   "SPCX",
+   " – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled",
+   ""
+  ],
+  [
+   1796816856130,
+   "FILTER",
+   "ForeFork",
+   "Kaufdruck 70%, Trending (Boost) – aber (hart): Gefahr: Creator history of rugged tokens",
+   ""
+  ],
+  [
+   1796816806246,
+   "FILTER",
+   "CASH",
+   " – aber (hart): Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled; größter Halter besitzt 61%; Top-10-Halter 79%",
+   ""
+  ],
+  [
+   1796816625866,
+   "INFO",
+   "–",
+   "Scan: 133 frische Coins · 2 mit Kaufsignal · aussortiert: 61× zu alt · 31× Liquidität zu dünn · 15× zu wenig Liquidität · 9× zu wenig Volumen · 8× Pump.fun-Startphase · 3× keine Website/Socials · 1× Entwickler hat 302 Co",
+   ""
+  ],
+  [
+   1796816315177,
+   "INFO",
+   "–",
+   "Scan: 132 frische Coins · 2 mit Kaufsignal · aussortiert: 62× zu alt · 32× Liquidität zu dünn · 14× zu wenig Liquidität · 8× Pump.fun-Startphase · 7× zu wenig Volumen · 3× keine Website/Socials · 1× nicht jagen",
+   ""
+  ],
+  [
+   1796816198596,
+   "FILTER",
+   "CASH",
+   " – aber (hart): Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled; größter Halter besitzt 61%; Top-10-Halter 79%",
+   ""
+  ],
+  [
+   1796816134133,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1796816044130,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1796816038261,
+   "FILTER",
+   "SPCX",
+   "Volumen-Spike 4.0×, Kaufdruck 83%, Trending bei Jupiter, 27 Netto-Käufer, Kaufvol. 1.3× Verkauf – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority sti",
+   ""
+  ],
+  [
+   1796816014959,
+   "INFO",
+   "–",
+   "Scan: 126 frische Coins · 2 mit Kaufsignal · aussortiert: 57× zu alt · 29× Liquidität zu dünn · 14× zu wenig Liquidität · 9× zu wenig Volumen · 8× Pump.fun-Startphase · 3× keine Website/Socials · 2× Daten widersprüchlich",
+   ""
+  ],
+  [
+   1796815915782,
+   "FILTER",
+   "ForeFork",
+   "Kaufdruck 69%, Trending (Boost) – aber (hart): Gefahr: Creator history of rugged tokens",
+   ""
+  ],
   [
    1796815714855,
    "INFO",
@@ -291,104 +389,6 @@
   ],
   [
    1796815024549,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → heiß (normaler Betrieb)",
-   ""
-  ],
-  [
-   1796814987376,
-   "FILTER",
-   "CASH",
-   "Kaufdruck 79% – aber (hart): Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled; größter Halter besitzt 61%; Top-10-Halter 79%",
-   ""
-  ],
-  [
-   1796814938718,
-   "INFO",
-   "–",
-   "Vortraining fertig: 94 Lernbeispiele aus 8 Coins (letzte 5 Std., mit Phantom-Kosten 2.9% je Trade) · 28% wären Gewinner gewesen, Ø −3.7% – Gehirn angepasst",
-   ""
-  ],
-  [
-   1796814884610,
-   "INFO",
-   "–",
-   "Marktlage wechselt: heiß → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1796814827307,
-   "FILTER",
-   "SPCX",
-   " – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled",
-   ""
-  ],
-  [
-   1796814804838,
-   "INFO",
-   "–",
-   "Scan: 129 frische Coins · 0 mit Kaufsignal · aussortiert: 66× zu alt · 28× Liquidität zu dünn · 13× zu wenig Liquidität · 7× Pump.fun-Startphase · 5× zu wenig Volumen · 3× keine Website/Socials · 1× zu jung · 1× nicht ja",
-   ""
-  ],
-  [
-   1796814794148,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → heiß (normaler Betrieb)",
-   ""
-  ],
-  [
-   1796814744605,
-   "INFO",
-   "LDR",
-   "Schatten-Trade ausgewertet: wäre −15.9% gewesen (Setup „pullback“, Gehirn schätzte 29%) – Gehirn lernt daraus",
-   ""
-  ],
-  [
-   1796814673130,
-   "INFO",
-   "–",
-   "Social-Quellen: CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
-   ""
-  ],
-  [
-   1796814636426,
-   "FILTER",
-   "ForeFork",
-   "Kaufdruck 74%, Momentum +9.1% in 5 Min., Trending (Boost), Trending bei Jupiter – aber (hart): Gefahr: Creator history of rugged tokens",
-   ""
-  ],
-  [
-   1796814633889,
-   "INFO",
-   "–",
-   "Bot gestartet (Testmodus, v17)",
-   ""
-  ],
-  [
-   1796814629606,
-   "INFO",
-   "–",
-   "Bot gestoppt",
-   ""
-  ],
-  [
-   1796814499586,
-   "INFO",
-   "–",
-   "Scan: 125 frische Coins · 1 mit Kaufsignal · aussortiert: 58× zu alt · 28× Liquidität zu dünn · 14× zu wenig Liquidität · 8× zu wenig Volumen · 7× Pump.fun-Startphase · 3× keine Website/Socials · 2× nicht jagen · 1× zu j",
-   ""
-  ],
-  [
-   1796814488013,
-   "INFO",
-   "–",
-   "Marktlage wechselt: heiß → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1796814398453,
    "INFO",
    "–",
    "Marktlage wechselt: normal → heiß (normaler Betrieb)",
