@@ -1,5 +1,5 @@
 {
- "updated": 1796859796427,
+ "updated": 1796859887715,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -26,24 +26,23 @@
   "updates": 0
  },
  "social": {
-  "test": "CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
+  "test": "CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✗ · Bluesky ✗ · 4chan /biz/ ✓",
   "err": {
-   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-09T04:24:07.338Z\",\"path\":\"/coins/J8PSdNP3",
-   "public.api.bsky.app": "HTTP 403 <html><head><title>403 Forbidden</title><link href='//fonts.bunny.net/css?family",
-   "api.bsky.app": "HTTP 500 {\"error\":\"InternalServerError\",\"message\":\"Internal Server Error\"}"
+   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-09T22:52:19.747Z\",\"path\":\"/coins/8jgShVRG",
+   "api.bsky.app": "HTTP 500 {\"error\":\"InternalServerError\",\"message\":\"Internal Server Error\"}",
+   "public.api.bsky.app": "HTTP 403 <html><head><title>403 Forbidden</title><link href='//fonts.bunny.net/css?family"
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 13,
-   "api.bsky.app": 50,
-   "a.4cdn.org": 16
+   "api.coingecko.com": 1,
+   "a.4cdn.org": 1
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 26,
-   "public.api.bsky.app": 1,
-   "api.bsky.app": 3
+   "frontend-api-v3.pump.fun": 1,
+   "api.bsky.app": 1,
+   "public.api.bsky.app": 1
   },
-  "last": "TripleT: 1 Bluesky-Beiträge/Std. (1 Leute)"
+  "last": ""
  },
  "tour": {
   "A": {
@@ -194,7 +193,7 @@
  },
  "tourRunning": 1,
  "sm": {
-  "wallets": 2508,
+  "wallets": 2672,
   "smart": 60,
   "top": [
    {
@@ -219,8 +218,22 @@
  },
  "days": [],
  "shadows": 7,
- "scanned": 10422715,
+ "scanned": 10423465,
  "log": [
+  [
+   1796859866724,
+   "INFO",
+   "–",
+   "Social-Quellen: CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✗ · Bluesky ✗ · 4chan /biz/ ✓",
+   ""
+  ],
+  [
+   1796859827596,
+   "INFO",
+   "–",
+   "Bot gestartet (Testmodus, v17)",
+   ""
+  ],
   [
    1796859793386,
    "INFO",
@@ -380,20 +393,6 @@
    "INFO",
    "TWO",
    "Turnier A (Momentum): Scalp +8 −8.6% · Schnell +12 −10.7% · Zeit 10 Min. −10.7% · Nachziehen −12.9% · Standard −7.9% – am besten: Standard",
-   ""
-  ],
-  [
-   1796857324851,
-   "INFO",
-   "–",
-   "Scan: 135 frische Coins · 0 mit Kaufsignal · aussortiert: 54× zu alt · 29× Liquidität zu dünn · 16× zu wenig Liquidität · 9× Pump.fun-Startphase · 7× zu jung · 6× zu wenig Volumen · 6× keine Website/Socials · 2× Fake-Han",
-   ""
-  ],
-  [
-   1796857086837,
-   "FILTER",
-   "SPCX",
-   "echter Handel (Score 92, 21 echte Käufer) – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr:",
    ""
   ]
  ]
