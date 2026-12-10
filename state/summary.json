@@ -1,5 +1,5 @@
 {
- "updated": 1796868305483,
+ "updated": 1796869507436,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -12,10 +12,10 @@
  "open": [],
  "last": [],
  "brain": {
-  "n": 6040,
+  "n": 6041,
   "acc": 71
  },
- "lage": "gefährlich",
+ "lage": "kalt",
  "tune": null,
  "minProb": 58,
  "rt": {
@@ -28,20 +28,20 @@
  "social": {
   "test": "CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
   "err": {
-   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-09T11:59:17.597Z\",\"path\":\"/coins/7jHGjfwe",
+   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-09T04:24:07.338Z\",\"path\":\"/coins/J8PSdNP3",
    "public.api.bsky.app": "HTTP 403 <html><head><title>403 Forbidden</title><link href='//fonts.bunny.net/css?family"
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 4,
-   "api.bsky.app": 15,
-   "a.4cdn.org": 4
+   "api.coingecko.com": 7,
+   "api.bsky.app": 27,
+   "a.4cdn.org": 8
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 5,
+   "frontend-api-v3.pump.fun": 9,
    "public.api.bsky.app": 1
   },
-  "last": "earth: 50 Bluesky-Beiträge/Std. (49 Leute)"
+  "last": "TripleT: 2 Bluesky-Beiträge/Std. (1 Leute)"
  },
  "tour": {
   "A": {
@@ -65,9 +65,9 @@
    "sum": -200.14453298157864
   },
   "A|E2": {
-   "n": 329,
+   "n": 330,
    "w": 76,
-   "sum": -1462.0152518228772
+   "sum": -1465.1732687782771
   },
   "A|E3": {
    "n": 330,
@@ -100,9 +100,9 @@
    "sum": 11.288665068148836
   },
   "A|E1": {
-   "n": 329,
+   "n": 330,
    "w": 64,
-   "sum": -1583.2522687884316
+   "sum": -1586.4102857438315
   },
   "C|E1": {
    "n": 8,
@@ -190,35 +190,112 @@
    "sum": -12.8548017739249
   }
  },
- "tourRunning": 1,
+ "tourRunning": 2,
  "sm": {
-  "wallets": 2724,
+  "wallets": 2827,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 68,
     "wins": 51,
-    "pnl": 14242159
+    "pnl": 14265813
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 37,
     "wins": 25,
-    "pnl": 5461143
+    "pnl": 5497234
    },
    {
     "a": "5g1mPDQMYUc7ic4DwaSGHkvgdykbFZsjiswR8eKfdn8E",
     "closed": 42,
     "wins": 36,
-    "pnl": 1768426
+    "pnl": 1772715
    }
   ]
  },
  "days": [],
- "shadows": 5,
- "scanned": 10531652,
+ "shadows": 4,
+ "scanned": 10547142,
  "log": [
+  [
+   1796869214958,
+   "INFO",
+   "–",
+   "Scan: 128 frische Coins · 0 mit Kaufsignal · aussortiert: 57× zu alt · 27× Liquidität zu dünn · 15× zu wenig Liquidität · 8× Pump.fun-Startphase · 8× keine Website/Socials · 6× zu wenig Volumen · 1× zu jung · 1× Fake-Han",
+   ""
+  ],
+  [
+   1796869083829,
+   "INFO",
+   "–",
+   "Marktlage wechselt: gefährlich → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1796869075534,
+   "FILTER",
+   "SPCX",
+   " – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled",
+   ""
+  ],
+  [
+   1796868986445,
+   "FILTER",
+   "CASH",
+   " – aber (hart): Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled; größter Halter besitzt 60%; Top-10-Halter 79%",
+   ""
+  ],
+  [
+   1796868933966,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → gefährlich (keine Käufe)",
+   ""
+  ],
+  [
+   1796868914571,
+   "INFO",
+   "–",
+   "Scan: 136 frische Coins · 0 mit Kaufsignal · aussortiert: 59× zu alt · 29× Liquidität zu dünn · 17× zu wenig Liquidität · 8× Pump.fun-Startphase · 8× keine Website/Socials · 7× zu wenig Volumen · 3× Verkaufsdruck · 2× zu",
+   ""
+  ],
+  [
+   1796868864355,
+   "INFO",
+   "–",
+   "Marktlage wechselt: gefährlich → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1796868614427,
+   "INFO",
+   "–",
+   "Scan: 128 frische Coins · 1 mit Kaufsignal · aussortiert: 57× zu alt · 25× Liquidität zu dünn · 14× zu wenig Liquidität · 9× Pump.fun-Startphase · 8× zu wenig Volumen · 6× keine Website/Socials · 3× zu jung · 3× Verkaufs",
+   ""
+  ],
+  [
+   1796868563857,
+   "INFO",
+   "TripleT",
+   "Schatten-Trade ausgewertet: wäre +0.2% gewesen (aussortiert wegen Insider-Netzwerk erkannt, Setup „buyers“, Gehirn schätzte 22%) – Gehirn lernt daraus",
+   ""
+  ],
+  [
+   1796868376904,
+   "FILTER",
+   "CASH",
+   " – aber (hart): Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled; größter Halter besitzt 60%; Top-10-Halter 79%",
+   ""
+  ],
+  [
+   1796868314277,
+   "INFO",
+   "–",
+   "Scan: 129 frische Coins · 1 mit Kaufsignal · aussortiert: 55× zu alt · 28× Liquidität zu dünn · 13× zu wenig Liquidität · 9× Pump.fun-Startphase · 9× keine Website/Socials · 6× zu wenig Volumen · 4× zu jung · 2× nicht ja",
+   ""
+  ],
   [
    1796868214543,
    "FILTER",
@@ -315,83 +392,6 @@
    "INFO",
    "–",
    "Bot gestartet (Testmodus, v17)",
-   ""
-  ],
-  [
-   1796867039325,
-   "INFO",
-   "–",
-   "Bot gestoppt",
-   ""
-  ],
-  [
-   1796866788725,
-   "INFO",
-   "–",
-   "Scan: 134 frische Coins · 1 mit Kaufsignal · aussortiert: 61× zu alt · 28× Liquidität zu dünn · 16× zu wenig Liquidität · 10× Pump.fun-Startphase · 8× zu wenig Volumen · 4× keine Website/Socials · 1× Daten widersprüchlic",
-   ""
-  ],
-  [
-   1796866768001,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → gefährlich (keine Käufe)",
-   ""
-  ],
-  [
-   1796866738035,
-   "INFO",
-   "–",
-   "Marktlage wechselt: gefährlich → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1796866620543,
-   "FILTER",
-   "SPCX",
-   " – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled",
-   ""
-  ],
-  [
-   1796866488717,
-   "INFO",
-   "–",
-   "Scan: 126 frische Coins · 0 mit Kaufsignal · aussortiert: 53× zu alt · 24× Liquidität zu dünn · 16× zu wenig Liquidität · 10× Pump.fun-Startphase · 10× zu wenig Volumen · 6× keine Website/Socials · 4× Verkaufsdruck · 2× ",
-   ""
-  ],
-  [
-   1796866431367,
-   "FILTER",
-   "CASH",
-   " – aber (hart): Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled; größter Halter besitzt 60%; Top-10-Halter 79%",
-   ""
-  ],
-  [
-   1796866291153,
-   "FILTER",
-   "PYUSD",
-   " – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Liquidität nur 0% gesperrt; nur 0 Halter",
-   ""
-  ],
-  [
-   1796866179258,
-   "INFO",
-   "–",
-   "Scan: 125 frische Coins · 0 mit Kaufsignal · aussortiert: 54× zu alt · 27× Liquidität zu dünn · 16× zu wenig Liquidität · 9× Pump.fun-Startphase · 7× keine Website/Socials · 5× zu wenig Volumen · 2× nicht jagen · 2× Verk",
-   ""
-  ],
-  [
-   1796865878798,
-   "INFO",
-   "–",
-   "Scan: 117 frische Coins · 1 mit Kaufsignal · aussortiert: 47× zu alt · 24× Liquidität zu dünn · 17× zu wenig Liquidität · 9× Pump.fun-Startphase · 9× zu wenig Volumen · 5× keine Website/Socials · 1× zu jung · 1× Liquidit",
-   ""
-  ],
-  [
-   1796865878232,
-   "INFO",
-   "earth",
-   "Schatten-Trade ausgewertet: wäre −21.9% gewesen (aussortiert wegen zu wild: 38.7% Schwankung je Minute, Setup „sonstige“, Gehirn schätzte 28%) – Gehirn lernt daraus",
    ""
   ]
  ]
