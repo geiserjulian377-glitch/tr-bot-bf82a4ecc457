@@ -1,5 +1,5 @@
 {
- "updated": 1796895411114,
+ "updated": 1796896612907,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -15,7 +15,7 @@
   "n": 6146,
   "acc": 71
  },
- "lage": "gefährlich",
+ "lage": "normal",
  "tune": null,
  "minProb": 58,
  "rt": {
@@ -28,20 +28,20 @@
  "social": {
   "test": "CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
   "err": {
-   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-10T08:41:52.748Z\",\"path\":\"/coins/Fdhc8y6D",
+   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-10T04:24:08.350Z\",\"path\":\"/coins/J8PSdNP3",
    "public.api.bsky.app": "HTTP 403 <html><head><title>403 Forbidden</title><link href='//fonts.bunny.net/css?family"
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 1,
-   "api.bsky.app": 1,
-   "a.4cdn.org": 1
+   "api.coingecko.com": 2,
+   "api.bsky.app": 3,
+   "a.4cdn.org": 2
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 1,
+   "frontend-api-v3.pump.fun": 2,
    "public.api.bsky.app": 1
   },
-  "last": ""
+  "last": "TripleT: 1 Bluesky-Beiträge/Std. (1 Leute)"
  },
  "tour": {
   "A": {
@@ -192,33 +192,131 @@
  },
  "tourRunning": 0,
  "sm": {
-  "wallets": 2639,
+  "wallets": 2549,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 68,
     "wins": 51,
-    "pnl": 14185988
+    "pnl": 14208253
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 37,
-    "wins": 24,
-    "pnl": 5485309
+    "wins": 25,
+    "pnl": 5495872
    },
    {
     "a": "5g1mPDQMYUc7ic4DwaSGHkvgdykbFZsjiswR8eKfdn8E",
     "closed": 42,
     "wins": 36,
-    "pnl": 1774439
+    "pnl": 1768235
    }
   ]
  },
  "days": [],
- "shadows": 5,
- "scanned": 10851066,
+ "shadows": 2,
+ "scanned": 10864745,
  "log": [
+  [
+   1796896591932,
+   "FILTER",
+   "SPCX",
+   " – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled",
+   ""
+  ],
+  [
+   1796896579727,
+   "INFO",
+   "–",
+   "Scan: 115 frische Coins · 1 mit Kaufsignal · aussortiert: 54× zu alt · 25× Liquidität zu dünn · 10× zu wenig Liquidität · 8× Pump.fun-Startphase · 7× zu wenig Volumen · 5× keine Website/Socials · 1× zu jung · 1× nicht ja",
+   ""
+  ],
+  [
+   1796896441914,
+   "FILTER",
+   "HOLD",
+   "Kaufdruck 61%, Momentum +2.9% in 5 Min., Trending (Boost), 83 Netto-Käufer, Kaufvol. 2.9× Verkauf – aber (hart): Liquidität nur 34% gesperrt",
+   ""
+  ],
+  [
+   1796896270708,
+   "INFO",
+   "–",
+   "Scan: 115 frische Coins · 1 mit Kaufsignal · aussortiert: 54× zu alt · 27× Liquidität zu dünn · 9× zu wenig Liquidität · 8× Pump.fun-Startphase · 6× zu wenig Volumen · 5× keine Website/Socials · 1× zu jung · 1× Fake-Hand",
+   ""
+  ],
+  [
+   1796896209472,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1796896102329,
+   "FILTER",
+   "CASH",
+   " – aber (hart): Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled; größter Halter besitzt 60%; Top-10-Halter 79%",
+   ""
+  ],
+  [
+   1796895982417,
+   "FILTER",
+   "SPCX",
+   "Trending bei Jupiter, 14 Netto-Käufer, Kaufvol. 1.4× Verkauf – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Contr",
+   ""
+  ],
+  [
+   1796895960398,
+   "INFO",
+   "–",
+   "Scan: 115 frische Coins · 0 mit Kaufsignal · aussortiert: 47× zu alt · 27× Liquidität zu dünn · 12× zu wenig Volumen · 9× zu wenig Liquidität · 8× Pump.fun-Startphase · 7× keine Website/Socials · 1× zu jung · 1× nicht ja",
+   ""
+  ],
+  [
+   1796895929815,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1796895879607,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1796895840929,
+   "FILTER",
+   "HOLD",
+   "Trending (Boost) – aber (hart): Liquidität nur 34% gesperrt",
+   ""
+  ],
+  [
+   1796895650561,
+   "INFO",
+   "–",
+   "Scan: 117 frische Coins · 0 mit Kaufsignal · aussortiert: 52× zu alt · 26× Liquidität zu dünn · 10× zu wenig Liquidität · 10× zu wenig Volumen · 7× Pump.fun-Startphase · 7× keine Website/Socials · 1× zu jung · 1× nicht j",
+   ""
+  ],
+  [
+   1796895482945,
+   "FILTER",
+   "CASH",
+   "Kaufdruck 62%, 49 Netto-Käufer, Kaufvol. 1.3× Verkauf – aber (hart): Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled; größter Halter besitzt 60%; Top-10-Hal",
+   ""
+  ],
+  [
+   1796895469723,
+   "INFO",
+   "–",
+   "Marktlage wechselt: gefährlich → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
   [
    1796895372522,
    "FILTER",
@@ -294,104 +392,6 @@
    "FILTER",
    "HOLD",
    "Trending (Boost), Halter +5% in 1 Std. – aber (hart): Liquidität nur 34% gesperrt",
-   ""
-  ],
-  [
-   1796894420615,
-   "INFO",
-   "–",
-   "Scan: 120 frische Coins · 0 mit Kaufsignal · aussortiert: 59× zu alt · 29× Liquidität zu dünn · 12× zu wenig Liquidität · 6× keine Website/Socials · 5× zu wenig Volumen · 4× Pump.fun-Startphase · 1× zu jung · 1× nicht ja",
-   ""
-  ],
-  [
-   1796894419682,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → gefährlich (keine Käufe)",
-   ""
-  ],
-  [
-   1796894339614,
-   "INFO",
-   "–",
-   "Marktlage wechselt: gefährlich → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1796894188703,
-   "INFO",
-   "–",
-   "Social-Quellen: CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
-   ""
-  ],
-  [
-   1796894161614,
-   "FILTER",
-   "SPCX",
-   " – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled",
-   ""
-  ],
-  [
-   1796894149327,
-   "INFO",
-   "–",
-   "Bot gestartet (Testmodus, v17)",
-   ""
-  ],
-  [
-   1796894145071,
-   "INFO",
-   "–",
-   "Bot gestoppt",
-   ""
-  ],
-  [
-   1796894115700,
-   "INFO",
-   "–",
-   "Scan: 129 frische Coins · 0 mit Kaufsignal · aussortiert: 63× zu alt · 31× Liquidität zu dünn · 14× zu wenig Liquidität · 7× zu wenig Volumen · 6× keine Website/Socials · 4× Pump.fun-Startphase · 1× Fake-Handel",
-   ""
-  ],
-  [
-   1796893896243,
-   "FILTER",
-   "CASH",
-   " – aber (hart): Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled; größter Halter besitzt 60%; Top-10-Halter 79%",
-   ""
-  ],
-  [
-   1796893814921,
-   "INFO",
-   "–",
-   "Scan: 129 frische Coins · 1 mit Kaufsignal · aussortiert: 65× zu alt · 31× Liquidität zu dünn · 13× zu wenig Liquidität · 7× zu wenig Volumen · 5× keine Website/Socials · 4× Pump.fun-Startphase · 1× Fake-Handel",
-   ""
-  ],
-  [
-   1796893505800,
-   "FILTER",
-   "HOLD",
-   "Kaufdruck 66%, Momentum +11.7% in 5 Min., Trending (Boost), 110 Netto-Käufer, Kaufvol. 3.2× Verkauf, Halter +8% in 1 Std. – aber (hart): Liquidität nur 34% gesperrt",
-   ""
-  ],
-  [
-   1796893505800,
-   "INFO",
-   "–",
-   "Scan: 115 frische Coins · 2 mit Kaufsignal · aussortiert: 57× zu alt · 24× Liquidität zu dünn · 13× zu wenig Liquidität · 8× zu wenig Volumen · 4× Pump.fun-Startphase · 4× keine Website/Socials · 2× nicht jagen",
-   ""
-  ],
-  [
-   1796893475602,
-   "FILTER",
-   "SPCX",
-   "Volumen-Spike 2.6×, Kaufdruck 79%, Trending bei Jupiter, 31 Netto-Käufer, Kaufvol. 1.3× Verkauf – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority sti",
-   ""
-  ],
-  [
-   1796893195084,
-   "INFO",
-   "–",
-   "Scan: 120 frische Coins · 1 mit Kaufsignal · aussortiert: 61× zu alt · 27× Liquidität zu dünn · 12× zu wenig Liquidität · 6× zu wenig Volumen · 4× Pump.fun-Startphase · 4× keine Website/Socials · 2× zu jung · 1× nicht ja",
    ""
   ]
  ]
