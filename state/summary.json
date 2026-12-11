@@ -1,5 +1,5 @@
 {
- "updated": 1796961618387,
+ "updated": 1796962820269,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -15,7 +15,7 @@
   "n": 6389,
   "acc": 71
  },
- "lage": "normal",
+ "lage": "heiß",
  "tune": null,
  "minProb": 58,
  "rt": {
@@ -33,15 +33,15 @@
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 7,
-   "api.bsky.app": 25,
-   "a.4cdn.org": 8
+   "api.coingecko.com": 8,
+   "api.bsky.app": 27,
+   "a.4cdn.org": 9
   },
   "fail": {
    "frontend-api-v3.pump.fun": 13,
    "public.api.bsky.app": 1
   },
-  "last": "NEURABOOK: kaum Erwähnungen"
+  "last": "Sasha: 5 Bluesky-Beiträge/Std. (5 Leute)"
  },
  "tour": {
   "A": {
@@ -192,33 +192,103 @@
  },
  "tourRunning": 0,
  "sm": {
-  "wallets": 2773,
+  "wallets": 2743,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 68,
     "wins": 55,
-    "pnl": 14890619
+    "pnl": 14868747
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 39,
     "wins": 26,
-    "pnl": 6195455
+    "pnl": 6150397
    },
    {
     "a": "5g1mPDQMYUc7ic4DwaSGHkvgdykbFZsjiswR8eKfdn8E",
     "closed": 43,
     "wins": 36,
-    "pnl": 2020036
+    "pnl": 2019630
    }
   ]
  },
  "days": [],
  "shadows": 5,
- "scanned": 11647137,
+ "scanned": 11660890,
  "log": [
+  [
+   1796962676282,
+   "INFO",
+   "–",
+   "Scan: 112 frische Coins · 0 mit Kaufsignal · aussortiert: 41× zu alt · 32× Liquidität zu dünn · 12× Pump.fun-Startphase · 11× zu wenig Volumen · 6× zu wenig Liquidität · 3× Fake-Handel · 3× keine Website/Socials · 1× Dat",
+   ""
+  ],
+  [
+   1796962475215,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → heiß (normaler Betrieb)",
+   ""
+  ],
+  [
+   1796962376251,
+   "INFO",
+   "–",
+   "Scan: 106 frische Coins · 0 mit Kaufsignal · aussortiert: 41× zu alt · 28× Liquidität zu dünn · 11× Pump.fun-Startphase · 9× zu wenig Volumen · 6× zu wenig Liquidität · 3× keine Website/Socials · 2× Fake-Handel · 1× zu j",
+   ""
+  ],
+  [
+   1796962347224,
+   "FILTER",
+   "SPCX",
+   "Volumen-Spike 3.6×, 193 Netto-Käufer, Kaufvol. 1.2× Verkauf – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Contro",
+   ""
+  ],
+  [
+   1796962155237,
+   "INFO",
+   "–",
+   "Marktlage wechselt: heiß → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1796962138958,
+   "FILTER",
+   "CASH",
+   "echter Handel (Score 95, 15 echte Käufer) – aber (hart): Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled; größter Halter besitzt 60%; Top-10-Halter 79%",
+   ""
+  ],
+  [
+   1796962067128,
+   "INFO",
+   "–",
+   "Scan: 119 frische Coins · 0 mit Kaufsignal · aussortiert: 50× zu alt · 27× Liquidität zu dünn · 12× Pump.fun-Startphase · 12× zu wenig Volumen · 7× zu wenig Liquidität · 3× keine Website/Socials · 2× nicht jagen · 1× zu ",
+   ""
+  ],
+  [
+   1796962055221,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → heiß (normaler Betrieb)",
+   ""
+  ],
+  [
+   1796961765988,
+   "INFO",
+   "–",
+   "Scan: 125 frische Coins · 0 mit Kaufsignal · aussortiert: 58× zu alt · 25× Liquidität zu dünn · 12× Pump.fun-Startphase · 12× zu wenig Volumen · 7× zu wenig Liquidität · 3× Fake-Handel · 2× keine Website/Socials · 1× nic",
+   ""
+  ],
+  [
+   1796961737265,
+   "FILTER",
+   "SPCX",
+   "Trending bei Jupiter – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority sti",
+   ""
+  ],
   [
    1796961456345,
    "INFO",
@@ -322,76 +392,6 @@
    "INFO",
    "–",
    "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1796959926870,
-   "INFO",
-   "–",
-   "Scan: 115 frische Coins · 1 mit Kaufsignal · aussortiert: 50× zu alt · 28× Liquidität zu dünn · 10× Pump.fun-Startphase · 7× zu wenig Liquidität · 5× keine Website/Socials · 5× zu wenig Volumen · 2× Fake-Handel · 1× zu j",
-   ""
-  ],
-  [
-   1796959695221,
-   "INFO",
-   "NEURABOOK",
-   "Schatten-Trade ausgewertet: wäre +5.4% gewesen (aussortiert wegen zu wild: 13.4% Schwankung je Minute, Setup „pullback+spike“, Gehirn schätzte 23%) – Gehirn lernt daraus",
-   ""
-  ],
-  [
-   1796959648419,
-   "FILTER",
-   "CASH",
-   "80 Netto-Käufer, Kaufvol. 1.3× Verkauf – aber (hart): Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled; größter Halter besitzt 60%; Top-10-Halter 79%",
-   ""
-  ],
-  [
-   1796959644475,
-   "INFO",
-   "–",
-   "Vortraining fertig: 46 Lernbeispiele aus 5 Coins (letzte 5 Std., mit Phantom-Kosten 2.9% je Trade) · 37% wären Gewinner gewesen, Ø −1.1% – Gehirn angepasst",
-   ""
-  ],
-  [
-   1796959616767,
-   "INFO",
-   "–",
-   "Scan: 111 frische Coins · 2 mit Kaufsignal · aussortiert: 48× zu alt · 27× Liquidität zu dünn · 10× Pump.fun-Startphase · 7× zu wenig Liquidität · 5× zu wenig Volumen · 4× keine Website/Socials · 2× Fake-Handel · 1× zu j",
-   ""
-  ],
-  [
-   1796959407862,
-   "FILTER",
-   "SPCX",
-   "Kaufdruck 91%, Trending bei Jupiter – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freez",
-   ""
-  ],
-  [
-   1796959305961,
-   "INFO",
-   "–",
-   "Scan: 110 frische Coins · 1 mit Kaufsignal · aussortiert: 47× zu alt · 30× Liquidität zu dünn · 10× Pump.fun-Startphase · 8× zu wenig Liquidität · 4× keine Website/Socials · 2× Fake-Handel · 2× zu wenig Volumen · 1× zu j",
-   ""
-  ],
-  [
-   1796959275227,
-   "INFO",
-   "–",
-   "Marktlage wechselt: gefährlich → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1796959195159,
-   "INFO",
-   "–",
-   "Social-Quellen: CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
-   ""
-  ],
-  [
-   1796959175243,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → gefährlich (keine Käufe)",
    ""
   ]
  ]
