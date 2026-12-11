@@ -1,5 +1,5 @@
 {
- "updated": 1796998870679,
+ "updated": 1796998966935,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -28,20 +28,20 @@
  "social": {
   "test": "CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
   "err": {
-   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-11T09:29:16.764Z\",\"path\":\"/coins/DYxN4rtm",
+   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-11T13:12:51.716Z\",\"path\":\"/coins/8tR4eGDX",
    "public.api.bsky.app": "HTTP 403 <html><head><title>403 Forbidden</title><link href='//fonts.bunny.net/css?family"
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 8,
-   "api.bsky.app": 15,
-   "a.4cdn.org": 8
+   "api.coingecko.com": 2,
+   "api.bsky.app": 5,
+   "a.4cdn.org": 2
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 8,
+   "frontend-api-v3.pump.fun": 3,
    "public.api.bsky.app": 1
   },
-  "last": "Punch: 50 Bluesky-Beiträge/Std. (47 Leute)"
+  "last": "Pnut: kaum Erwähnungen"
  },
  "tour": {
   "A": {
@@ -192,7 +192,7 @@
  },
  "tourRunning": 0,
  "sm": {
-  "wallets": 2581,
+  "wallets": 2701,
   "smart": 60,
   "top": [
    {
@@ -217,8 +217,22 @@
  },
  "days": [],
  "shadows": 6,
- "scanned": 12093214,
+ "scanned": 12094000,
  "log": [
+  [
+   1796998945641,
+   "INFO",
+   "–",
+   "Social-Quellen: CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
+   ""
+  ],
+  [
+   1796998906836,
+   "INFO",
+   "–",
+   "Bot gestartet (Testmodus, v17)",
+   ""
+  ],
   [
    1796998867642,
    "INFO",
@@ -378,20 +392,6 @@
    "FILTER",
    "CASH",
    " – aber (hart): Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled; größter Halter besitzt 60%; Top-10-Halter 79%",
-   ""
-  ],
-  [
-   1796995738807,
-   "INFO",
-   "–",
-   "Scan: 127 frische Coins · 0 mit Kaufsignal · aussortiert: 68× zu alt · 21× Liquidität zu dünn · 14× zu wenig Liquidität · 8× zu wenig Volumen · 6× Pump.fun-Startphase · 2× zu jung · 2× nicht jagen · 2× keine Website/Soci",
-   ""
-  ],
-  [
-   1796995597751,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
    ""
   ]
  ]
