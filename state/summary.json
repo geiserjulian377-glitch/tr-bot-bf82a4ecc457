@@ -1,5 +1,5 @@
 {
- "updated": 1797180233609,
+ "updated": 1797181435261,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -12,7 +12,7 @@
  "open": [],
  "last": [],
  "brain": {
-  "n": 7121,
+  "n": 7122,
   "acc": 71
  },
  "lage": "kalt",
@@ -33,15 +33,15 @@
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 4,
-   "api.bsky.app": 9,
-   "a.4cdn.org": 5
+   "api.coingecko.com": 6,
+   "api.bsky.app": 15,
+   "a.4cdn.org": 7
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 5,
+   "frontend-api-v3.pump.fun": 8,
    "public.api.bsky.app": 1
   },
-  "last": "AgenC: 1 Bluesky-Beiträge/Std. (1 Leute)"
+  "last": "BRUME: 1 Bluesky-Beiträge/Std. (1 Leute)"
  },
  "tour": {
   "A": {
@@ -65,24 +65,24 @@
    "sum": -200.14453298157864
   },
   "A|E2": {
-   "n": 457,
+   "n": 458,
    "w": 118,
-   "sum": -2172.7320292969594
+   "sum": -2186.8040080486194
   },
   "A|E3": {
-   "n": 457,
+   "n": 458,
    "w": 124,
-   "sum": -2012.9747237151987
+   "sum": -2027.0467024668587
   },
   "A|E4": {
-   "n": 457,
+   "n": 458,
    "w": 88,
-   "sum": -1627.4695485699465
+   "sum": -1641.5415273216065
   },
   "A|E5": {
-   "n": 457,
+   "n": 458,
    "w": 100,
-   "sum": -1977.5761910243673
+   "sum": -1991.6481697760273
   },
   "C|E3": {
    "n": 16,
@@ -100,9 +100,9 @@
    "sum": 34.55531938494961
   },
   "A|E1": {
-   "n": 457,
+   "n": 458,
    "w": 100,
-   "sum": -2323.507272536715
+   "sum": -2344.899968419849
   },
   "C|E1": {
    "n": 16,
@@ -192,33 +192,89 @@
  },
  "tourRunning": 0,
  "sm": {
-  "wallets": 2503,
+  "wallets": 2582,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 68,
     "wins": 49,
-    "pnl": 14205808
+    "pnl": 14228885
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 42,
     "wins": 29,
-    "pnl": 6002988
+    "pnl": 6018036
    },
    {
     "a": "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT",
     "closed": 540,
     "wins": 343,
-    "pnl": 2296002
+    "pnl": 2292443
    }
   ]
  },
  "days": [],
- "shadows": 1,
- "scanned": 14242500,
+ "shadows": 2,
+ "scanned": 14252150,
  "log": [
+  [
+   1797181430842,
+   "INFO",
+   "MiaoMiao",
+   "Turnier A (Momentum): Schnell +12 −14.1% · Scalp +8 −14.1% · Zeit 10 Min. −14.1% · Nachziehen −14.1% · Standard −21.4% – am besten: Schnell +12",
+   ""
+  ],
+  [
+   1797181430842,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1797181370883,
+   "INFO",
+   "MiaoMiao",
+   "Schatten-Trade ausgewertet: wäre −15.9% gewesen (Setup „momentum“, Gehirn schätzte 28%) – Gehirn lernt daraus",
+   ""
+  ],
+  [
+   1797181370883,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1797181171421,
+   "INFO",
+   "–",
+   "Scan: 111 frische Coins · 0 mit Kaufsignal · aussortiert: 61× zu alt · 22× Liquidität zu dünn · 11× zu wenig Liquidität · 6× Pump.fun-Startphase · 2× keine Website/Socials · 2× zu wenig Volumen · 1× zu jung · 1× Verkaufs",
+   ""
+  ],
+  [
+   1797180831304,
+   "INFO",
+   "–",
+   "Scan: 102 frische Coins · 0 mit Kaufsignal · aussortiert: 49× zu alt · 22× Liquidität zu dünn · 11× zu wenig Liquidität · 7× Pump.fun-Startphase · 4× zu wenig Volumen · 2× zu jung · 2× keine Website/Socials · 1× Entwickl",
+   ""
+  ],
+  [
+   1797180742854,
+   "FILTER",
+   "CASH",
+   "echter Handel (Score 95, 20 echte Käufer) – aber (hart): Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled; größter Halter besitzt 61%; Top-10-Halter 80%",
+   ""
+  ],
+  [
+   1797180521877,
+   "INFO",
+   "–",
+   "Scan: 110 frische Coins · 0 mit Kaufsignal · aussortiert: 54× zu alt · 24× Liquidität zu dünn · 11× zu wenig Liquidität · 8× Pump.fun-Startphase · 5× zu wenig Volumen · 2× zu jung · 1× Entwickler hat 127 Coins erstellt (",
+   ""
+  ],
   [
    1797180211203,
    "INFO",
@@ -336,62 +392,6 @@
    "INFO",
    "–",
    "Social-Quellen: CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
-   ""
-  ],
-  [
-   1797177771923,
-   "INFO",
-   "–",
-   "Scan: 107 frische Coins · 0 mit Kaufsignal · aussortiert: 51× zu alt · 23× Liquidität zu dünn · 12× zu wenig Liquidität · 8× Pump.fun-Startphase · 4× zu wenig Volumen · 2× zu jung · 1× Liquidität fällt · 1× keine Website",
-   ""
-  ],
-  [
-   1797177770393,
-   "INFO",
-   "–",
-   "Bot gestartet (Testmodus, v17)",
-   ""
-  ],
-  [
-   1797177734057,
-   "INFO",
-   "–",
-   "Bot gestoppt",
-   ""
-  ],
-  [
-   1797177474631,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1797177445843,
-   "INFO",
-   "–",
-   "Scan: 121 frische Coins · 0 mit Kaufsignal · aussortiert: 61× zu alt · 23× Liquidität zu dünn · 13× zu wenig Liquidität · 9× Pump.fun-Startphase · 7× zu wenig Volumen · 2× zu jung · 1× Liquidität fällt · 1× Entwickler ha",
-   ""
-  ],
-  [
-   1797177384990,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1797177137358,
-   "INFO",
-   "–",
-   "Scan: 118 frische Coins · 0 mit Kaufsignal · aussortiert: 56× zu alt · 23× Liquidität zu dünn · 16× zu wenig Liquidität · 8× Pump.fun-Startphase · 5× zu wenig Volumen · 3× zu jung · 2× keine Website/Socials · 1× Entwickl",
-   ""
-  ],
-  [
-   1797176985133,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
    ""
   ]
  ]
