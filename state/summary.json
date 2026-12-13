@@ -1,5 +1,5 @@
 {
- "updated": 1797128794572,
+ "updated": 1797129996277,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -33,15 +33,15 @@
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 7,
-   "api.bsky.app": 15,
-   "a.4cdn.org": 8
+   "api.coingecko.com": 10,
+   "api.bsky.app": 23,
+   "a.4cdn.org": 12
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 4,
+   "frontend-api-v3.pump.fun": 8,
    "public.api.bsky.app": 1
   },
-  "last": "MORPH: 5 Bluesky-Beiträge/Std. (4 Leute)"
+  "last": "Anticipate: 3 Bluesky-Beiträge/Std. (3 Leute)"
  },
  "tour": {
   "A": {
@@ -192,33 +192,75 @@
  },
  "tourRunning": 0,
  "sm": {
-  "wallets": 2547,
+  "wallets": 2572,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 68,
     "wins": 49,
-    "pnl": 14717367
+    "pnl": 14686434
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 41,
     "wins": 28,
-    "pnl": 5811741
+    "pnl": 5804609
    },
    {
     "a": "5g1mPDQMYUc7ic4DwaSGHkvgdykbFZsjiswR8eKfdn8E",
     "closed": 43,
     "wins": 37,
-    "pnl": 2337734
+    "pnl": 2339673
    }
   ]
  },
  "days": [],
  "shadows": 5,
- "scanned": 13630359,
+ "scanned": 13645291,
  "log": [
+  [
+   1797129921351,
+   "INFO",
+   "–",
+   "Scan: 121 frische Coins · 0 mit Kaufsignal · aussortiert: 55× zu alt · 24× Liquidität zu dünn · 11× Pump.fun-Startphase · 11× zu wenig Liquidität · 5× keine Website/Socials · 4× zu wenig Volumen · 3× Fake-Handel · 2× nic",
+   ""
+  ],
+  [
+   1797129872181,
+   "FILTER",
+   "CASH",
+   " – aber (hart): Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled; größter Halter besitzt 61%; Top-10-Halter 80%",
+   ""
+  ],
+  [
+   1797129620575,
+   "INFO",
+   "–",
+   "Scan: 123 frische Coins · 0 mit Kaufsignal · aussortiert: 58× zu alt · 23× Liquidität zu dünn · 13× zu wenig Liquidität · 10× Pump.fun-Startphase · 5× keine Website/Socials · 3× nicht jagen · 3× zu wenig Volumen · 2× Fak",
+   ""
+  ],
+  [
+   1797129319812,
+   "INFO",
+   "–",
+   "Scan: 126 frische Coins · 0 mit Kaufsignal · aussortiert: 64× zu alt · 19× Liquidität zu dünn · 13× zu wenig Liquidität · 10× Pump.fun-Startphase · 5× nicht jagen · 5× zu wenig Volumen · 3× keine Website/Socials · 2× Fak",
+   ""
+  ],
+  [
+   1797129010947,
+   "INFO",
+   "–",
+   "Scan: 120 frische Coins · 1 mit Kaufsignal · aussortiert: 49× zu alt · 26× Liquidität zu dünn · 14× zu wenig Liquidität · 11× Pump.fun-Startphase · 7× zu wenig Volumen · 3× keine Website/Socials · 2× Fake-Handel · 2× Liq",
+   ""
+  ],
+  [
+   1797128982264,
+   "FILTER",
+   "CASH",
+   "echter Handel (Score 94, 24 echte Käufer) – aber (hart): Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled; größter Halter besitzt 61%; Top-10-Halter 80%",
+   ""
+  ],
   [
    1797128710449,
    "INFO",
@@ -347,48 +389,6 @@
   ],
   [
    1797127019750,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1797126999748,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1797126950223,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1797126900056,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1797126881644,
-   "INFO",
-   "–",
-   "Scan: 136 frische Coins · 0 mit Kaufsignal · aussortiert: 63× zu alt · 28× Liquidität zu dünn · 16× zu wenig Liquidität · 11× Pump.fun-Startphase · 4× zu wenig Volumen · 4× keine Website/Socials · 3× zu jung · 3× Fake-Ha",
-   ""
-  ],
-  [
-   1797126772506,
-   "FILTER",
-   "CASH",
-   " – aber (hart): Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled; größter Halter besitzt 61%; Top-10-Halter 80%",
-   ""
-  ],
-  [
-   1797126719744,
    "INFO",
    "–",
    "Marktlage wechselt: kalt → normal (normaler Betrieb)",
