@@ -1,5 +1,5 @@
 {
- "updated": 1797157321548,
+ "updated": 1797157866539,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -12,10 +12,10 @@
  "open": [],
  "last": [],
  "brain": {
-  "n": 7012,
+  "n": 7013,
   "acc": 71
  },
- "lage": "normal",
+ "lage": "kalt",
  "tune": null,
  "minProb": 58,
  "rt": {
@@ -33,15 +33,15 @@
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 8,
-   "api.bsky.app": 17,
-   "a.4cdn.org": 8
+   "api.coingecko.com": 10,
+   "api.bsky.app": 21,
+   "a.4cdn.org": 10
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 9,
+   "frontend-api-v3.pump.fun": 11,
    "public.api.bsky.app": 1
   },
-  "last": "CONCENTRIC: 1 Bluesky-Beiträge/Std. (1 Leute)"
+  "last": "CONCENTRIC: 2 Bluesky-Beiträge/Std. (2 Leute)"
  },
  "tour": {
   "A": {
@@ -192,33 +192,89 @@
  },
  "tourRunning": 0,
  "sm": {
-  "wallets": 2636,
+  "wallets": 2606,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 68,
     "wins": 49,
-    "pnl": 14353907
+    "pnl": 14355448
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 42,
     "wins": 28,
-    "pnl": 5856626
+    "pnl": 5856893
    },
    {
     "a": "5g1mPDQMYUc7ic4DwaSGHkvgdykbFZsjiswR8eKfdn8E",
     "closed": 43,
     "wins": 37,
-    "pnl": 2411883
+    "pnl": 2412689
    }
   ]
  },
  "days": [],
- "shadows": 3,
- "scanned": 13994408,
+ "shadows": 4,
+ "scanned": 14001650,
  "log": [
+  [
+   1797157863487,
+   "INFO",
+   "–",
+   "Bot gestoppt",
+   ""
+  ],
+  [
+   1797157825054,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1797157815145,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1797157756759,
+   "FILTER",
+   "ACT",
+   "Trending bei Jupiter – aber (hart): größter Halter besitzt 41%; Top-10-Halter 77%",
+   ""
+  ],
+  [
+   1797157735411,
+   "INFO",
+   "–",
+   "Scan: 138 frische Coins · 0 mit Kaufsignal · aussortiert: 71× zu alt · 22× Liquidität zu dünn · 20× zu wenig Liquidität · 8× zu wenig Volumen · 7× Pump.fun-Startphase · 3× keine Website/Socials · 1× Entwickler hat 57 Coi",
+   ""
+  ],
+  [
+   1797157485009,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1797157425823,
+   "INFO",
+   "–",
+   "Scan: 131 frische Coins · 0 mit Kaufsignal · aussortiert: 60× zu alt · 25× Liquidität zu dünn · 21× zu wenig Liquidität · 11× zu wenig Volumen · 7× Pump.fun-Startphase · 2× keine Website/Socials · 1× Entwickler hat 57 Co",
+   ""
+  ],
+  [
+   1797157385005,
+   "INFO",
+   "CONCENTRIC",
+   "Schatten-Trade ausgewertet: wäre +16.4% gewesen (aussortiert wegen Insider-Netzwerk erkannt, Setup „buyers+spike“, Gehirn schätzte 22%) – Gehirn lernt daraus",
+   ""
+  ],
   [
    1797157147122,
    "FILTER",
@@ -336,62 +392,6 @@
    "INFO",
    "–",
    "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1797155754974,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1797155725050,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1797155675167,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1797155585943,
-   "INFO",
-   "–",
-   "Scan: 127 frische Coins · 1 mit Kaufsignal · aussortiert: 54× zu alt · 25× Liquidität zu dünn · 22× zu wenig Liquidität · 8× Pump.fun-Startphase · 8× zu wenig Volumen · 1× zu jung · 1× Entwickler hat 57 Coins erstellt (S",
-   ""
-  ],
-  [
-   1797155575096,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1797155505125,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1797155474951,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1797155454977,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
    ""
   ]
  ]
