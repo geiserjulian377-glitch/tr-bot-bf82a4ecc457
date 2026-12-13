@@ -1,5 +1,5 @@
 {
- "updated": 1797197065093,
+ "updated": 1797197609610,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -12,7 +12,7 @@
  "open": [],
  "last": [],
  "brain": {
-  "n": 7160,
+  "n": 7161,
   "acc": 71
  },
  "lage": "normal",
@@ -65,24 +65,24 @@
    "sum": -200.14453298157864
   },
   "A|E2": {
-   "n": 460,
+   "n": 462,
    "w": 119,
-   "sum": -2193.610128151411
+   "sum": -2214.0007420935012
   },
   "A|E3": {
-   "n": 461,
+   "n": 462,
    "w": 124,
-   "sum": -2052.2935097776804
+   "sum": -2065.2990738858834
   },
   "A|E4": {
-   "n": 461,
+   "n": 462,
    "w": 88,
-   "sum": -1657.7229718207047
+   "sum": -1670.728535928908
   },
   "A|E5": {
-   "n": 460,
+   "n": 461,
    "w": 101,
-   "sum": -1996.2045331124223
+   "sum": -2009.2100972206256
   },
   "C|E3": {
    "n": 16,
@@ -100,9 +100,9 @@
    "sum": 34.55531938494961
   },
   "A|E1": {
-   "n": 460,
+   "n": 462,
    "w": 101,
-   "sum": -2358.9717230465953
+   "sum": -2381.4076415851227
   },
   "C|E1": {
    "n": 16,
@@ -190,35 +190,84 @@
    "sum": -39.12789147151409
   }
  },
- "tourRunning": 2,
+ "tourRunning": 1,
  "sm": {
-  "wallets": 2649,
+  "wallets": 2919,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 68,
     "wins": 49,
-    "pnl": 14240649
+    "pnl": 14242441
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 42,
     "wins": 28,
-    "pnl": 6015904
+    "pnl": 6009116
    },
    {
     "a": "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT",
     "closed": 546,
-    "wins": 342,
-    "pnl": 2320726
+    "wins": 343,
+    "pnl": 2321379
    }
   ]
  },
  "days": [],
- "shadows": 3,
- "scanned": 14408107,
+ "shadows": 4,
+ "scanned": 14413663,
  "log": [
+  [
+   1797197606560,
+   "INFO",
+   "–",
+   "Bot gestoppt",
+   ""
+  ],
+  [
+   1797197568812,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1797197528826,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1797197380007,
+   "INFO",
+   "–",
+   "Scan: 119 frische Coins · 0 mit Kaufsignal · aussortiert: 61× zu alt · 18× zu wenig Liquidität · 16× Liquidität zu dünn · 9× Pump.fun-Startphase · 7× zu wenig Volumen · 3× Verkaufsdruck · 2× keine Website/Socials · 1× En",
+   ""
+  ],
+  [
+   1797197379323,
+   "INFO",
+   "CONCENTRIC",
+   "Turnier A (Momentum): Schnell +12 −13.0% · Scalp +8 −13.0% · Zeit 10 Min. −13.0% · Nachziehen −13.0% · Standard −15.1% – am besten: Schnell +12",
+   ""
+  ],
+  [
+   1797197198828,
+   "INFO",
+   "JOB",
+   "Schatten-Trade ausgewertet: wäre −7.4% gewesen (aussortiert wegen Insider-Netzwerk erkannt, Setup „buyers“, Gehirn schätzte 15%) – Gehirn lernt daraus",
+   ""
+  ],
+  [
+   1797197079844,
+   "INFO",
+   "–",
+   "Scan: 109 frische Coins · 0 mit Kaufsignal · aussortiert: 53× zu alt · 17× zu wenig Liquidität · 15× Liquidität zu dünn · 8× Pump.fun-Startphase · 6× zu wenig Volumen · 2× zu jung · 2× keine Website/Socials · 1× Entwickl",
+   ""
+  ],
   [
    1797196971084,
    "FILTER",
@@ -343,55 +392,6 @@
    "FILTER",
    "CASH",
    "echter Handel (Score 95, 20 echte Käufer) – aber (hart): Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled; größter Halter besitzt 61%; Top-10-Halter 80%",
-   ""
-  ],
-  [
-   1797193730476,
-   "INFO",
-   "–",
-   "Scan: 110 frische Coins · 0 mit Kaufsignal · aussortiert: 55× zu alt · 21× Liquidität zu dünn · 11× zu wenig Liquidität · 7× Pump.fun-Startphase · 5× zu wenig Volumen · 3× zu jung · 1× Fake-Handel · 1× keine Website/Soci",
-   ""
-  ],
-  [
-   1797193419283,
-   "INFO",
-   "–",
-   "Scan: 117 frische Coins · 0 mit Kaufsignal · aussortiert: 60× zu alt · 20× Liquidität zu dünn · 10× zu wenig Liquidität · 8× zu wenig Volumen · 7× Pump.fun-Startphase · 4× zu jung · 2× Verkaufsdruck · 1× Fake-Handel · 1×",
-   ""
-  ],
-  [
-   1797193200946,
-   "FILTER",
-   "CASH",
-   "echter Handel (Score 95, 20 echte Käufer) – aber (hart): Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled; größter Halter besitzt 61%; Top-10-Halter 80%",
-   ""
-  ],
-  [
-   1797193109460,
-   "INFO",
-   "–",
-   "Scan: 116 frische Coins · 0 mit Kaufsignal · aussortiert: 59× zu alt · 20× Liquidität zu dünn · 12× zu wenig Liquidität · 7× Pump.fun-Startphase · 7× zu wenig Volumen · 3× zu jung · 2× keine Website/Socials · 1× nicht ja",
-   ""
-  ],
-  [
-   1797192938838,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1797192838886,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1797192809284,
-   "INFO",
-   "–",
-   "Scan: 107 frische Coins · 0 mit Kaufsignal · aussortiert: 51× zu alt · 20× Liquidität zu dünn · 12× zu wenig Liquidität · 8× zu wenig Volumen · 7× Pump.fun-Startphase · 2× zu jung · 2× keine Website/Socials · 2× Verkaufs",
    ""
   ]
  ]
