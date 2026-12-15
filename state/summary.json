@@ -1,5 +1,5 @@
 {
- "updated": 1797296939550,
+ "updated": 1797297022796,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -15,7 +15,7 @@
   "n": 7576,
   "acc": 71
  },
- "lage": "normal",
+ "lage": "kalt",
  "tune": null,
  "minProb": 58,
  "rt": {
@@ -28,20 +28,20 @@
  "social": {
   "test": "CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
   "err": {
-   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-14T19:41:33.229Z\",\"path\":\"/coins/5o84YapL",
+   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-15T00:04:58.660Z\",\"path\":\"/coins/7hDkBt2H",
    "public.api.bsky.app": "HTTP 403 <html><head><title>403 Forbidden</title><link href='//fonts.bunny.net/css?family"
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 10,
-   "api.bsky.app": 37,
-   "a.4cdn.org": 13
+   "api.coingecko.com": 2,
+   "api.bsky.app": 3,
+   "a.4cdn.org": 2
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 19,
+   "frontend-api-v3.pump.fun": 2,
    "public.api.bsky.app": 1
   },
-  "last": "LAST: 50 Bluesky-Beiträge/Std. (49 Leute)"
+  "last": "LAST: 49 Bluesky-Beiträge/Std. (49 Leute)"
  },
  "tour": {
   "A": {
@@ -192,7 +192,7 @@
  },
  "tourRunning": 0,
  "sm": {
-  "wallets": 2761,
+  "wallets": 2901,
   "smart": 60,
   "top": [
    {
@@ -217,8 +217,36 @@
  },
  "days": [],
  "shadows": 10,
- "scanned": 15569917,
+ "scanned": 15570685,
  "log": [
+  [
+   1797297003212,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1797297001685,
+   "INFO",
+   "–",
+   "Social-Quellen: CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
+   ""
+  ],
+  [
+   1797296967266,
+   "FILTER",
+   "BIRB",
+   "Kaufdruck 65%, Trending bei Jupiter – aber (hart): Top-10-Halter 88%",
+   ""
+  ],
+  [
+   1797296962696,
+   "INFO",
+   "–",
+   "Bot gestartet (Testmodus, v17)",
+   ""
+  ],
   [
    1797296936498,
    "INFO",
@@ -364,34 +392,6 @@
    "INFO",
    "HAMX",
    "Turnier A (Momentum): Standard −17.2% · Schnell +12 −17.2% · Scalp +8 −17.2% · Zeit 10 Min. −17.2% · Nachziehen −17.2% – am besten: Standard",
-   ""
-  ],
-  [
-   1797295338024,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1797295327389,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1797295268111,
-   "INFO",
-   "–",
-   "Scan: 132 frische Coins · 1 mit Kaufsignal · aussortiert: 57× zu alt · 24× Liquidität zu dünn · 13× Pump.fun-Startphase · 11× zu wenig Liquidität · 9× zu wenig Volumen · 5× zu jung · 4× Fake-Handel · 3× keine Website/Soc",
-   ""
-  ],
-  [
-   1797294958183,
-   "INFO",
-   "–",
-   "Scan: 132 frische Coins · 0 mit Kaufsignal · aussortiert: 56× zu alt · 25× Liquidität zu dünn · 13× Pump.fun-Startphase · 10× zu wenig Liquidität · 7× zu wenig Volumen · 5× zu jung · 4× keine Website/Socials · 3× nicht j",
    ""
   ]
  ]
