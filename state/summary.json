@@ -1,5 +1,5 @@
 {
- "updated": 1797375646465,
+ "updated": 1797376431418,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -28,20 +28,20 @@
  "social": {
   "test": "CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
   "err": {
-   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-15T20:50:57.443Z\",\"path\":\"/coins/HADoDJ83",
+   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-15T22:11:47.989Z\",\"path\":\"/coins/8FL7YmzA",
    "public.api.bsky.app": "HTTP 403 <html><head><title>403 Forbidden</title><link href='//fonts.bunny.net/css?family"
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 5,
-   "api.bsky.app": 9,
-   "a.4cdn.org": 5
+   "api.coingecko.com": 7,
+   "api.bsky.app": 13,
+   "a.4cdn.org": 7
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 5,
+   "frontend-api-v3.pump.fun": 7,
    "public.api.bsky.app": 1
   },
-  "last": "DMR: 4 Bluesky-Beiträge/Std. (1 Leute)"
+  "last": "wifmas: kaum Erwähnungen"
  },
  "tour": {
   "A": {
@@ -65,24 +65,24 @@
    "sum": -200.14453298157864
   },
   "A|E2": {
-   "n": 552,
+   "n": 553,
    "w": 149,
-   "sum": -2707.669194620468
+   "sum": -2718.5507249634757
   },
   "A|E3": {
-   "n": 552,
+   "n": 553,
    "w": 156,
-   "sum": -2511.8512933163934
+   "sum": -2520.0283381712748
   },
   "A|E4": {
-   "n": 552,
+   "n": 553,
    "w": 118,
-   "sum": -1821.0313741240689
+   "sum": -1824.656967791615
   },
   "A|E5": {
-   "n": 552,
+   "n": 553,
    "w": 124,
-   "sum": -2400.96379612238
+   "sum": -2412.043215647446
   },
   "C|E3": {
    "n": 17,
@@ -165,24 +165,24 @@
    "sum": -169.99367654442494
   },
   "B|E2": {
-   "n": 13,
+   "n": 14,
    "w": 2,
-   "sum": -101.05628233366897
+   "sum": -111.93781267667688
   },
   "B|E3": {
-   "n": 13,
+   "n": 14,
    "w": 2,
-   "sum": -103.52495611157505
+   "sum": -111.70200096645632
   },
   "B|E4": {
-   "n": 13,
+   "n": 14,
    "w": 1,
-   "sum": -109.75744381614774
+   "sum": -113.38303748369391
   },
   "B|E5": {
-   "n": 13,
+   "n": 14,
    "w": 3,
-   "sum": -104.771726762248
+   "sum": -115.85114628731397
   },
   "B|E1": {
    "n": 13,
@@ -190,35 +190,98 @@
    "sum": -104.50655240626533
   }
  },
- "tourRunning": 0,
+ "tourRunning": 2,
  "sm": {
-  "wallets": 3030,
-  "smart": 50,
+  "wallets": 2749,
+  "smart": 56,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 70,
     "wins": 52,
-    "pnl": 16132823
+    "pnl": 16146768
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 45,
     "wins": 35,
-    "pnl": 6932306
+    "pnl": 6932231
    },
    {
     "a": "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT",
     "closed": 621,
     "wins": 388,
-    "pnl": 2572492
+    "pnl": 2570651
    }
   ]
  },
  "days": [],
- "shadows": 7,
- "scanned": 16543534,
+ "shadows": 6,
+ "scanned": 16553830,
  "log": [
+  [
+   1797376428382,
+   "INFO",
+   "–",
+   "Bot gestoppt",
+   ""
+  ],
+  [
+   1797376309239,
+   "INFO",
+   "–",
+   "Scan: 136 frische Coins · 0 mit Kaufsignal · aussortiert: 63× zu alt · 20× Liquidität zu dünn · 16× zu wenig Liquidität · 12× Pump.fun-Startphase · 10× zu wenig Volumen · 4× nicht jagen · 3× zu jung · 3× keine Website/So",
+   ""
+  ],
+  [
+   1797376222430,
+   "FILTER",
+   "SPCX",
+   " – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled",
+   ""
+  ],
+  [
+   1797376088898,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1797376039592,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1797376001088,
+   "INFO",
+   "–",
+   "Scan: 127 frische Coins · 2 mit Kaufsignal · aussortiert: 59× zu alt · 18× Liquidität zu dünn · 15× zu wenig Liquidität · 14× Pump.fun-Startphase · 8× zu wenig Volumen · 3× Fake-Handel · 3× keine Website/Socials · 1× Ent",
+   ""
+  ],
+  [
+   1797375982178,
+   "FILTER",
+   "Pnut ",
+   "Kaufdruck 63% – aber (hart): Top-10-Halter 68%",
+   ""
+  ],
+  [
+   1797375942342,
+   "FILTER",
+   "CASH",
+   "143 Netto-Käufer, Kaufvol. 1.5× Verkauf, echter Handel (Score 96, 16 echte Käufer) – aber (hart): Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled; größter H",
+   ""
+  ],
+  [
+   1797375689965,
+   "INFO",
+   "–",
+   "Scan: 129 frische Coins · 1 mit Kaufsignal · aussortiert: 54× zu alt · 25× Liquidität zu dünn · 17× zu wenig Liquidität · 11× Pump.fun-Startphase · 7× zu wenig Volumen · 4× Fake-Handel · 4× keine Website/Socials · 2× zu ",
+   ""
+  ],
   [
    1797375612379,
    "FILTER",
@@ -329,69 +392,6 @@
    "INFO",
    "–",
    "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1797374170941,
-   "FILTER",
-   "Pnut ",
-   " – aber (hart): Top-10-Halter 69%",
-   ""
-  ],
-  [
-   1797374159416,
-   "INFO",
-   "–",
-   "Scan: 136 frische Coins · 0 mit Kaufsignal · aussortiert: 64× zu alt · 27× Liquidität zu dünn · 11× zu wenig Liquidität · 9× Pump.fun-Startphase · 9× zu wenig Volumen · 5× keine Website/Socials · 4× zu jung · 3× nicht ja",
-   ""
-  ],
-  [
-   1797374120639,
-   "FILTER",
-   "CASH",
-   "echter Handel (Score 96, 19 echte Käufer) – aber (hart): Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled; größter Halter besitzt 60%; Top-10-Halter 79%",
-   ""
-  ],
-  [
-   1797373988861,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1797373959375,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1797373849492,
-   "INFO",
-   "–",
-   "Scan: 131 frische Coins · 0 mit Kaufsignal · aussortiert: 59× zu alt · 29× Liquidität zu dünn · 12× zu wenig Liquidität · 9× Pump.fun-Startphase · 6× zu wenig Volumen · 4× zu jung · 4× nicht jagen · 4× keine Website/Soci",
-   ""
-  ],
-  [
-   1797373808962,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1797373719280,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1797373561324,
-   "FILTER",
-   "Pnut ",
-   "Trending bei Jupiter, 11 Netto-Käufer, Kaufvol. 4.1× Verkauf – aber (hart): Top-10-Halter 69%",
    ""
   ]
  ]
