@@ -1,5 +1,5 @@
 {
- "updated": 1797316259670,
+ "updated": 1797316804430,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -15,7 +15,7 @@
   "n": 7629,
   "acc": 71
  },
- "lage": "kalt",
+ "lage": "normal",
  "tune": null,
  "minProb": 58,
  "rt": {
@@ -33,12 +33,12 @@
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 11,
-   "api.bsky.app": 21,
-   "a.4cdn.org": 11
+   "api.coingecko.com": 12,
+   "api.bsky.app": 23,
+   "a.4cdn.org": 12
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 11,
+   "frontend-api-v3.pump.fun": 12,
    "public.api.bsky.app": 1
   },
   "last": "HAMX: kaum Erwähnungen"
@@ -100,9 +100,9 @@
    "sum": 43.655319384949614
   },
   "A|E1": {
-   "n": 506,
+   "n": 507,
    "w": 113,
-   "sum": -2539.023215461099
+   "sum": -2558.229371867089
   },
   "C|E1": {
    "n": 17,
@@ -190,35 +190,91 @@
    "sum": -51.79715199139761
   }
  },
- "tourRunning": 1,
+ "tourRunning": 0,
  "sm": {
-  "wallets": 2746,
+  "wallets": 2758,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 70,
     "wins": 53,
-    "pnl": 16236812
+    "pnl": 16220005
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 43,
     "wins": 31,
-    "pnl": 6508304
+    "pnl": 6507654
    },
    {
     "a": "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT",
     "closed": 597,
     "wins": 374,
-    "pnl": 2417275
+    "pnl": 2421489
    }
   ]
  },
  "days": [],
  "shadows": 6,
- "scanned": 15811069,
+ "scanned": 15817974,
  "log": [
+  [
+   1797316801387,
+   "INFO",
+   "–",
+   "Bot gestoppt",
+   ""
+  ],
+  [
+   1797316652737,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1797316632757,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1797316623444,
+   "INFO",
+   "–",
+   "Scan: 129 frische Coins · 0 mit Kaufsignal · aussortiert: 58× zu alt · 28× Liquidität zu dünn · 12× zu wenig Liquidität · 11× Pump.fun-Startphase · 9× zu wenig Volumen · 3× keine Website/Socials · 1× zu jung · 1× Verkauf",
+   ""
+  ],
+  [
+   1797316612767,
+   "INFO",
+   "HAMX",
+   "Turnier A (Momentum): Scalp +8 +5.1% · Schnell +12 +9.1% · Nachziehen −0.6% · Zeit 10 Min. −2.2% · Standard −19.2% – am besten: Schnell +12",
+   ""
+  ],
+  [
+   1797316542827,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1797316344656,
+   "FILTER",
+   "BIRB",
+   " – aber (hart): Top-10-Halter 88%",
+   ""
+  ],
+  [
+   1797316313553,
+   "INFO",
+   "–",
+   "Scan: 127 frische Coins · 0 mit Kaufsignal · aussortiert: 62× zu alt · 25× Liquidität zu dünn · 12× zu wenig Liquidität · 10× Pump.fun-Startphase · 6× zu wenig Volumen · 3× keine Website/Socials · 2× zu jung · 1× Entwick",
+   ""
+  ],
   [
    1797316012828,
    "INFO",
@@ -336,62 +392,6 @@
    "INFO",
    "–",
    "Scan: 124 frische Coins · 0 mit Kaufsignal · aussortiert: 46× zu alt · 31× Liquidität zu dünn · 15× zu wenig Liquidität · 11× Pump.fun-Startphase · 10× zu wenig Volumen · 3× Fake-Handel · 3× keine Website/Socials · 1× En",
-   ""
-  ],
-  [
-   1797313563661,
-   "INFO",
-   "–",
-   "Scan: 131 frische Coins · 1 mit Kaufsignal · aussortiert: 56× zu alt · 27× Liquidität zu dünn · 14× zu wenig Liquidität · 12× Pump.fun-Startphase · 9× zu wenig Volumen · 3× Fake-Handel · 3× keine Website/Socials · 2× Ver",
-   ""
-  ],
-  [
-   1797313502686,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1797313263423,
-   "INFO",
-   "–",
-   "Scan: 129 frische Coins · 0 mit Kaufsignal · aussortiert: 54× zu alt · 28× Liquidität zu dünn · 12× zu wenig Liquidität · 11× Pump.fun-Startphase · 10× zu wenig Volumen · 4× keine Website/Socials · 3× Fake-Handel · 2× zu",
-   ""
-  ],
-  [
-   1797313094819,
-   "FILTER",
-   "BIRB",
-   " – aber (hart): Top-10-Halter 88%",
-   ""
-  ],
-  [
-   1797312953316,
-   "INFO",
-   "–",
-   "Scan: 133 frische Coins · 1 mit Kaufsignal · aussortiert: 57× zu alt · 32× Liquidität zu dünn · 12× zu wenig Liquidität · 11× Pump.fun-Startphase · 6× zu wenig Volumen · 4× keine Website/Socials · 3× Fake-Handel · 2× zu ",
-   ""
-  ],
-  [
-   1797312932837,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1797312922750,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1797312643819,
-   "INFO",
-   "–",
-   "Scan: 122 frische Coins · 0 mit Kaufsignal · aussortiert: 46× zu alt · 27× Liquidität zu dünn · 13× zu wenig Volumen · 12× zu wenig Liquidität · 11× Pump.fun-Startphase · 3× Fake-Handel · 3× keine Website/Socials · 2× zu",
    ""
   ]
  ]
