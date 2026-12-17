@@ -1,5 +1,5 @@
 {
- "updated": 1797506577021,
+ "updated": 1797507779092,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -33,12 +33,12 @@
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 6,
-   "api.bsky.app": 15,
-   "a.4cdn.org": 7
+   "api.coingecko.com": 8,
+   "api.bsky.app": 21,
+   "a.4cdn.org": 9
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 4,
+   "frontend-api-v3.pump.fun": 6,
    "public.api.bsky.app": 1
   },
   "last": "Binu: kaum Erwähnungen"
@@ -140,14 +140,14 @@
    "sum": -134.05701763259557
   },
   "D|E3": {
-   "n": 44,
+   "n": 45,
    "w": 10,
-   "sum": -184.5032132043092
+   "sum": -187.14481527149263
   },
   "D|E2": {
-   "n": 44,
+   "n": 45,
    "w": 7,
-   "sum": -211.5955046549245
+   "sum": -214.80558217430433
   },
   "D|E5": {
    "n": 44,
@@ -160,9 +160,9 @@
    "sum": -210.285246785322
   },
   "D|E1": {
-   "n": 44,
+   "n": 45,
    "w": 6,
-   "sum": -201.33400540095784
+   "sum": -204.54408292033767
   },
   "B|E2": {
    "n": 14,
@@ -192,33 +192,110 @@
  },
  "tourRunning": 1,
  "sm": {
-  "wallets": 2698,
+  "wallets": 2706,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 71,
     "wins": 50,
-    "pnl": 14710069
+    "pnl": 14774133
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 47,
     "wins": 38,
-    "pnl": 6807664
+    "pnl": 6840857
    },
    {
     "a": "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT",
     "closed": 684,
-    "wins": 427,
-    "pnl": 2874466
+    "wins": 428,
+    "pnl": 2876961
    }
   ]
  },
  "days": [],
  "shadows": 3,
- "scanned": 18203204,
+ "scanned": 18217668,
  "log": [
+  [
+   1797507681386,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1797507571411,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1797507492553,
+   "INFO",
+   "–",
+   "Scan: 116 frische Coins · 0 mit Kaufsignal · aussortiert: 56× zu alt · 20× Liquidität zu dünn · 16× zu wenig Liquidität · 9× zu wenig Volumen · 8× Pump.fun-Startphase · 3× keine Website/Socials · 1× Entwickler hat 214 Co",
+   ""
+  ],
+  [
+   1797507192135,
+   "INFO",
+   "–",
+   "Scan: 129 frische Coins · 1 mit Kaufsignal · aussortiert: 65× zu alt · 25× Liquidität zu dünn · 14× zu wenig Liquidität · 9× zu wenig Volumen · 8× Pump.fun-Startphase · 3× keine Website/Socials · 1× zu jung · 1× Entwickl",
+   ""
+  ],
+  [
+   1797507174075,
+   "FILTER",
+   "CASH",
+   "echter Handel (Score 97, 18 echte Käufer) – aber (hart): Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled; größter Halter besitzt 60%; Top-10-Halter 79%",
+   ""
+  ],
+  [
+   1797506882923,
+   "INFO",
+   "–",
+   "Scan: 119 frische Coins · 0 mit Kaufsignal · aussortiert: 55× zu alt · 22× Liquidität zu dünn · 15× zu wenig Liquidität · 11× zu wenig Volumen · 8× Pump.fun-Startphase · 3× nicht jagen · 2× keine Website/Socials · 1× zu ",
+   ""
+  ],
+  [
+   1797506731932,
+   "INFO",
+   "–",
+   "Marktlage wechselt: heiß → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1797506711431,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → heiß (normaler Betrieb)",
+   ""
+  ],
+  [
+   1797506622051,
+   "INFO",
+   "–",
+   "Marktlage wechselt: heiß → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1797506582332,
+   "INFO",
+   "–",
+   "Scan: 123 frische Coins · 0 mit Kaufsignal · aussortiert: 55× zu alt · 26× Liquidität zu dünn · 16× zu wenig Liquidität · 11× zu wenig Volumen · 7× Pump.fun-Startphase · 3× keine Website/Socials · 2× zu jung · 1× Entwick",
+   ""
+  ],
+  [
+   1797506581368,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → heiß (normaler Betrieb)",
+   ""
+  ],
   [
    1797506573643,
    "FILTER",
@@ -315,83 +392,6 @@
    "FILTER",
    "CASH",
    " – aber (hart): Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled; größter Halter besitzt 60%; Top-10-Halter 79%",
-   ""
-  ],
-  [
-   1797505355475,
-   "INFO",
-   "–",
-   "Scan: 122 frische Coins · 0 mit Kaufsignal · aussortiert: 57× zu alt · 28× Liquidität zu dünn · 13× zu wenig Liquidität · 9× Pump.fun-Startphase · 8× zu wenig Volumen · 2× keine Website/Socials · 1× nicht jagen · 1× Entw",
-   ""
-  ],
-  [
-   1797505291876,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → heiß (normaler Betrieb)",
-   ""
-  ],
-  [
-   1797505281949,
-   "INFO",
-   "–",
-   "Marktlage wechselt: heiß → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1797505201393,
-   "INFO",
-   "TROLL",
-   "Schatten-Trade ausgewertet: wäre −2.1% gewesen (aussortiert wegen Insider-Netzwerk erkannt, Setup „spike“, Gehirn schätzte 18%) – Gehirn lernt daraus",
-   ""
-  ],
-  [
-   1797505131393,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → heiß (normaler Betrieb)",
-   ""
-  ],
-  [
-   1797505111398,
-   "INFO",
-   "–",
-   "Marktlage wechselt: heiß → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1797505042129,
-   "INFO",
-   "–",
-   "Scan: 126 frische Coins · 0 mit Kaufsignal · aussortiert: 56× zu alt · 29× Liquidität zu dünn · 13× zu wenig Liquidität · 10× zu wenig Volumen · 9× Pump.fun-Startphase · 3× keine Website/Socials · 1× nicht jagen · 1× Ent",
-   ""
-  ],
-  [
-   1797504804023,
-   "FILTER",
-   "Pnut ",
-   "Trending bei Jupiter – aber (hart): Top-10-Halter 64%",
-   ""
-  ],
-  [
-   1797504745513,
-   "FILTER",
-   "CASH",
-   " – aber (hart): Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled; größter Halter besitzt 60%; Top-10-Halter 79%",
-   ""
-  ],
-  [
-   1797504732598,
-   "INFO",
-   "–",
-   "Scan: 121 frische Coins · 0 mit Kaufsignal · aussortiert: 56× zu alt · 24× Liquidität zu dünn · 14× zu wenig Liquidität · 10× zu wenig Volumen · 8× Pump.fun-Startphase · 2× keine Website/Socials · 1× zu jung · 1× Entwick",
-   ""
-  ],
-  [
-   1797504571387,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → heiß (normaler Betrieb)",
    ""
   ]
  ]
