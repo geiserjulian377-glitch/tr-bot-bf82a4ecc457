@@ -1,5 +1,5 @@
 {
- "updated": 1797555301944,
+ "updated": 1797555422433,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -21,27 +21,27 @@
  "rt": {
   "key": true,
   "jup": true,
-  "jupFails": 1,
+  "jupFails": 0,
   "note": "",
   "updates": 0
  },
  "social": {
   "test": "CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
   "err": {
-   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-17T13:57:31.216Z\",\"path\":\"/coins/AzcCv3gS",
+   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-17T23:37:10.621Z\",\"path\":\"/coins/Az8u8yBp",
    "public.api.bsky.app": "HTTP 403 <html><head><title>403 Forbidden</title><link href='//fonts.bunny.net/css?family"
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 9,
-   "api.bsky.app": 21,
-   "a.4cdn.org": 11
+   "api.coingecko.com": 1,
+   "api.bsky.app": 1,
+   "a.4cdn.org": 1
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 9,
+   "frontend-api-v3.pump.fun": 1,
    "public.api.bsky.app": 1
   },
-  "last": "TROLL: 35 Bluesky-Beiträge/Std. (15 Leute)"
+  "last": ""
  },
  "tour": {
   "A": {
@@ -192,7 +192,7 @@
  },
  "tourRunning": 0,
  "sm": {
-  "wallets": 2558,
+  "wallets": 2589,
   "smart": 60,
   "top": [
    {
@@ -217,8 +217,22 @@
  },
  "days": [],
  "shadows": 6,
- "scanned": 18807723,
+ "scanned": 18808491,
  "log": [
+  [
+   1797555401760,
+   "INFO",
+   "–",
+   "Social-Quellen: CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
+   ""
+  ],
+  [
+   1797555362272,
+   "INFO",
+   "–",
+   "Bot gestartet (Testmodus, v17)",
+   ""
+  ],
   [
    1797555298896,
    "INFO",
@@ -378,20 +392,6 @@
    "INFO",
    "HOS",
    "Turnier A (Momentum): Schnell +12 −13.4% · Scalp +8 −13.4% · Zeit 10 Min. −13.4% · Nachziehen −13.4% · Standard −15.0% – am besten: Schnell +12",
-   ""
-  ],
-  [
-   1797553609950,
-   "INFO",
-   "Worgl",
-   "Schatten-Trade ausgewertet: wäre −21.9% gewesen (aussortiert wegen hart: Liquidität nur 0% gesperrt, Setup „buyers“, Gehirn schätzte 14%) – Gehirn lernt daraus",
-   ""
-  ],
-  [
-   1797553600140,
-   "INFO",
-   "HOS",
-   "Schatten-Trade ausgewertet: wäre −15.9% gewesen (Setup „momentum+spike“, Gehirn schätzte 28%) – Gehirn lernt daraus",
    ""
   ]
  ]
