@@ -1,5 +1,5 @@
 {
- "updated": 1797677093437,
+ "updated": 1797678295153,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -12,10 +12,10 @@
  "open": [],
  "last": [],
  "brain": {
-  "n": 9188,
+  "n": 9189,
   "acc": 70
  },
- "lage": "kalt",
+ "lage": "normal",
  "tune": null,
  "minProb": 58,
  "rt": {
@@ -28,20 +28,20 @@
  "social": {
   "test": "CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
   "err": {
-   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-19T04:51:11.185Z\",\"path\":\"/coins/FeMbDoX7",
+   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-18T19:54:21.791Z\",\"path\":\"/coins/8J1rJYZN",
    "public.api.bsky.app": "HTTP 403 <html><head><title>403 Forbidden</title><link href='//fonts.bunny.net/css?family"
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 9,
-   "api.bsky.app": 45,
-   "a.4cdn.org": 9
+   "api.coingecko.com": 13,
+   "api.bsky.app": 65,
+   "a.4cdn.org": 13
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 23,
+   "frontend-api-v3.pump.fun": 33,
    "public.api.bsky.app": 1
   },
-  "last": "three: 50 Bluesky-Beiträge/Std. (50 Leute)"
+  "last": "BAWK: 1 Bluesky-Beiträge/Std. (1 Leute)"
  },
  "tour": {
   "A": {
@@ -65,24 +65,24 @@
    "sum": -200.14453298157864
   },
   "A|E2": {
-   "n": 668,
+   "n": 669,
    "w": 184,
-   "sum": -3441.41359385726
+   "sum": -3459.727578803262
   },
   "A|E3": {
-   "n": 668,
+   "n": 669,
    "w": 192,
-   "sum": -3181.5423592876714
+   "sum": -3199.8563442336736
   },
   "A|E4": {
-   "n": 668,
+   "n": 669,
    "w": 146,
-   "sum": -2470.9663857723986
+   "sum": -2489.2803707184007
   },
   "A|E5": {
-   "n": 668,
+   "n": 669,
    "w": 154,
-   "sum": -3112.352309038944
+   "sum": -3130.666293984946
   },
   "C|E3": {
    "n": 18,
@@ -100,9 +100,9 @@
    "sum": 52.755319384949615
   },
   "A|E1": {
-   "n": 668,
+   "n": 669,
    "w": 156,
-   "sum": -3343.2071679489495
+   "sum": -3361.5211528949517
   },
   "C|E1": {
    "n": 18,
@@ -192,33 +192,89 @@
  },
  "tourRunning": 0,
  "sm": {
-  "wallets": 2651,
+  "wallets": 2642,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 71,
     "wins": 46,
-    "pnl": 15097368
+    "pnl": 15091560
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 47,
     "wins": 36,
-    "pnl": 5451441
+    "pnl": 5444325
    },
    {
     "a": "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT",
-    "closed": 778,
-    "wins": 484,
-    "pnl": 3122390
+    "closed": 779,
+    "wins": 485,
+    "pnl": 3123692
    }
   ]
  },
  "days": [],
- "shadows": 9,
- "scanned": 20411822,
+ "shadows": 6,
+ "scanned": 20427941,
  "log": [
+  [
+   1797678290040,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1797678270850,
+   "INFO",
+   "WHOSRIGHT",
+   "Schatten-Trade ausgewertet: wäre +36.0% gewesen (aussortiert wegen zu wild: 24.0% Schwankung je Minute, Setup „pullback“, Gehirn schätzte 29%) – Gehirn lernt daraus",
+   ""
+  ],
+  [
+   1797678130694,
+   "INFO",
+   "WHOSRIGHT",
+   "Turnier A (Momentum): Standard −18.3% · Schnell +12 −18.3% · Scalp +8 −18.3% · Zeit 10 Min. −18.3% · Nachziehen −18.3% – am besten: Standard",
+   ""
+  ],
+  [
+   1797678040783,
+   "INFO",
+   "–",
+   "Scan: 125 frische Coins · 0 mit Kaufsignal · aussortiert: 50× zu alt · 27× Liquidität zu dünn · 19× zu wenig Liquidität · 11× zu wenig Volumen · 8× Pump.fun-Startphase · 2× Liquidität fällt · 2× keine Website/Socials · 1",
+   ""
+  ],
+  [
+   1797677804083,
+   "FILTER",
+   "CASH",
+   "Volumen-Spike 10.7× – aber (hart): Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled; größter Halter besitzt 60%; Top-10-Halter 79%",
+   ""
+  ],
+  [
+   1797677730577,
+   "INFO",
+   "–",
+   "Scan: 130 frische Coins · 2 mit Kaufsignal · aussortiert: 56× zu alt · 26× Liquidität zu dünn · 21× zu wenig Liquidität · 9× zu wenig Volumen · 7× Pump.fun-Startphase · 2× zu jung · 2× Liquidität fällt · 2× keine Website",
+   ""
+  ],
+  [
+   1797677421239,
+   "INFO",
+   "–",
+   "Scan: 138 frische Coins · 0 mit Kaufsignal · aussortiert: 59× zu alt · 29× Liquidität zu dünn · 20× zu wenig Liquidität · 10× zu wenig Volumen · 9× Pump.fun-Startphase · 2× zu jung · 2× Liquidität fällt · 2× keine Websit",
+   ""
+  ],
+  [
+   1797677110771,
+   "INFO",
+   "–",
+   "Scan: 142 frische Coins · 1 mit Kaufsignal · aussortiert: 57× zu alt · 31× Liquidität zu dünn · 22× zu wenig Liquidität · 13× zu wenig Volumen · 10× Pump.fun-Startphase · 2× zu jung · 1× nicht jagen · 1× Entwickler hat 2",
+   ""
+  ],
   [
    1797676803118,
    "INFO",
@@ -336,62 +392,6 @@
    "INFO",
    "BAWK",
    "Turnier B (Beruhigung): Scalp +8 +5.1% · Zeit 10 Min. −5.5% · Schnell +12 −10.5% · Nachziehen −12.2% · Standard −9.8% – am besten: Scalp +8",
-   ""
-  ],
-  [
-   1797674770910,
-   "INFO",
-   "BAWK",
-   "Turnier A (Momentum): Scalp +8 +5.1% · Schnell +12 +9.1% · Zeit 10 Min. +8.9% · Nachziehen +3.5% · Standard −3.2% – am besten: Schnell +12",
-   ""
-  ],
-  [
-   1797674740622,
-   "INFO",
-   "SANTAMUS",
-   "Schatten-Trade ausgewertet: wäre +35.0% gewesen (aussortiert wegen Insider-Netzwerk erkannt, Setup „buyers+pullback“, Gehirn schätzte 16%) – Gehirn lernt daraus",
-   ""
-  ],
-  [
-   1797674710045,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1797674700908,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1797674668889,
-   "INFO",
-   "–",
-   "Social-Quellen: CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
-   ""
-  ],
-  [
-   1797674650789,
-   "INFO",
-   "–",
-   "Scan: 133 frische Coins · 1 mit Kaufsignal · aussortiert: 53× zu alt · 31× Liquidität zu dünn · 18× zu wenig Liquidität · 11× zu wenig Volumen · 10× Pump.fun-Startphase · 3× keine Website/Socials · 1× zu jung · 1× Fake-H",
-   ""
-  ],
-  [
-   1797674630928,
-   "INFO",
-   "CLAV",
-   "Turnier A (Momentum): Standard −80.8% · Schnell +12 −80.8% · Scalp +8 −80.8% · Zeit 10 Min. −80.8% · Nachziehen −80.8% – am besten: Standard",
-   ""
-  ],
-  [
-   1797674630927,
-   "INFO",
-   "CLAV",
-   "Schatten-Trade ausgewertet: wäre −15.9% gewesen (aussortiert wegen Insider-Netzwerk erkannt, Setup „buyers+momentum“, Gehirn schätzte 14%) – Gehirn lernt daraus",
    ""
   ]
  ]
