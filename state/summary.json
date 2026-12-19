@@ -1,5 +1,5 @@
 {
- "updated": 1797674592856,
+ "updated": 1797674689882,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -12,7 +12,7 @@
  "open": [],
  "last": [],
  "brain": {
-  "n": 9148,
+  "n": 9157,
   "acc": 70
  },
  "lage": "kalt",
@@ -28,20 +28,20 @@
  "social": {
   "test": "CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
   "err": {
-   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-19T08:19:28.948Z\",\"path\":\"/coins/g89ibGpV",
+   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-19T08:59:58.201Z\",\"path\":\"/coins/GX7guB3H",
    "public.api.bsky.app": "HTTP 403 <html><head><title>403 Forbidden</title><link href='//fonts.bunny.net/css?family"
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 13,
-   "api.bsky.app": 41,
-   "a.4cdn.org": 17
+   "api.coingecko.com": 2,
+   "api.bsky.app": 3,
+   "a.4cdn.org": 2
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 20,
+   "frontend-api-v3.pump.fun": 2,
    "public.api.bsky.app": 1
   },
-  "last": "CLAV: kaum Erwähnungen"
+  "last": "SANTAMUS: kaum Erwähnungen"
  },
  "tour": {
   "A": {
@@ -65,24 +65,24 @@
    "sum": -200.14453298157864
   },
   "A|E2": {
-   "n": 664,
+   "n": 665,
    "w": 182,
-   "sum": -3368.8039179126345
+   "sum": -3449.6142023765296
   },
   "A|E3": {
-   "n": 664,
+   "n": 665,
    "w": 190,
-   "sum": -3102.717673201058
+   "sum": -3183.527957664953
   },
   "A|E4": {
-   "n": 664,
+   "n": 665,
    "w": 144,
-   "sum": -2423.8519835633674
+   "sum": -2504.6622680272626
   },
   "A|E5": {
-   "n": 664,
+   "n": 665,
    "w": 152,
-   "sum": -3066.257527456754
+   "sum": -3147.067811920649
   },
   "C|E3": {
    "n": 18,
@@ -100,9 +100,9 @@
    "sum": 52.755319384949615
   },
   "A|E1": {
-   "n": 663,
+   "n": 664,
    "w": 154,
-   "sum": -3312.5339983889917
+   "sum": -3393.344282852887
   },
   "C|E1": {
    "n": 18,
@@ -192,33 +192,68 @@
  },
  "tourRunning": 3,
  "sm": {
-  "wallets": 2683,
+  "wallets": 2507,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 71,
     "wins": 46,
-    "pnl": 15076532
+    "pnl": 15076832
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 47,
     "wins": 37,
-    "pnl": 5447463
+    "pnl": 5444862
    },
    {
     "a": "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT",
     "closed": 778,
     "wins": 487,
-    "pnl": 3120126
+    "pnl": 3120200
    }
   ]
  },
  "days": [],
- "shadows": 7,
- "scanned": 20377707,
+ "shadows": 8,
+ "scanned": 20378505,
  "log": [
+  [
+   1797674668889,
+   "INFO",
+   "–",
+   "Social-Quellen: CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
+   ""
+  ],
+  [
+   1797674650789,
+   "INFO",
+   "–",
+   "Scan: 133 frische Coins · 1 mit Kaufsignal · aussortiert: 53× zu alt · 31× Liquidität zu dünn · 18× zu wenig Liquidität · 11× zu wenig Volumen · 10× Pump.fun-Startphase · 3× keine Website/Socials · 1× zu jung · 1× Fake-H",
+   ""
+  ],
+  [
+   1797674630928,
+   "INFO",
+   "CLAV",
+   "Turnier A (Momentum): Standard −80.8% · Schnell +12 −80.8% · Scalp +8 −80.8% · Zeit 10 Min. −80.8% · Nachziehen −80.8% – am besten: Standard",
+   ""
+  ],
+  [
+   1797674630927,
+   "INFO",
+   "CLAV",
+   "Schatten-Trade ausgewertet: wäre −15.9% gewesen (aussortiert wegen Insider-Netzwerk erkannt, Setup „buyers+momentum“, Gehirn schätzte 14%) – Gehirn lernt daraus",
+   ""
+  ],
+  [
+   1797674629730,
+   "INFO",
+   "–",
+   "Bot gestartet (Testmodus, v17)",
+   ""
+  ],
   [
    1797674589811,
    "INFO",
@@ -357,41 +392,6 @@
    "INFO",
    "–",
    "Marktlage wechselt: gefährlich → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1797672441626,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → gefährlich (keine Käufe)",
-   ""
-  ],
-  [
-   1797672353210,
-   "FILTER",
-   "CASH",
-   "44 Netto-Käufer, Kaufvol. 2.9× Verkauf – aber (hart): Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled; größter Halter besitzt 60%; Top-10-Halter 79%",
-   ""
-  ],
-  [
-   1797672331917,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1797672241733,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1797672212114,
-   "INFO",
-   "–",
-   "Scan: 143 frische Coins · 0 mit Kaufsignal · aussortiert: 58× zu alt · 35× Liquidität zu dünn · 14× zu wenig Liquidität · 12× zu wenig Volumen · 8× Pump.fun-Startphase · 6× zu jung · 3× keine Website/Socials · 2× nicht j",
    ""
   ]
  ]
