@@ -1,5 +1,5 @@
 {
- "updated": 1797728857904,
+ "updated": 1797730059520,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -12,7 +12,7 @@
  "open": [],
  "last": [],
  "brain": {
-  "n": 9377,
+  "n": 9411,
   "acc": 70
  },
  "lage": "normal",
@@ -28,20 +28,20 @@
  "social": {
   "test": "CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
   "err": {
-   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-20T00:19:47.908Z\",\"path\":\"/coins/42fEcC8R",
+   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-19T20:41:07.499Z\",\"path\":\"/coins/DVQMnYGW",
    "public.api.bsky.app": "HTTP 403 <html><head><title>403 Forbidden</title><link href='//fonts.bunny.net/css?family"
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 2,
-   "api.bsky.app": 3,
-   "a.4cdn.org": 2
+   "api.coingecko.com": 5,
+   "api.bsky.app": 23,
+   "a.4cdn.org": 7
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 2,
+   "frontend-api-v3.pump.fun": 12,
    "public.api.bsky.app": 1
   },
-  "last": "RATTLE: 3 Bluesky-Beiträge/Std. (3 Leute)"
+  "last": "WHOSRIGHT: kaum Erwähnungen"
  },
  "tour": {
   "A": {
@@ -70,19 +70,19 @@
    "sum": -3699.3467960839826
   },
   "A|E3": {
-   "n": 728,
-   "w": 213,
-   "sum": -3450.87234890594
+   "n": 729,
+   "w": 214,
+   "sum": -3450.0492540833684
   },
   "A|E4": {
-   "n": 728,
-   "w": 164,
-   "sum": -2557.6246213788695
+   "n": 730,
+   "w": 165,
+   "sum": -2560.9624171425157
   },
   "A|E5": {
-   "n": 727,
+   "n": 728,
    "w": 167,
-   "sum": -3268.5919798537375
+   "sum": -3280.702506169527
   },
   "C|E3": {
    "n": 18,
@@ -90,9 +90,9 @@
    "sum": 14.332024505714749
   },
   "C|E4": {
-   "n": 18,
+   "n": 19,
    "w": 9,
-   "sum": 8.970921431295341
+   "sum": 7.191128238705948
   },
   "C|E2": {
    "n": 18,
@@ -190,35 +190,112 @@
    "sum": -140.1963987335476
   }
  },
- "tourRunning": 2,
+ "tourRunning": 4,
  "sm": {
-  "wallets": 2591,
-  "smart": 59,
+  "wallets": 2524,
+  "smart": 58,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 71,
     "wins": 46,
-    "pnl": 15341032
+    "pnl": 15344541
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 47,
     "wins": 36,
-    "pnl": 5380152
+    "pnl": 5380187
    },
    {
     "a": "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT",
     "closed": 803,
     "wins": 505,
-    "pnl": 3202196
+    "pnl": 3209836
    }
   ]
  },
  "days": [],
- "shadows": 8,
- "scanned": 21057451,
+ "shadows": 9,
+ "scanned": 21071630,
  "log": [
+  [
+   1797730038243,
+   "INFO",
+   "–",
+   "Scan: 124 frische Coins · 1 mit Kaufsignal · aussortiert: 57× zu alt · 20× Liquidität zu dünn · 13× zu wenig Liquidität · 10× Pump.fun-Startphase · 8× zu wenig Volumen · 4× Fake-Handel · 3× keine Website/Socials · 1× nic",
+   ""
+  ],
+  [
+   1797729738081,
+   "INFO",
+   "–",
+   "Scan: 118 frische Coins · 1 mit Kaufsignal · aussortiert: 51× zu alt · 21× Liquidität zu dünn · 11× zu wenig Liquidität · 10× Pump.fun-Startphase · 8× zu wenig Volumen · 4× Fake-Handel · 2× nicht jagen · 2× keine Website",
+   ""
+  ],
+  [
+   1797729711335,
+   "FILTER",
+   "Pnut ",
+   "Trending bei Jupiter – aber (hart): Top-10-Halter 68%",
+   ""
+  ],
+  [
+   1797729641008,
+   "FILTER",
+   "jellyjelly",
+   " – aber (hart): größter Halter besitzt 45%; Top-10-Halter 87%",
+   ""
+  ],
+  [
+   1797729429421,
+   "INFO",
+   "–",
+   "Scan: 115 frische Coins · 1 mit Kaufsignal · aussortiert: 51× zu alt · 20× Liquidität zu dünn · 10× zu wenig Liquidität · 10× zu wenig Volumen · 9× Pump.fun-Startphase · 6× Fake-Handel · 1× Halter springen ab · 1× Liquid",
+   ""
+  ],
+  [
+   1797729258245,
+   "INFO",
+   "jellyjelly",
+   "Schatten-Trade ausgewertet: wäre −2.6% gewesen (aussortiert wegen hart: größter Halter besitzt 45%, Setup „buyers“, Gehirn schätzte 0%) – Gehirn lernt daraus",
+   ""
+  ],
+  [
+   1797729212886,
+   "INFO",
+   "–",
+   "Vortraining fertig: 85 Lernbeispiele aus 8 Coins (letzte 5 Std., mit Phantom-Kosten 2.9% je Trade) · 13% wären Gewinner gewesen, Ø −7.5% – Gehirn angepasst",
+   ""
+  ],
+  [
+   1797729171649,
+   "FILTER",
+   "CASH",
+   "85 Netto-Käufer, Kaufvol. 1.2× Verkauf – aber (hart): Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled; größter Halter besitzt 60%; Top-10-Halter 79%",
+   ""
+  ],
+  [
+   1797729118974,
+   "INFO",
+   "–",
+   "Scan: 117 frische Coins · 0 mit Kaufsignal · aussortiert: 48× zu alt · 27× Liquidität zu dünn · 9× Pump.fun-Startphase · 8× zu wenig Volumen · 7× zu wenig Liquidität · 4× Fake-Handel · 2× zu jung · 2× nicht jagen · 2× Li",
+   ""
+  ],
+  [
+   1797729118240,
+   "INFO",
+   "SC",
+   "Turnier A (Momentum): Scalp +8 −8.1% · Zeit 10 Min. −6.5% · Standard −7.3% · Schnell +12 −7.3% · Nachziehen −12.1% – am besten: Zeit 10 Min.",
+   ""
+  ],
+  [
+   1797729052103,
+   "FILTER",
+   "Pnut ",
+   " – aber (hart): Top-10-Halter 68%",
+   ""
+  ],
   [
    1797728838286,
    "INFO",
@@ -315,83 +392,6 @@
    "FILTER",
    "Pnut ",
    " – aber (hart): Top-10-Halter 68%",
-   ""
-  ],
-  [
-   1797728303381,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1797728233254,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1797728194181,
-   "INFO",
-   "–",
-   "Scan: 122 frische Coins · 1 mit Kaufsignal · aussortiert: 54× zu alt · 21× Liquidität zu dünn · 12× zu wenig Volumen · 8× Pump.fun-Startphase · 8× zu wenig Liquidität · 4× zu jung · 3× nicht jagen · 3× Fake-Handel · 2× L",
-   ""
-  ],
-  [
-   1797728193568,
-   "INFO",
-   "WHOSRIGHT",
-   "Schatten-Trade ausgewertet: wäre −15.9% gewesen (aussortiert wegen Insider-Netzwerk erkannt, Setup „momentum“, Gehirn schätzte 18%) – Gehirn lernt daraus",
-   ""
-  ],
-  [
-   1797728183254,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1797728063988,
-   "FILTER",
-   "jellyjelly",
-   "Kaufdruck 64%, Trending bei Jupiter, 21 Netto-Käufer, Kaufvol. 1.6× Verkauf – aber (hart): größter Halter besitzt 45%; Top-10-Halter 87%",
-   ""
-  ],
-  [
-   1797728013601,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1797727953302,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1797727893955,
-   "INFO",
-   "–",
-   "Scan: 123 frische Coins · 1 mit Kaufsignal · aussortiert: 52× zu alt · 27× Liquidität zu dünn · 9× zu wenig Volumen · 7× zu wenig Liquidität · 7× Pump.fun-Startphase · 5× zu jung · 5× Fake-Handel · 2× nicht jagen · 2× Ve",
-   ""
-  ],
-  [
-   1797727724859,
-   "FILTER",
-   "Pnut ",
-   " – aber (hart): Top-10-Halter 68%",
-   ""
-  ],
-  [
-   1797727593753,
-   "INFO",
-   "–",
-   "Scan: 122 frische Coins · 1 mit Kaufsignal · aussortiert: 51× zu alt · 26× Liquidität zu dünn · 10× zu wenig Volumen · 9× Pump.fun-Startphase · 7× zu wenig Liquidität · 5× zu jung · 5× Fake-Handel · 2× Liquidität fällt ·",
    ""
   ]
  ]
