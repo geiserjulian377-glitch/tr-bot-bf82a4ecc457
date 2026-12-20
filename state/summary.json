@@ -1,5 +1,5 @@
 {
- "updated": 1797725248244,
+ "updated": 1797726450117,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -28,20 +28,20 @@
  "social": {
   "test": "CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
   "err": {
-   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-19T18:44:46.975Z\",\"path\":\"/coins/9pxxZhzP",
+   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-19T20:41:07.499Z\",\"path\":\"/coins/DVQMnYGW",
    "public.api.bsky.app": "HTTP 403 <html><head><title>403 Forbidden</title><link href='//fonts.bunny.net/css?family"
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 11,
-   "api.bsky.app": 73,
-   "a.4cdn.org": 15
+   "api.coingecko.com": 14,
+   "api.bsky.app": 95,
+   "a.4cdn.org": 18
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 37,
+   "frontend-api-v3.pump.fun": 48,
    "public.api.bsky.app": 1
   },
-  "last": "INSTAR: kaum Erwähnungen"
+  "last": "WHOSRIGHT: kaum Erwähnungen"
  },
  "tour": {
   "A": {
@@ -65,24 +65,24 @@
    "sum": -200.14453298157864
   },
   "A|E2": {
-   "n": 724,
+   "n": 725,
    "w": 203,
-   "sum": -3695.776924064688
+   "sum": -3710.2807673758484
   },
   "A|E3": {
-   "n": 724,
+   "n": 725,
    "w": 211,
-   "sum": -3438.4651563124826
+   "sum": -3452.968999623643
   },
   "A|E4": {
-   "n": 724,
+   "n": 725,
    "w": 162,
-   "sum": -2547.8753029804866
+   "sum": -2562.379146291647
   },
   "A|E5": {
-   "n": 724,
+   "n": 725,
    "w": 167,
-   "sum": -3251.392329381773
+   "sum": -3265.8961726929333
   },
   "C|E3": {
    "n": 18,
@@ -100,9 +100,9 @@
    "sum": 52.755319384949615
   },
   "A|E1": {
-   "n": 723,
-   "w": 169,
-   "sum": -3563.143686372752
+   "n": 725,
+   "w": 170,
+   "sum": -3545.242310569874
   },
   "C|E1": {
    "n": 18,
@@ -190,35 +190,105 @@
    "sum": -123.55289577210675
   }
  },
- "tourRunning": 1,
+ "tourRunning": 0,
  "sm": {
-  "wallets": 2707,
+  "wallets": 2643,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 71,
     "wins": 46,
-    "pnl": 15334040
+    "pnl": 15335709
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 47,
     "wins": 36,
-    "pnl": 5372911
+    "pnl": 5371685
    },
    {
     "a": "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT",
-    "closed": 802,
-    "wins": 505,
-    "pnl": 3176780
+    "closed": 803,
+    "wins": 506,
+    "pnl": 3188396
    }
   ]
  },
  "days": [],
  "shadows": 9,
- "scanned": 21011833,
+ "scanned": 21027642,
  "log": [
+  [
+   1797726363789,
+   "INFO",
+   "–",
+   "Scan: 128 frische Coins · 2 mit Kaufsignal · aussortiert: 57× zu alt · 27× Liquidität zu dünn · 9× zu wenig Liquidität · 8× Pump.fun-Startphase · 8× zu wenig Volumen · 4× nicht jagen · 4× keine Website/Socials · 2× zu ju",
+   ""
+  ],
+  [
+   1797726054765,
+   "INFO",
+   "–",
+   "Scan: 128 frische Coins · 0 mit Kaufsignal · aussortiert: 56× zu alt · 24× Liquidität zu dünn · 11× zu wenig Volumen · 10× zu wenig Liquidität · 9× Pump.fun-Startphase · 4× nicht jagen · 3× Fake-Handel · 3× keine Website",
+   ""
+  ],
+  [
+   1797726023542,
+   "INFO",
+   "WHOSRIGHT",
+   "Turnier A (Momentum): Schnell +12 −14.5% · Scalp +8 −14.5% · Zeit 10 Min. −14.5% · Nachziehen −14.5% · Standard −15.8% – am besten: Schnell +12",
+   ""
+  ],
+  [
+   1797725935709,
+   "FILTER",
+   "jellyjelly",
+   "18 Netto-Käufer, Kaufvol. 1.3× Verkauf – aber (hart): größter Halter besitzt 45%; Top-10-Halter 87%",
+   ""
+  ],
+  [
+   1797725915199,
+   "FILTER",
+   "Pnut ",
+   "Kaufdruck 76%, Rücksetzer im Aufwärtstrend (1h +25.1%, 5m −1.2%) – aber (hart): Top-10-Halter 68%",
+   ""
+  ],
+  [
+   1797725883824,
+   "INFO",
+   "INSTAR",
+   "Turnier A (Momentum): Scalp +8 −9.5% · Schnell +12 +9.1% · Zeit 10 Min. +8.6% · Nachziehen +13.3% · Standard +33.7% – am besten: Standard",
+   ""
+  ],
+  [
+   1797725754308,
+   "INFO",
+   "–",
+   "Scan: 132 frische Coins · 1 mit Kaufsignal · aussortiert: 62× zu alt · 26× Liquidität zu dünn · 10× zu wenig Liquidität · 9× Pump.fun-Startphase · 7× zu wenig Volumen · 3× zu jung · 3× nicht jagen · 3× Fake-Handel · 2× L",
+   ""
+  ],
+  [
+   1797725454049,
+   "INFO",
+   "–",
+   "Scan: 133 frische Coins · 1 mit Kaufsignal · aussortiert: 63× zu alt · 24× Liquidität zu dünn · 11× zu wenig Liquidität · 11× zu wenig Volumen · 8× Pump.fun-Startphase · 3× Fake-Handel · 2× zu jung · 2× nicht jagen · 2× ",
+   ""
+  ],
+  [
+   1797725343435,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1797725303322,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
   [
    1797725176401,
    "FILTER",
@@ -322,76 +392,6 @@
    "INFO",
    "–",
    "Scan: 125 frische Coins · 1 mit Kaufsignal · aussortiert: 57× zu alt · 22× Liquidität zu dünn · 13× zu wenig Volumen · 12× zu wenig Liquidität · 5× Pump.fun-Startphase · 4× keine Website/Socials · 3× Fake-Handel · 2× zu ",
-   ""
-  ],
-  [
-   1797723614930,
-   "INFO",
-   "–",
-   "Scan: 127 frische Coins · 3 mit Kaufsignal · aussortiert: 61× zu alt · 23× Liquidität zu dünn · 12× zu wenig Liquidität · 10× zu wenig Volumen · 5× Pump.fun-Startphase · 4× keine Website/Socials · 3× Fake-Handel · 2× zu ",
-   ""
-  ],
-  [
-   1797723465372,
-   "FILTER",
-   "jellyjelly",
-   "Kaufdruck 62%, 29 Netto-Käufer, Kaufvol. 1.4× Verkauf – aber (hart): größter Halter besitzt 45%; Top-10-Halter 87%",
-   ""
-  ],
-  [
-   1797723366027,
-   "FILTER",
-   "Pnut ",
-   "Volumen-Spike 9.1×, Momentum +8.5% in 5 Min., Trending bei Jupiter, 14 Netto-Käufer, Kaufvol. 400.3× Verkauf – aber (hart): Top-10-Halter 66%",
-   ""
-  ],
-  [
-   1797723314041,
-   "INFO",
-   "–",
-   "Scan: 123 frische Coins · 1 mit Kaufsignal · aussortiert: 56× zu alt · 25× Liquidität zu dünn · 12× zu wenig Liquidität · 10× zu wenig Volumen · 5× Pump.fun-Startphase · 5× keine Website/Socials · 3× Fake-Handel · 1× zu ",
-   ""
-  ],
-  [
-   1797723004888,
-   "INFO",
-   "–",
-   "Scan: 132 frische Coins · 2 mit Kaufsignal · aussortiert: 67× zu alt · 23× Liquidität zu dünn · 13× zu wenig Liquidität · 11× zu wenig Volumen · 5× Pump.fun-Startphase · 3× keine Website/Socials · 2× nicht jagen · 1× Fak",
-   ""
-  ],
-  [
-   1797722758672,
-   "FILTER",
-   "jellyjelly",
-   "Kaufdruck 62%, 14 Netto-Käufer, Kaufvol. 1.7× Verkauf – aber (hart): größter Halter besitzt 45%; Top-10-Halter 87%",
-   ""
-  ],
-  [
-   1797722703892,
-   "INFO",
-   "–",
-   "Scan: 133 frische Coins · 2 mit Kaufsignal · aussortiert: 69× zu alt · 22× Liquidität zu dünn · 13× zu wenig Liquidität · 11× zu wenig Volumen · 5× Pump.fun-Startphase · 3× keine Website/Socials · 2× Fake-Handel · 2× nic",
-   ""
-  ],
-  [
-   1797722693588,
-   "INFO",
-   "OTC",
-   "Turnier D (Ruhiger Trend): Schnell +12 −10.7% · Scalp +8 −10.7% · Standard −12.8% · Nachziehen −12.8% · Zeit 10 Min. −15.0% – am besten: Schnell +12",
-   ""
-  ],
-  [
-   1797722683360,
-   "INFO",
-   "OTC",
-   "Schatten-Trade ausgewertet: wäre −13.4% gewesen (aussortiert wegen Insider-Netzwerk erkannt, Setup „momentum+spike“, Gehirn schätzte 24%) – Gehirn lernt daraus",
-   ""
-  ],
-  [
-   1797722663548,
-   "INFO",
-   "OTC",
-   "Turnier A (Momentum): Scalp +8 −7.9% · Schnell +12 −11.5% · Nachziehen −11.5% · Zeit 10 Min. −9.2% · Standard −16.7% – am besten: Scalp +8",
    ""
   ]
  ]
