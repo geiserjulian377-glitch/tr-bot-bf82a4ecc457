@@ -1,5 +1,5 @@
 {
- "updated": 1797773414834,
+ "updated": 1797773959666,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -33,12 +33,12 @@
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 10,
-   "api.bsky.app": 33,
-   "a.4cdn.org": 10
+   "api.coingecko.com": 11,
+   "api.bsky.app": 35,
+   "a.4cdn.org": 11
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 18,
+   "frontend-api-v3.pump.fun": 19,
    "public.api.bsky.app": 1
   },
   "last": "INSTAR: 1 Bluesky-Beiträge/Std. (1 Leute)"
@@ -192,33 +192,61 @@
  },
  "tourRunning": 0,
  "sm": {
-  "wallets": 2647,
+  "wallets": 2661,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 71,
     "wins": 47,
-    "pnl": 15935572
+    "pnl": 15958437
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 47,
     "wins": 37,
-    "pnl": 5277262
+    "pnl": 5279963
    },
    {
     "a": "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT",
     "closed": 820,
     "wins": 523,
-    "pnl": 3332288
+    "pnl": 3332376
    }
   ]
  },
  "days": [],
  "shadows": 8,
- "scanned": 21627083,
+ "scanned": 21633639,
  "log": [
+  [
+   1797773956608,
+   "INFO",
+   "–",
+   "Bot gestoppt",
+   ""
+  ],
+  [
+   1797773818155,
+   "INFO",
+   "–",
+   "Scan: 122 frische Coins · 0 mit Kaufsignal · aussortiert: 54× zu alt · 33× Liquidität zu dünn · 11× Pump.fun-Startphase · 8× zu wenig Liquidität · 7× zu wenig Volumen · 3× keine Website/Socials · 2× zu jung · 1× Halter s",
+   ""
+  ],
+  [
+   1797773749079,
+   "FILTER",
+   "SPCX",
+   " – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled",
+   ""
+  ],
+  [
+   1797773507897,
+   "INFO",
+   "–",
+   "Scan: 127 frische Coins · 1 mit Kaufsignal · aussortiert: 56× zu alt · 34× Liquidität zu dünn · 13× Pump.fun-Startphase · 8× zu wenig Volumen · 7× zu wenig Liquidität · 3× keine Website/Socials · 1× zu jung · 1× Halter s",
+   ""
+  ],
   [
    1797773380579,
    "FILTER",
@@ -364,34 +392,6 @@
    "INFO",
    "–",
    "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1797771521073,
-   "FILTER",
-   "Pnut ",
-   "Kaufdruck 68% – aber (hart): Top-10-Halter 69%",
-   ""
-  ],
-  [
-   1797771447111,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1797771427136,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1797771410289,
-   "FILTER",
-   "jellyjelly",
-   "Kaufdruck 72%, Trending bei Jupiter – aber (hart): größter Halter besitzt 47%; Top-10-Halter 88%",
    ""
   ]
  ]
