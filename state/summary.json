@@ -1,5 +1,5 @@
 {
- "updated": 1797753532968,
+ "updated": 1797754077636,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -12,7 +12,7 @@
  "open": [],
  "last": [],
  "brain": {
-  "n": 9466,
+  "n": 9467,
   "acc": 70
  },
  "lage": "normal",
@@ -33,12 +33,12 @@
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 11,
-   "api.bsky.app": 27,
-   "a.4cdn.org": 11
+   "api.coingecko.com": 13,
+   "api.bsky.app": 35,
+   "a.4cdn.org": 14
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 13,
+   "frontend-api-v3.pump.fun": 16,
    "public.api.bsky.app": 1
   },
   "last": "INSTAR: kaum Erwähnungen"
@@ -65,14 +65,14 @@
    "sum": -200.14453298157864
   },
   "A|E2": {
-   "n": 747,
-   "w": 217,
-   "sum": -3702.468285038171
+   "n": 748,
+   "w": 218,
+   "sum": -3693.368285038171
   },
   "A|E3": {
-   "n": 747,
-   "w": 224,
-   "sum": -3487.376883298549
+   "n": 748,
+   "w": 225,
+   "sum": -3482.276883298549
   },
   "A|E4": {
    "n": 747,
@@ -80,9 +80,9 @@
    "sum": -2586.26451195827
   },
   "A|E5": {
-   "n": 747,
+   "n": 748,
    "w": 176,
-   "sum": -3286.201720819285
+   "sum": -3287.7190216991844
   },
   "C|E3": {
    "n": 20,
@@ -190,35 +190,70 @@
    "sum": -158.90764737461265
   }
  },
- "tourRunning": 0,
+ "tourRunning": 2,
  "sm": {
-  "wallets": 2713,
+  "wallets": 2599,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 71,
     "wins": 46,
-    "pnl": 15704339
+    "pnl": 15695340
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 47,
     "wins": 37,
-    "pnl": 5338019
+    "pnl": 5337951
    },
    {
     "a": "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT",
     "closed": 817,
-    "wins": 518,
-    "pnl": 3264179
+    "wins": 519,
+    "pnl": 3267486
    }
   ]
  },
  "days": [],
- "shadows": 4,
- "scanned": 21375345,
+ "shadows": 5,
+ "scanned": 21382460,
  "log": [
+  [
+   1797754074580,
+   "INFO",
+   "–",
+   "Bot gestoppt",
+   ""
+  ],
+  [
+   1797754049994,
+   "FILTER",
+   "jellyjelly",
+   " – aber (hart): größter Halter besitzt 47%; Top-10-Halter 88%",
+   ""
+  ],
+  [
+   1797753887124,
+   "INFO",
+   "–",
+   "Scan: 134 frische Coins · 2 mit Kaufsignal · aussortiert: 62× zu alt · 26× Liquidität zu dünn · 18× zu wenig Liquidität · 12× Pump.fun-Startphase · 11× zu wenig Volumen · 2× Verkaufsdruck · 1× zu jung",
+   ""
+  ],
+  [
+   1797753887117,
+   "INFO",
+   "RENTR",
+   "Schatten-Trade ausgewertet: wäre +33.4% gewesen (aussortiert wegen zu wild: 24.1% Schwankung je Minute, Setup „spike“, Gehirn schätzte 28%) – Gehirn lernt daraus",
+   ""
+  ],
+  [
+   1797753577877,
+   "INFO",
+   "–",
+   "Scan: 131 frische Coins · 0 mit Kaufsignal · aussortiert: 59× zu alt · 28× Liquidität zu dünn · 18× zu wenig Liquidität · 12× Pump.fun-Startphase · 8× zu wenig Volumen · 1× zu jung · 1× nicht jagen · 1× keine Website/Soc",
+   ""
+  ],
   [
    1797753278910,
    "FILTER",
@@ -357,41 +392,6 @@
    "INFO",
    "–",
    "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1797751316614,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1797751136611,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1797751126598,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1797751120824,
-   "FILTER",
-   "jellyjelly",
-   " – aber (hart): größter Halter besitzt 47%; Top-10-Halter 88%",
-   ""
-  ],
-  [
-   1797751119393,
-   "INFO",
-   "–",
-   "Scan: 121 frische Coins · 0 mit Kaufsignal · aussortiert: 49× zu alt · 23× Liquidität zu dünn · 19× zu wenig Liquidität · 14× zu wenig Volumen · 11× Pump.fun-Startphase · 2× keine Website/Socials · 1× zu jung",
    ""
   ]
  ]
