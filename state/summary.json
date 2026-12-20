@@ -1,5 +1,5 @@
 {
- "updated": 1797754077636,
+ "updated": 1797754174730,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -12,7 +12,7 @@
  "open": [],
  "last": [],
  "brain": {
-  "n": 9467,
+  "n": 9475,
   "acc": 70
  },
  "lage": "normal",
@@ -21,24 +21,24 @@
  "rt": {
   "key": true,
   "jup": true,
-  "jupFails": 1,
+  "jupFails": 0,
   "note": "",
   "updates": 0
  },
  "social": {
   "test": "CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
   "err": {
-   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-19T18:44:46.975Z\",\"path\":\"/coins/9pxxZhzP",
+   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-20T07:58:32.409Z\",\"path\":\"/coins/5LZvvDPC",
    "public.api.bsky.app": "HTTP 403 <html><head><title>403 Forbidden</title><link href='//fonts.bunny.net/css?family"
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 13,
-   "api.bsky.app": 35,
-   "a.4cdn.org": 14
+   "api.coingecko.com": 2,
+   "api.bsky.app": 3,
+   "a.4cdn.org": 2
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 16,
+   "frontend-api-v3.pump.fun": 2,
    "public.api.bsky.app": 1
   },
   "last": "INSTAR: kaum Erwähnungen"
@@ -190,9 +190,9 @@
    "sum": -158.90764737461265
   }
  },
- "tourRunning": 2,
+ "tourRunning": 3,
  "sm": {
-  "wallets": 2599,
+  "wallets": 2725,
   "smart": 60,
   "top": [
    {
@@ -217,8 +217,22 @@
  },
  "days": [],
  "shadows": 5,
- "scanned": 21382460,
+ "scanned": 21383252,
  "log": [
+  [
+   1797754153562,
+   "INFO",
+   "–",
+   "Social-Quellen: CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
+   ""
+  ],
+  [
+   1797754114620,
+   "INFO",
+   "–",
+   "Bot gestartet (Testmodus, v17)",
+   ""
+  ],
   [
    1797754074580,
    "INFO",
@@ -378,20 +392,6 @@
    "INFO",
    "–",
    "Scan: 130 frische Coins · 0 mit Kaufsignal · aussortiert: 60× zu alt · 26× Liquidität zu dünn · 19× zu wenig Liquidität · 11× Pump.fun-Startphase · 11× zu wenig Volumen · 1× Fake-Handel · 1× keine Website/Socials · 1× Ve",
-   ""
-  ],
-  [
-   1797751427326,
-   "INFO",
-   "–",
-   "Scan: 126 frische Coins · 0 mit Kaufsignal · aussortiert: 56× zu alt · 25× Liquidität zu dünn · 18× zu wenig Liquidität · 11× Pump.fun-Startphase · 11× zu wenig Volumen · 2× Verkaufsdruck · 2× keine Website/Socials · 1× ",
-   ""
-  ],
-  [
-   1797751386636,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
    ""
   ]
  ]
