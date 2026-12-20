@@ -1,5 +1,5 @@
 {
- "updated": 1797760184505,
+ "updated": 1797761390762,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -15,30 +15,30 @@
   "n": 9518,
   "acc": 70
  },
- "lage": "normal",
+ "lage": "kalt",
  "tune": null,
  "minProb": 58,
  "rt": {
   "key": true,
   "jup": true,
-  "jupFails": 0,
+  "jupFails": 1,
   "note": "",
   "updates": 0
  },
  "social": {
   "test": "CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
   "err": {
-   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-19T22:43:10.868Z\",\"path\":\"/coins/5kgQQTnQ",
+   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-20T04:27:41.568Z\",\"path\":\"/coins/DtcicPCK",
    "public.api.bsky.app": "HTTP 403 <html><head><title>403 Forbidden</title><link href='//fonts.bunny.net/css?family"
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 18,
-   "api.bsky.app": 91,
-   "a.4cdn.org": 21
+   "api.coingecko.com": 2,
+   "api.bsky.app": 3,
+   "a.4cdn.org": 2
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 34,
+   "frontend-api-v3.pump.fun": 1,
    "public.api.bsky.app": 1
   },
   "last": "RENTR: kaum Erwähnungen"
@@ -65,24 +65,24 @@
    "sum": -200.14453298157864
   },
   "A|E2": {
-   "n": 752,
+   "n": 753,
    "w": 220,
-   "sum": -3688.844571897718
+   "sum": -3699.458857612004
   },
   "A|E3": {
-   "n": 752,
+   "n": 754,
    "w": 227,
-   "sum": -3480.995667280769
+   "sum": -3496.5133064491124
   },
   "A|E4": {
-   "n": 752,
+   "n": 753,
    "w": 174,
-   "sum": -2593.240649097298
+   "sum": -2593.355046593386
   },
   "A|E5": {
-   "n": 752,
+   "n": 753,
    "w": 179,
-   "sum": -3261.704481145013
+   "sum": -3272.6521001926317
   },
   "C|E3": {
    "n": 20,
@@ -100,9 +100,9 @@
    "sum": 29.95501213555464
   },
   "A|E1": {
-   "n": 752,
+   "n": 753,
    "w": 183,
-   "sum": -3556.7464400317326
+   "sum": -3567.6940590793515
   },
   "C|E1": {
    "n": 20,
@@ -140,14 +140,14 @@
    "sum": -130.24303257087294
   },
   "D|E3": {
-   "n": 56,
+   "n": 57,
    "w": 15,
-   "sum": -238.0312819228873
+   "sum": -246.75217744527535
   },
   "D|E2": {
-   "n": 56,
+   "n": 57,
    "w": 12,
-   "sum": -244.01923276905225
+   "sum": -254.50132232129107
   },
   "D|E5": {
    "n": 56,
@@ -155,9 +155,9 @@
    "sum": -272.09072174958783
   },
   "D|E4": {
-   "n": 56,
+   "n": 57,
    "w": 10,
-   "sum": -236.8597650871724
+   "sum": -241.64036210209778
   },
   "D|E1": {
    "n": 56,
@@ -190,35 +190,140 @@
    "sum": -158.90764737461265
   }
  },
- "tourRunning": 1,
+ "tourRunning": 3,
  "sm": {
-  "wallets": 2792,
+  "wallets": 2668,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 71,
     "wins": 46,
-    "pnl": 15781835
+    "pnl": 15784243
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 47,
     "wins": 37,
-    "pnl": 5293839
+    "pnl": 5313144
    },
    {
     "a": "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT",
     "closed": 818,
-    "wins": 518,
-    "pnl": 3288900
+    "wins": 519,
+    "pnl": 3291255
    }
   ]
  },
  "days": [],
  "shadows": 7,
- "scanned": 21461727,
+ "scanned": 21477884,
  "log": [
+  [
+   1797761370269,
+   "INFO",
+   "–",
+   "Social-Quellen: CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
+   ""
+  ],
+  [
+   1797761351077,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1797761330710,
+   "INFO",
+   "–",
+   "Bot gestartet (Testmodus, v17)",
+   ""
+  ],
+  [
+   1797761326467,
+   "INFO",
+   "–",
+   "Bot gestoppt",
+   ""
+  ],
+  [
+   1797761235728,
+   "INFO",
+   "–",
+   "Scan: 135 frische Coins · 2 mit Kaufsignal · aussortiert: 65× zu alt · 26× Liquidität zu dünn · 18× zu wenig Liquidität · 9× Pump.fun-Startphase · 9× zu wenig Volumen · 2× zu jung · 1× keine Website/Socials · 1× Verkaufs",
+   ""
+  ],
+  [
+   1797761225422,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1797760965043,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1797760926060,
+   "INFO",
+   "–",
+   "Scan: 133 frische Coins · 1 mit Kaufsignal · aussortiert: 62× zu alt · 28× Liquidität zu dünn · 16× zu wenig Liquidität · 11× zu wenig Volumen · 9× Pump.fun-Startphase · 3× zu jung",
+   ""
+  ],
+  [
+   1797760908809,
+   "FILTER",
+   "Pnut ",
+   "Momentum +2.1% in 5 Min., Trending bei Jupiter, 18 Netto-Käufer, Kaufvol. 2.6× Verkauf – aber (hart): Top-10-Halter 69%",
+   ""
+  ],
+  [
+   1797760768978,
+   "FILTER",
+   "jellyjelly",
+   "Volumen-Spike 2.6×, Trending bei Jupiter – aber (hart): größter Halter besitzt 47%; Top-10-Halter 88%",
+   ""
+  ],
+  [
+   1797760695780,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1797760635089,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1797760625759,
+   "INFO",
+   "–",
+   "Scan: 133 frische Coins · 1 mit Kaufsignal · aussortiert: 63× zu alt · 27× Liquidität zu dünn · 16× zu wenig Liquidität · 10× Pump.fun-Startphase · 8× zu wenig Volumen · 3× zu jung · 1× Verkaufsdruck · 1× keine Website/S",
+   ""
+  ],
+  [
+   1797760315999,
+   "INFO",
+   "–",
+   "Scan: 136 frische Coins · 0 mit Kaufsignal · aussortiert: 63× zu alt · 26× Liquidität zu dünn · 16× zu wenig Liquidität · 13× zu wenig Volumen · 10× Pump.fun-Startphase · 2× zu jung · 1× Verkaufsdruck · 1× Daten widerspr",
+   ""
+  ],
+  [
+   1797760298349,
+   "FILTER",
+   "Pnut ",
+   "Trending bei Jupiter – aber (hart): Top-10-Halter 69%",
+   ""
+  ],
   [
    1797760057024,
    "FILTER",
@@ -284,111 +389,6 @@
   ],
   [
    1797759007964,
-   "FILTER",
-   "Pnut ",
-   " – aber (hart): Top-10-Halter 69%",
-   ""
-  ],
-  [
-   1797758895103,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1797758885082,
-   "INFO",
-   "Pnut ",
-   "Schatten-Trade ausgewertet: wäre +8.7% gewesen (aussortiert wegen hart: Top-10-Halter 69%, Setup „buyers+spike“, Gehirn schätzte 11%) – Gehirn lernt daraus",
-   ""
-  ],
-  [
-   1797758849284,
-   "FILTER",
-   "jellyjelly",
-   " – aber (hart): größter Halter besitzt 47%; Top-10-Halter 88%",
-   ""
-  ],
-  [
-   1797758786347,
-   "INFO",
-   "–",
-   "Scan: 131 frische Coins · 0 mit Kaufsignal · aussortiert: 60× zu alt · 28× Liquidität zu dünn · 17× zu wenig Liquidität · 10× Pump.fun-Startphase · 9× zu wenig Volumen · 2× zu jung · 1× keine Website/Socials · 1× Verkauf",
-   ""
-  ],
-  [
-   1797758765099,
-   "INFO",
-   "SixM",
-   "Schatten-Trade ausgewertet: wäre −9.7% gewesen (aussortiert wegen Insider-Netzwerk erkannt, Setup „pullback“, Gehirn schätzte 24%) – Gehirn lernt daraus",
-   ""
-  ],
-  [
-   1797758745057,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1797758635413,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1797758595536,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1797758575055,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1797758515072,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1797758505058,
-   "INFO",
-   "RENTR",
-   "Turnier A (Momentum): Schnell +12 +9.1% · Scalp +8 +5.1% · Standard +41.1% · Nachziehen +34.6% · Zeit 10 Min. +31.9% – am besten: Standard",
-   ""
-  ],
-  [
-   1797758495469,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1797758485846,
-   "INFO",
-   "–",
-   "Scan: 127 frische Coins · 0 mit Kaufsignal · aussortiert: 56× zu alt · 28× Liquidität zu dünn · 17× zu wenig Liquidität · 10× Pump.fun-Startphase · 8× zu wenig Volumen · 2× zu jung · 1× nicht jagen · 1× Verkaufsdruck · 1",
-   ""
-  ],
-  [
-   1797758465063,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1797758388489,
    "FILTER",
    "Pnut ",
    " – aber (hart): Top-10-Halter 69%",
