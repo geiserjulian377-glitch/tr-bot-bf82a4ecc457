@@ -1,5 +1,5 @@
 {
- "updated": 1797873338234,
+ "updated": 1797873430873,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -28,20 +28,20 @@
  "social": {
   "test": "CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
   "err": {
-   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-20T17:57:58.696Z\",\"path\":\"/coins/H5RXFYMd",
+   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-21T16:12:46.648Z\",\"path\":\"/coins/ERebgQUs",
    "public.api.bsky.app": "HTTP 403 <html><head><title>403 Forbidden</title><link href='//fonts.bunny.net/css?family"
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 14,
-   "api.bsky.app": 71,
-   "a.4cdn.org": 17
+   "api.coingecko.com": 2,
+   "api.bsky.app": 3,
+   "a.4cdn.org": 2
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 21,
+   "frontend-api-v3.pump.fun": 2,
    "public.api.bsky.app": 1
   },
-  "last": "SOLC: kaum Erwähnungen"
+  "last": "SLOP: 47 Bluesky-Beiträge/Std. (47 Leute)"
  },
  "tour": {
   "A": {
@@ -70,9 +70,9 @@
    "sum": -3979.838190001913
   },
   "A|E3": {
-   "n": 834,
+   "n": 835,
    "w": 257,
-   "sum": -3774.991433473201
+   "sum": -3784.375583329109
   },
   "A|E4": {
    "n": 835,
@@ -100,9 +100,9 @@
    "sum": 28.476920737705164
   },
   "A|E1": {
-   "n": 833,
+   "n": 834,
    "w": 207,
-   "sum": -3763.1616359687746
+   "sum": -3777.1200703678924
   },
   "C|E1": {
    "n": 22,
@@ -190,35 +190,63 @@
    "sum": -190.8955237720704
   }
  },
- "tourRunning": 2,
+ "tourRunning": 1,
  "sm": {
-  "wallets": 2810,
+  "wallets": 2500,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 71,
     "wins": 49,
-    "pnl": 16626899
+    "pnl": 16600316
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 47,
     "wins": 37,
-    "pnl": 5190092
+    "pnl": 5188921
    },
    {
     "a": "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT",
     "closed": 859,
     "wins": 547,
-    "pnl": 3494502
+    "pnl": 3493962
    }
   ]
  },
  "days": [],
  "shadows": 12,
- "scanned": 22897037,
+ "scanned": 22897833,
  "log": [
+  [
+   1797873422303,
+   "INFO",
+   "–",
+   "Scan: 132 frische Coins · 0 mit Kaufsignal · aussortiert: 60× zu alt · 29× Liquidität zu dünn · 16× Pump.fun-Startphase · 9× zu wenig Liquidität · 4× keine Website/Socials · 3× Verkaufsdruck · 3× zu wenig Volumen · 2× ni",
+   ""
+  ],
+  [
+   1797873409707,
+   "INFO",
+   "–",
+   "Social-Quellen: CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
+   ""
+  ],
+  [
+   1797873401034,
+   "INFO",
+   "SLOP",
+   "Turnier A (Momentum): Schnell +12 +9.1% · Scalp +8 +5.1% · Nachziehen +0.6% · Zeit 10 Min. −4.9% · Standard −14.0% – am besten: Schnell +12",
+   ""
+  ],
+  [
+   1797873370709,
+   "INFO",
+   "–",
+   "Bot gestartet (Testmodus, v17)",
+   ""
+  ],
   [
    1797873335172,
    "INFO",
@@ -364,34 +392,6 @@
    "FILTER",
    "CASH",
    "echter Handel (Score 93, 15 echte Käufer) – aber (hart): Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled; größter Halter besitzt 60%; Top-10-Halter 78%",
-   ""
-  ],
-  [
-   1797871997575,
-   "FILTER",
-   "jellyjelly",
-   " – aber (hart): größter Halter besitzt 47%; Top-10-Halter 88%",
-   ""
-  ],
-  [
-   1797871887205,
-   "INFO",
-   "–",
-   "Scan: 126 frische Coins · 1 mit Kaufsignal · aussortiert: 55× zu alt · 26× Liquidität zu dünn · 15× Pump.fun-Startphase · 9× zu wenig Liquidität · 6× zu wenig Volumen · 5× keine Website/Socials · 1× zu jung · 1× Entwickl",
-   ""
-  ],
-  [
-   1797871856926,
-   "FILTER",
-   "SPCX",
-   "Kaufdruck 66%, Trending bei Jupiter, 79 Netto-Käufer, Kaufvol. 1.3× Verkauf, echter Handel (Score 91, 24 echte Käufer) – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gef",
-   ""
-  ],
-  [
-   1797871576897,
-   "INFO",
-   "–",
-   "Scan: 129 frische Coins · 1 mit Kaufsignal · aussortiert: 59× zu alt · 24× Liquidität zu dünn · 17× Pump.fun-Startphase · 8× zu wenig Liquidität · 6× zu wenig Volumen · 5× keine Website/Socials · 1× Entwickler hat 33 Coi",
    ""
   ]
  ]
