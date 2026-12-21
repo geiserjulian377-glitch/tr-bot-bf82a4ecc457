@@ -1,5 +1,5 @@
 {
- "updated": 1797860770370,
+ "updated": 1797861972190,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -12,10 +12,10 @@
  "open": [],
  "last": [],
  "brain": {
-  "n": 9996,
+  "n": 10012,
   "acc": 71
  },
- "lage": "kalt",
+ "lage": "normal",
  "tune": null,
  "minProb": 58,
  "rt": {
@@ -28,17 +28,17 @@
  "social": {
   "test": "CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
   "err": {
-   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-21T04:27:48.338Z\",\"path\":\"/coins/DtcicPCK",
+   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-20T18:09:36.648Z\",\"path\":\"/coins/6mfa9Hkj",
    "public.api.bsky.app": "HTTP 403 <html><head><title>403 Forbidden</title><link href='//fonts.bunny.net/css?family"
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 2,
-   "api.bsky.app": 3,
-   "a.4cdn.org": 2
+   "api.coingecko.com": 4,
+   "api.bsky.app": 15,
+   "a.4cdn.org": 4
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 2,
+   "frontend-api-v3.pump.fun": 6,
    "public.api.bsky.app": 1
   },
   "last": "FROGBOY: 1 Bluesky-Beiträge/Std. (1 Leute)"
@@ -65,24 +65,24 @@
    "sum": -200.14453298157864
   },
   "A|E2": {
-   "n": 822,
-   "w": 246,
-   "sum": -3950.443879740507
+   "n": 824,
+   "w": 247,
+   "sum": -3943.1526532018775
   },
   "A|E3": {
-   "n": 823,
-   "w": 253,
-   "sum": -3737.955209966762
+   "n": 825,
+   "w": 254,
+   "sum": -3735.6178473293994
   },
   "A|E4": {
-   "n": 823,
-   "w": 200,
-   "sum": -2606.5705263593704
+   "n": 825,
+   "w": 201,
+   "sum": -2592.608796931242
   },
   "A|E5": {
-   "n": 822,
-   "w": 200,
-   "sum": -3569.2067613470276
+   "n": 824,
+   "w": 201,
+   "sum": -3545.147970718217
   },
   "C|E3": {
    "n": 22,
@@ -100,9 +100,9 @@
    "sum": 28.476920737705164
   },
   "A|E1": {
-   "n": 822,
-   "w": 206,
-   "sum": -3728.479125199866
+   "n": 824,
+   "w": 207,
+   "sum": -3696.0079805086493
   },
   "C|E1": {
    "n": 22,
@@ -190,35 +190,133 @@
    "sum": -190.8955237720704
   }
  },
- "tourRunning": 3,
+ "tourRunning": 1,
  "sm": {
-  "wallets": 2677,
+  "wallets": 2701,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 71,
     "wins": 47,
-    "pnl": 16279017
+    "pnl": 16326219
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 47,
     "wins": 38,
-    "pnl": 5064612
+    "pnl": 5058433
    },
    {
     "a": "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT",
     "closed": 850,
     "wins": 541,
-    "pnl": 3492578
+    "pnl": 3492288
    }
   ]
  },
  "days": [],
  "shadows": 9,
- "scanned": 22737414,
+ "scanned": 22752262,
  "log": [
+  [
+   1797861970938,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1797861903100,
+   "FILTER",
+   "jellyjelly",
+   " – aber (hart): größter Halter besitzt 47%; Top-10-Halter 88%",
+   ""
+  ],
+  [
+   1797861791350,
+   "INFO",
+   "–",
+   "Scan: 120 frische Coins · 0 mit Kaufsignal · aussortiert: 52× zu alt · 27× Liquidität zu dünn · 12× Pump.fun-Startphase · 10× zu wenig Liquidität · 8× zu wenig Volumen · 4× keine Website/Socials · 2× zu jung · 1× Entwick",
+   ""
+  ],
+  [
+   1797861760842,
+   "INFO",
+   "SOLC",
+   "Turnier A (Momentum): Schnell +12 +9.1% · Scalp +8 +5.1% · Zeit 10 Min. +16.7% · Standard +34.3% · Nachziehen +25.1% – am besten: Standard",
+   ""
+  ],
+  [
+   1797861730771,
+   "INFO",
+   "GRIFFAIN",
+   "Turnier A (Momentum): Zeit 10 Min. −2.4% · Scalp +8 −2.8% · Standard −1.8% · Schnell +12 −1.8% · Nachziehen −1.1% – am besten: Nachziehen",
+   ""
+  ],
+  [
+   1797861482468,
+   "INFO",
+   "–",
+   "Scan: 120 frische Coins · 0 mit Kaufsignal · aussortiert: 54× zu alt · 28× Liquidität zu dünn · 12× Pump.fun-Startphase · 9× zu wenig Liquidität · 4× keine Website/Socials · 3× zu jung · 3× zu wenig Volumen · 1× Entwickl",
+   ""
+  ],
+  [
+   1797861440582,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1797861320630,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1797861302650,
+   "FILTER",
+   "jellyjelly",
+   "Kaufdruck 71% – aber (hart): größter Halter besitzt 47%; Top-10-Halter 88%",
+   ""
+  ],
+  [
+   1797861300601,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1797861240676,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1797861182264,
+   "INFO",
+   "–",
+   "Scan: 128 frische Coins · 0 mit Kaufsignal · aussortiert: 63× zu alt · 24× Liquidität zu dünn · 11× Pump.fun-Startphase · 9× zu wenig Liquidität · 7× zu wenig Volumen · 4× zu jung · 3× keine Website/Socials · 2× nicht ja",
+   ""
+  ],
+  [
+   1797860995074,
+   "INFO",
+   "–",
+   "Vortraining fertig: 32 Lernbeispiele aus 2 Coins (letzte 5 Std., mit Phantom-Kosten 2.9% je Trade) · 47% wären Gewinner gewesen, Ø −1.3% – Gehirn angepasst",
+   ""
+  ],
+  [
+   1797860872105,
+   "INFO",
+   "–",
+   "Scan: 122 frische Coins · 2 mit Kaufsignal · aussortiert: 52× zu alt · 28× Liquidität zu dünn · 12× zu wenig Liquidität · 11× Pump.fun-Startphase · 6× zu wenig Volumen · 4× keine Website/Socials · 1× zu jung · 1× Entwick",
+   ""
+  ],
   [
    1797860749923,
    "INFO",
@@ -294,104 +392,6 @@
    "INFO",
    "–",
    "Scan: 133 frische Coins · 1 mit Kaufsignal · aussortiert: 61× zu alt · 27× Liquidität zu dünn · 13× zu wenig Liquidität · 12× Pump.fun-Startphase · 7× zu wenig Volumen · 2× keine Website/Socials · 1× Entwickler hat 33 Co",
-   ""
-  ],
-  [
-   1797859589407,
-   "FILTER",
-   "SPCX",
-   "Trending bei Jupiter, 12 Netto-Käufer, Kaufvol. 1.9× Verkauf – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Contr",
-   ""
-  ],
-  [
-   1797859585103,
-   "INFO",
-   "JOB",
-   "Turnier A (Momentum): Zeit 10 Min. −3.2% · Scalp +8 −4.5% · Standard −5.8% · Schnell +12 −5.8% · Nachziehen −2.1% – am besten: Nachziehen",
-   ""
-  ],
-  [
-   1797859355661,
-   "INFO",
-   "–",
-   "Scan: 129 frische Coins · 1 mit Kaufsignal · aussortiert: 57× zu alt · 27× Liquidität zu dünn · 12× zu wenig Liquidität · 11× Pump.fun-Startphase · 10× zu wenig Volumen · 2× nicht jagen · 2× Verkaufsdruck · 2× keine Webs",
-   ""
-  ],
-  [
-   1797859347912,
-   "FILTER",
-   "jellyjelly",
-   " – aber (hart): größter Halter besitzt 47%; Top-10-Halter 88%",
-   ""
-  ],
-  [
-   1797859165071,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1797859154876,
-   "INFO",
-   "jellyjelly",
-   "Schatten-Trade ausgewertet: wäre −1.6% gewesen (aussortiert wegen hart: größter Halter besitzt 47%, Setup „buyers“, Gehirn schätzte 0%) – Gehirn lernt daraus",
-   ""
-  ],
-  [
-   1797859135010,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1797859126918,
-   "FILTER",
-   "Pnut ",
-   " – aber (hart): Top-10-Halter 70%",
-   ""
-  ],
-  [
-   1797859055620,
-   "INFO",
-   "–",
-   "Scan: 120 frische Coins · 1 mit Kaufsignal · aussortiert: 51× zu alt · 24× Liquidität zu dünn · 14× zu wenig Liquidität · 12× Pump.fun-Startphase · 8× zu wenig Volumen · 2× zu jung · 2× zu wenig Netto-Käufer · 1× Verkauf",
-   ""
-  ],
-  [
-   1797859004857,
-   "INFO",
-   "GRIFFAIN",
-   "Turnier D (Ruhiger Trend): Zeit 10 Min. −5.7% · Scalp +8 −7.4% · Standard −8.2% · Schnell +12 −8.2% · Nachziehen −8.1% – am besten: Zeit 10 Min.",
-   ""
-  ],
-  [
-   1797858976710,
-   "FILTER",
-   "SPCX",
-   " – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled",
-   ""
-  ],
-  [
-   1797858855004,
-   "INFO",
-   "FROGBOY",
-   "Turnier A (Momentum): Scalp +8 −9.0% · Schnell +12 −12.4% · Nachziehen −12.4% · Zeit 10 Min. −13.0% · Standard −15.5% – am besten: Scalp +8",
-   ""
-  ],
-  [
-   1797858855004,
-   "INFO",
-   "FROGBOY",
-   "Schatten-Trade ausgewertet: wäre −15.9% gewesen (aussortiert wegen Insider-Netzwerk erkannt, Setup „buyers“, Gehirn schätzte 22%) – Gehirn lernt daraus",
-   ""
-  ],
-  [
-   1797858824882,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
    ""
   ]
  ]
