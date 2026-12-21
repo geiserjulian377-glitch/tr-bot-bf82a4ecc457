@@ -1,5 +1,5 @@
 {
- "updated": 1797873430873,
+ "updated": 1797874632506,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -12,7 +12,7 @@
  "open": [],
  "last": [],
  "brain": {
-  "n": 10027,
+  "n": 10083,
   "acc": 71
  },
  "lage": "kalt",
@@ -28,20 +28,20 @@
  "social": {
   "test": "CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
   "err": {
-   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-21T16:12:46.648Z\",\"path\":\"/coins/ERebgQUs",
+   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-20T17:57:58.696Z\",\"path\":\"/coins/H5RXFYMd",
    "public.api.bsky.app": "HTTP 403 <html><head><title>403 Forbidden</title><link href='//fonts.bunny.net/css?family"
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 2,
-   "api.bsky.app": 3,
-   "a.4cdn.org": 2
+   "api.coingecko.com": 4,
+   "api.bsky.app": 13,
+   "a.4cdn.org": 5
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 2,
+   "frontend-api-v3.pump.fun": 5,
    "public.api.bsky.app": 1
   },
-  "last": "SLOP: 47 Bluesky-Beiträge/Std. (47 Leute)"
+  "last": "SLOP: 47 Bluesky-Beiträge/Std. (45 Leute)"
  },
  "tour": {
   "A": {
@@ -65,9 +65,9 @@
    "sum": -200.14453298157864
   },
   "A|E2": {
-   "n": 834,
+   "n": 835,
    "w": 250,
-   "sum": -3979.838190001913
+   "sum": -3987.1330026820283
   },
   "A|E3": {
    "n": 835,
@@ -100,9 +100,9 @@
    "sum": 28.476920737705164
   },
   "A|E1": {
-   "n": 834,
+   "n": 835,
    "w": 207,
-   "sum": -3777.1200703678924
+   "sum": -3784.4148830480076
   },
   "C|E1": {
    "n": 22,
@@ -192,33 +192,89 @@
  },
  "tourRunning": 1,
  "sm": {
-  "wallets": 2500,
+  "wallets": 2839,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 71,
     "wins": 49,
-    "pnl": 16600316
+    "pnl": 16563870
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 47,
     "wins": 37,
-    "pnl": 5188921
+    "pnl": 5190806
    },
    {
     "a": "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT",
     "closed": 859,
-    "wins": 547,
-    "pnl": 3493962
+    "wins": 549,
+    "pnl": 3492266
    }
   ]
  },
  "days": [],
  "shadows": 12,
- "scanned": 22897833,
+ "scanned": 22912944,
  "log": [
+  [
+   1797874341915,
+   "INFO",
+   "–",
+   "Scan: 123 frische Coins · 0 mit Kaufsignal · aussortiert: 54× zu alt · 24× Liquidität zu dünn · 14× Pump.fun-Startphase · 8× zu wenig Liquidität · 6× zu wenig Volumen · 5× keine Website/Socials · 2× nicht jagen · 1× Fake",
+   ""
+  ],
+  [
+   1797874283691,
+   "FILTER",
+   "SPCX",
+   "Trending bei Jupiter, echter Handel (Score 92, 23 echte Käufer) – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Co",
+   ""
+  ],
+  [
+   1797874144353,
+   "FILTER",
+   "CASH",
+   "Volumen-Spike 2.9×, 104 Netto-Käufer, Kaufvol. 2.1× Verkauf – aber (hart): Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled; größter Halter besitzt 60%; Top-",
+   ""
+  ],
+  [
+   1797874041435,
+   "INFO",
+   "–",
+   "Scan: 121 frische Coins · 0 mit Kaufsignal · aussortiert: 57× zu alt · 26× Liquidität zu dünn · 14× Pump.fun-Startphase · 8× zu wenig Liquidität · 5× keine Website/Socials · 2× Verkaufsdruck · 1× Fake-Handel · 1× nicht j",
+   ""
+  ],
+  [
+   1797873882282,
+   "FILTER",
+   "Pnut ",
+   " – aber (hart): Top-10-Halter 70%",
+   ""
+  ],
+  [
+   1797873769377,
+   "INFO",
+   "–",
+   "Vortraining fertig: 112 Lernbeispiele aus 9 Coins (letzte 5 Std., mit Phantom-Kosten 2.9% je Trade) · 30% wären Gewinner gewesen, Ø −2.4% – Gehirn angepasst",
+   ""
+  ],
+  [
+   1797873731766,
+   "INFO",
+   "–",
+   "Scan: 127 frische Coins · 0 mit Kaufsignal · aussortiert: 55× zu alt · 29× Liquidität zu dünn · 15× Pump.fun-Startphase · 6× zu wenig Liquidität · 6× zu wenig Volumen · 4× keine Website/Socials · 2× Liquidität fällt · 2×",
+   ""
+  ],
+  [
+   1797873672856,
+   "FILTER",
+   "SPCX",
+   " – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled",
+   ""
+  ],
   [
    1797873422303,
    "INFO",
@@ -336,62 +392,6 @@
    "INFO",
    "CASH",
    "Schatten-Trade ausgewertet: wäre −2.9% gewesen (aussortiert wegen hart: Gefahr: Mint Authority still enabled, Setup „spike“, Gehirn schätzte 0%) – Gehirn lernt daraus",
-   ""
-  ],
-  [
-   1797872606204,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1797872597987,
-   "FILTER",
-   "jellyjelly",
-   "Trending bei Jupiter – aber (hart): größter Halter besitzt 47%; Top-10-Halter 88%",
-   ""
-  ],
-  [
-   1797872498867,
-   "INFO",
-   "–",
-   "Scan: 130 frische Coins · 2 mit Kaufsignal · aussortiert: 62× zu alt · 25× Liquidität zu dünn · 16× Pump.fun-Startphase · 9× zu wenig Liquidität · 3× zu wenig Volumen · 3× Verkaufsdruck · 3× keine Website/Socials · 2× zu",
-   ""
-  ],
-  [
-   1797872476568,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1797872466254,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1797872216234,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1797872197069,
-   "INFO",
-   "–",
-   "Scan: 134 frische Coins · 0 mit Kaufsignal · aussortiert: 59× zu alt · 27× Liquidität zu dünn · 15× Pump.fun-Startphase · 9× zu wenig Liquidität · 8× zu wenig Volumen · 3× zu jung · 3× keine Website/Socials · 3× Verkaufs",
-   ""
-  ],
-  [
-   1797872018354,
-   "FILTER",
-   "CASH",
-   "echter Handel (Score 93, 15 echte Käufer) – aber (hart): Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled; größter Halter besitzt 60%; Top-10-Halter 78%",
    ""
   ]
  ]
