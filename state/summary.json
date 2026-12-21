@@ -1,5 +1,5 @@
 {
- "updated": 1797837284264,
+ "updated": 1797838486484,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -15,7 +15,7 @@
   "n": 9876,
   "acc": 71
  },
- "lage": "normal",
+ "lage": "kalt",
  "tune": null,
  "minProb": 58,
  "rt": {
@@ -28,20 +28,20 @@
  "social": {
   "test": "CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
   "err": {
-   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-21T04:23:32.531Z\",\"path\":\"/coins/9Pq7aLAb",
+   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-20T18:09:36.648Z\",\"path\":\"/coins/6mfa9Hkj",
    "public.api.bsky.app": "HTTP 403 <html><head><title>403 Forbidden</title><link href='//fonts.bunny.net/css?family"
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 12,
-   "api.bsky.app": 57,
-   "a.4cdn.org": 14
+   "api.coingecko.com": 15,
+   "api.bsky.app": 77,
+   "a.4cdn.org": 18
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 20,
+   "frontend-api-v3.pump.fun": 27,
    "public.api.bsky.app": 1
   },
-  "last": "JOB: 49 Bluesky-Beiträge/Std. (37 Leute)"
+  "last": "FROGBOY: kaum Erwähnungen"
  },
  "tour": {
   "A": {
@@ -75,9 +75,9 @@
    "sum": -3682.510680048245
   },
   "A|E4": {
-   "n": 804,
-   "w": 192,
-   "sum": -2573.2122994750866
+   "n": 805,
+   "w": 193,
+   "sum": -2572.6618471292
   },
   "A|E5": {
    "n": 805,
@@ -192,33 +192,103 @@
  },
  "tourRunning": 1,
  "sm": {
-  "wallets": 2679,
+  "wallets": 2776,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 71,
     "wins": 46,
-    "pnl": 16179659
+    "pnl": 16182804
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 47,
     "wins": 39,
-    "pnl": 5197316
+    "pnl": 5221393
    },
    {
     "a": "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT",
-    "closed": 845,
-    "wins": 538,
-    "pnl": 3448422
+    "closed": 846,
+    "wins": 539,
+    "pnl": 3446426
    }
   ]
  },
  "days": [],
- "shadows": 9,
- "scanned": 22433020,
+ "shadows": 6,
+ "scanned": 22449479,
  "log": [
+  [
+   1797838290037,
+   "INFO",
+   "–",
+   "Scan: 136 frische Coins · 1 mit Kaufsignal · aussortiert: 63× zu alt · 24× Liquidität zu dünn · 15× Pump.fun-Startphase · 13× zu wenig Liquidität · 7× zu wenig Volumen · 4× zu jung · 1× nicht jagen · 1× Entwickler hat 29",
+   ""
+  ],
+  [
+   1797838078720,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1797837999113,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1797837989222,
+   "INFO",
+   "–",
+   "Scan: 137 frische Coins · 2 mit Kaufsignal · aussortiert: 68× zu alt · 22× Liquidität zu dünn · 15× Pump.fun-Startphase · 13× zu wenig Liquidität · 8× zu wenig Volumen · 2× zu jung · 2× nicht jagen · 2× Verkaufsdruck · 1",
+   ""
+  ],
+  [
+   1797837948777,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1797837859086,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1797837740240,
+   "FILTER",
+   "jellyjelly",
+   "Volumen-Spike 3.0×, Kaufdruck 82% – aber (hart): größter Halter besitzt 47%; Top-10-Halter 88%",
+   ""
+  ],
+  [
+   1797837680104,
+   "INFO",
+   "–",
+   "Scan: 141 frische Coins · 2 mit Kaufsignal · aussortiert: 65× zu alt · 27× Liquidität zu dünn · 15× Pump.fun-Startphase · 12× zu wenig Liquidität · 10× zu wenig Volumen · 2× zu jung · 2× keine Website/Socials · 1× Fake-H",
+   ""
+  ],
+  [
+   1797837469190,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1797837379604,
+   "INFO",
+   "–",
+   "Scan: 141 frische Coins · 1 mit Kaufsignal · aussortiert: 69× zu alt · 23× Liquidität zu dünn · 15× Pump.fun-Startphase · 13× zu wenig Liquidität · 10× zu wenig Volumen · 2× zu jung · 2× keine Website/Socials · 1× Fake-H",
+   ""
+  ],
   [
    1797837131085,
    "FILTER",
@@ -322,76 +392,6 @@
    "INFO",
    "–",
    "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1797835958679,
-   "INFO",
-   "FROGBOY",
-   "Turnier A (Momentum): Scalp +8 −9.3% · Schnell +12 −11.3% · Nachziehen −11.3% · Zeit 10 Min. −9.3% · Standard +0.0% – am besten: Standard",
-   ""
-  ],
-  [
-   1797835918728,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1797835912424,
-   "FILTER",
-   "jellyjelly",
-   "Kaufdruck 98% – aber (hart): größter Halter besitzt 47%; Top-10-Halter 88%",
-   ""
-  ],
-  [
-   1797835848693,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1797835839481,
-   "INFO",
-   "–",
-   "Scan: 132 frische Coins · 1 mit Kaufsignal · aussortiert: 56× zu alt · 25× Liquidität zu dünn · 16× zu wenig Liquidität · 14× Pump.fun-Startphase · 12× zu wenig Volumen · 2× zu jung · 2× keine Website/Socials · 1× Entwic",
-   ""
-  ],
-  [
-   1797835652724,
-   "FILTER",
-   "Rings",
-   "Trending bei Jupiter – aber (hart): Liquidität nur 22% gesperrt",
-   ""
-  ],
-  [
-   1797835539365,
-   "INFO",
-   "–",
-   "Scan: 137 frische Coins · 1 mit Kaufsignal · aussortiert: 58× zu alt · 28× Liquidität zu dünn · 17× zu wenig Liquidität · 14× Pump.fun-Startphase · 11× zu wenig Volumen · 2× zu jung · 2× keine Website/Socials · 1× Entwic",
-   ""
-  ],
-  [
-   1797835229831,
-   "INFO",
-   "–",
-   "Scan: 139 frische Coins · 1 mit Kaufsignal · aussortiert: 55× zu alt · 30× Liquidität zu dünn · 15× zu wenig Liquidität · 15× zu wenig Volumen · 12× Pump.fun-Startphase · 5× zu jung · 2× keine Website/Socials · 1× zu wen",
-   ""
-  ],
-  [
-   1797834919631,
-   "INFO",
-   "–",
-   "Scan: 127 frische Coins · 1 mit Kaufsignal · aussortiert: 52× zu alt · 30× Liquidität zu dünn · 14× zu wenig Liquidität · 13× Pump.fun-Startphase · 10× zu wenig Volumen · 3× zu jung · 2× keine Website/Socials",
-   ""
-  ],
-  [
-   1797834778948,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
    ""
   ]
  ]
