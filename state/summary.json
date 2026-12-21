@@ -1,5 +1,5 @@
 {
- "updated": 1797892669922,
+ "updated": 1797893214508,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -12,7 +12,7 @@
  "open": [],
  "last": [],
  "brain": {
-  "n": 10132,
+  "n": 10133,
   "acc": 71
  },
  "lage": "heiß",
@@ -33,15 +33,15 @@
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 8,
-   "api.bsky.app": 21,
-   "a.4cdn.org": 9
+   "api.coingecko.com": 9,
+   "api.bsky.app": 23,
+   "a.4cdn.org": 10
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 8,
+   "frontend-api-v3.pump.fun": 9,
    "public.api.bsky.app": 1
   },
-  "last": "SLOP: 48 Bluesky-Beiträge/Std. (48 Leute)"
+  "last": "SLOP: 47 Bluesky-Beiträge/Std. (47 Leute)"
  },
  "tour": {
   "A": {
@@ -192,33 +192,82 @@
  },
  "tourRunning": 0,
  "sm": {
-  "wallets": 2850,
+  "wallets": 2925,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 71,
     "wins": 47,
-    "pnl": 16431044
+    "pnl": 16422365
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 47,
     "wins": 38,
-    "pnl": 5206871
+    "pnl": 5186297
    },
    {
     "a": "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT",
     "closed": 870,
     "wins": 554,
-    "pnl": 3518904
+    "pnl": 3517171
    }
   ]
  },
  "days": [],
- "shadows": 4,
- "scanned": 23150500,
+ "shadows": 5,
+ "scanned": 23158050,
  "log": [
+  [
+   1797893211452,
+   "INFO",
+   "–",
+   "Bot gestoppt",
+   ""
+  ],
+  [
+   1797893205158,
+   "FILTER",
+   "Pnut ",
+   " – aber (hart): Top-10-Halter 69%",
+   ""
+  ],
+  [
+   1797893142607,
+   "INFO",
+   "Pnut ",
+   "Schatten-Trade ausgewertet: wäre +1.2% gewesen (aussortiert wegen hart: Top-10-Halter 69%, Setup „momentum+spike“, Gehirn schätzte 0%) – Gehirn lernt daraus",
+   ""
+  ],
+  [
+   1797893084663,
+   "FILTER",
+   "SPCX",
+   " – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled",
+   ""
+  ],
+  [
+   1797893003335,
+   "INFO",
+   "–",
+   "Scan: 143 frische Coins · 0 mit Kaufsignal · aussortiert: 64× zu alt · 31× Liquidität zu dünn · 15× zu wenig Liquidität · 10× Pump.fun-Startphase · 8× zu wenig Volumen · 7× zu jung · 2× Verkaufsdruck · 1× Entwickler hat ",
+   ""
+  ],
+  [
+   1797892784579,
+   "FILTER",
+   "jellyjelly",
+   " – aber (hart): größter Halter besitzt 47%; Top-10-Halter 88%",
+   ""
+  ],
+  [
+   1797892694130,
+   "INFO",
+   "–",
+   "Scan: 132 frische Coins · 0 mit Kaufsignal · aussortiert: 58× zu alt · 27× Liquidität zu dünn · 14× zu wenig Liquidität · 11× Pump.fun-Startphase · 9× zu wenig Volumen · 5× zu jung · 1× Entwickler hat 35 Coins erstellt (",
+   ""
+  ],
   [
    1797892642583,
    "INFO",
@@ -343,55 +392,6 @@
    "INFO",
    "–",
    "Marktlage wechselt: normal → heiß (normaler Betrieb)",
-   ""
-  ],
-  [
-   1797891293089,
-   "INFO",
-   "–",
-   "Marktlage wechselt: heiß → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1797891153203,
-   "INFO",
-   "–",
-   "Scan: 131 frische Coins · 0 mit Kaufsignal · aussortiert: 64× zu alt · 26× Liquidität zu dünn · 13× zu wenig Liquidität · 12× Pump.fun-Startphase · 9× zu wenig Volumen · 3× zu jung · 1× nicht jagen · 1× Fake-Handel · 1× ",
-   ""
-  ],
-  [
-   1797891124899,
-   "FILTER",
-   "SPCX",
-   " – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled",
-   ""
-  ],
-  [
-   1797891062638,
-   "INFO",
-   "BUBU",
-   "Turnier A (Momentum): Zeit 10 Min. −6.5% · Scalp +8 −5.6% · Standard −7.2% · Schnell +12 −7.2% · Nachziehen −6.3% – am besten: Scalp +8",
-   ""
-  ],
-  [
-   1797891013037,
-   "INFO",
-   "LOOM",
-   "Schatten-Trade ausgewertet: wäre +32.6% gewesen (aussortiert wegen zu wild: 13.8% Schwankung je Minute, Setup „pullback“, Gehirn schätzte 15%) – Gehirn lernt daraus",
-   ""
-  ],
-  [
-   1797890972616,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → heiß (normaler Betrieb)",
-   ""
-  ],
-  [
-   1797890943181,
-   "INFO",
-   "–",
-   "Marktlage wechselt: heiß → normal (normaler Betrieb)",
    ""
   ]
  ]
