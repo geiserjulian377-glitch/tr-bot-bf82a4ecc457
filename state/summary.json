@@ -1,5 +1,5 @@
 {
- "updated": 1797833587257,
+ "updated": 1797833678334,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -21,27 +21,27 @@
  "rt": {
   "key": true,
   "jup": true,
-  "jupFails": 1,
+  "jupFails": 0,
   "note": "",
   "updates": 0
  },
  "social": {
   "test": "CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
   "err": {
-   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-20T18:09:36.648Z\",\"path\":\"/coins/6mfa9Hkj",
+   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-21T03:40:26.513Z\",\"path\":\"/coins/2Qy95bnh",
    "public.api.bsky.app": "HTTP 403 <html><head><title>403 Forbidden</title><link href='//fonts.bunny.net/css?family"
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 17,
-   "api.bsky.app": 75,
-   "a.4cdn.org": 19
+   "api.coingecko.com": 2,
+   "api.bsky.app": 7,
+   "a.4cdn.org": 2
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 22,
+   "frontend-api-v3.pump.fun": 3,
    "public.api.bsky.app": 1
   },
-  "last": "SOLC: kaum Erwähnungen"
+  "last": "JOB: 50 Bluesky-Beiträge/Std. (41 Leute)"
  },
  "tour": {
   "A": {
@@ -190,9 +190,9 @@
    "sum": -175.40503406305692
   }
  },
- "tourRunning": 0,
+ "tourRunning": 1,
  "sm": {
-  "wallets": 2526,
+  "wallets": 2622,
   "smart": 60,
   "top": [
    {
@@ -217,8 +217,22 @@
  },
  "days": [],
  "shadows": 7,
- "scanned": 22384640,
+ "scanned": 22385432,
  "log": [
+  [
+   1797833657716,
+   "INFO",
+   "–",
+   "Social-Quellen: CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
+   ""
+  ],
+  [
+   1797833618274,
+   "INFO",
+   "–",
+   "Bot gestartet (Testmodus, v17)",
+   ""
+  ],
   [
    1797833584207,
    "INFO",
@@ -378,20 +392,6 @@
    "INFO",
    "FROGBOY",
    "Turnier A (Momentum): Zeit 10 Min. +4.2% · Scalp +8 +5.1% · Schnell +12 +9.1% · Nachziehen −0.8% · Standard −6.1% – am besten: Schnell +12",
-   ""
-  ],
-  [
-   1797832182145,
-   "INFO",
-   "–",
-   "Scan: 134 frische Coins · 1 mit Kaufsignal · aussortiert: 55× zu alt · 25× Liquidität zu dünn · 15× zu wenig Liquidität · 15× zu wenig Volumen · 13× Pump.fun-Startphase · 3× zu jung · 2× keine Website/Socials · 1× Daten ",
-   ""
-  ],
-  [
-   1797832151366,
-   "INFO",
-   "FROGBOY",
-   "Schatten-Trade ausgewertet: wäre −1.6% gewesen (aussortiert wegen Insider-Netzwerk erkannt, Setup „momentum+spike“, Gehirn schätzte 24%) – Gehirn lernt daraus",
    ""
   ]
  ]
