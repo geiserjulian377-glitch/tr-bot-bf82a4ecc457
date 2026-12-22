@@ -1,5 +1,5 @@
 {
- "updated": 1797933054715,
+ "updated": 1797934256592,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -12,10 +12,10 @@
  "open": [],
  "last": [],
  "brain": {
-  "n": 10353,
+  "n": 10354,
   "acc": 71
  },
- "lage": "normal",
+ "lage": "kalt",
  "tune": null,
  "minProb": 58,
  "rt": {
@@ -33,15 +33,15 @@
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 1,
-   "api.bsky.app": 1,
-   "a.4cdn.org": 1
+   "api.coingecko.com": 3,
+   "api.bsky.app": 7,
+   "a.4cdn.org": 3
   },
   "fail": {
    "frontend-api-v3.pump.fun": 1,
    "public.api.bsky.app": 1
   },
-  "last": ""
+  "last": "OBLIT: kaum Erwähnungen"
  },
  "tour": {
   "A": {
@@ -190,35 +190,119 @@
    "sum": -190.8955237720704
   }
  },
- "tourRunning": 0,
+ "tourRunning": 1,
  "sm": {
-  "wallets": 2726,
+  "wallets": 2602,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 71,
     "wins": 49,
-    "pnl": 16913198
+    "pnl": 16904391
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 47,
     "wins": 38,
-    "pnl": 5275242
+    "pnl": 5281846
    },
    {
     "a": "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT",
     "closed": 890,
     "wins": 567,
-    "pnl": 3570475
+    "pnl": 3570127
    }
   ]
  },
  "days": [],
  "shadows": 6,
- "scanned": 23705071,
+ "scanned": 23720460,
  "log": [
+  [
+   1797934026230,
+   "INFO",
+   "–",
+   "Scan: 130 frische Coins · 1 mit Kaufsignal · aussortiert: 67× zu alt · 25× Liquidität zu dünn · 14× zu wenig Liquidität · 9× Pump.fun-Startphase · 7× zu wenig Volumen · 3× keine Website/Socials · 1× zu jung · 1× Liquidit",
+   ""
+  ],
+  [
+   1797933865127,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1797933765884,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1797933726126,
+   "INFO",
+   "–",
+   "Scan: 132 frische Coins · 0 mit Kaufsignal · aussortiert: 67× zu alt · 27× Liquidität zu dünn · 13× zu wenig Liquidität · 9× Pump.fun-Startphase · 8× zu wenig Volumen · 3× keine Website/Socials · 2× Liquidität fällt",
+   ""
+  ],
+  [
+   1797933665332,
+   "INFO",
+   "SPCX",
+   "Schatten-Trade ausgewertet: wäre −3.1% gewesen (aussortiert wegen hart: Mint-Recht offen (neue Coins druckbar), Setup „sonstige“, Gehirn schätzte 18%) – Gehirn lernt daraus",
+   ""
+  ],
+  [
+   1797933587622,
+   "FILTER",
+   "jellyjelly",
+   "Trending bei Jupiter – aber (hart): größter Halter besitzt 47%; Top-10-Halter 88%",
+   ""
+  ],
+  [
+   1797933416248,
+   "INFO",
+   "–",
+   "Scan: 122 frische Coins · 0 mit Kaufsignal · aussortiert: 55× zu alt · 26× Liquidität zu dünn · 15× zu wenig Liquidität · 9× Pump.fun-Startphase · 9× zu wenig Volumen · 2× keine Website/Socials · 1× Liquidität fällt · 1×",
+   ""
+  ],
+  [
+   1797933395053,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1797933385035,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1797933378142,
+   "FILTER",
+   "SPCX",
+   "11 Netto-Käufer, Kaufvol. 1.4× Verkauf – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Fr",
+   ""
+  ],
+  [
+   1797933285071,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1797933115229,
+   "INFO",
+   "–",
+   "Scan: 132 frische Coins · 0 mit Kaufsignal · aussortiert: 61× zu alt · 32× Liquidität zu dünn · 15× zu wenig Liquidität · 9× zu wenig Volumen · 8× Pump.fun-Startphase · 2× zu jung · 2× keine Website/Socials · 1× nicht ja",
+   ""
+  ],
   [
    1797933034301,
    "INFO",
@@ -305,90 +389,6 @@
   ],
   [
    1797931838250,
-   "INFO",
-   "–",
-   "Marktlage wechselt: heiß → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1797931798144,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → heiß (normaler Betrieb)",
-   ""
-  ],
-  [
-   1797931788242,
-   "INFO",
-   "–",
-   "Marktlage wechselt: heiß → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1797931620189,
-   "FILTER",
-   "jellyjelly",
-   "Trending bei Jupiter – aber (hart): größter Halter besitzt 47%; Top-10-Halter 88%",
-   ""
-  ],
-  [
-   1797931568535,
-   "INFO",
-   "–",
-   "Scan: 119 frische Coins · 0 mit Kaufsignal · aussortiert: 50× zu alt · 26× Liquidität zu dünn · 17× zu wenig Liquidität · 11× zu wenig Volumen · 9× Pump.fun-Startphase · 3× keine Website/Socials · 1× Liquidität fällt",
-   ""
-  ],
-  [
-   1797931258833,
-   "INFO",
-   "–",
-   "Scan: 131 frische Coins · 0 mit Kaufsignal · aussortiert: 58× zu alt · 28× Liquidität zu dünn · 17× zu wenig Liquidität · 15× zu wenig Volumen · 9× Pump.fun-Startphase · 1× Liquidität fällt · 1× keine Website/Socials",
-   ""
-  ],
-  [
-   1797931198192,
-   "INFO",
-   "OBLIT",
-   "Turnier E (Smart Money): Zeit 10 Min. −3.3% · Scalp +8 −4.9% · Schnell +12 −11.2% · Nachziehen −11.2% · Standard −10.6% – am besten: Zeit 10 Min.",
-   ""
-  ],
-  [
-   1797931138261,
-   "INFO",
-   "OBLIT",
-   "Turnier A (Momentum): Scalp +8 −8.8% · Schnell +12 −11.0% · Nachziehen −11.0% · Zeit 10 Min. −7.9% · Standard −12.9% – am besten: Zeit 10 Min.",
-   ""
-  ],
-  [
-   1797931138246,
-   "INFO",
-   "OBLIT",
-   "Schatten-Trade ausgewertet: wäre −12.7% gewesen (aussortiert wegen Insider-Netzwerk erkannt, Setup „buyers+momentum“, Gehirn schätzte 18%) – Gehirn lernt daraus",
-   ""
-  ],
-  [
-   1797931020063,
-   "FILTER",
-   "jellyjelly",
-   " – aber (hart): größter Halter besitzt 47%; Top-10-Halter 88%",
-   ""
-  ],
-  [
-   1797931008141,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → heiß (normaler Betrieb)",
-   ""
-  ],
-  [
-   1797930949546,
-   "INFO",
-   "–",
-   "Scan: 127 frische Coins · 0 mit Kaufsignal · aussortiert: 52× zu alt · 30× Liquidität zu dünn · 19× zu wenig Liquidität · 13× zu wenig Volumen · 10× Pump.fun-Startphase · 1× Liquidität fällt · 1× keine Website/Socials · ",
-   ""
-  ],
-  [
-   1797930718187,
    "INFO",
    "–",
    "Marktlage wechselt: heiß → normal (normaler Betrieb)",
