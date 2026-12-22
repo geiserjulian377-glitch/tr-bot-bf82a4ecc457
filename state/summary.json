@@ -1,5 +1,5 @@
 {
- "updated": 1797912546801,
+ "updated": 1797913091389,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -33,9 +33,9 @@
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 10,
-   "api.bsky.app": 27,
-   "a.4cdn.org": 10
+   "api.coingecko.com": 11,
+   "api.bsky.app": 29,
+   "a.4cdn.org": 11
   },
   "fail": {
    "frontend-api-v3.pump.fun": 4,
@@ -65,14 +65,14 @@
    "sum": -200.14453298157864
   },
   "A|E2": {
-   "n": 848,
+   "n": 849,
    "w": 253,
-   "sum": -4058.5094074625117
+   "sum": -4069.2815820533147
   },
   "A|E3": {
-   "n": 848,
+   "n": 849,
    "w": 260,
-   "sum": -3860.758685342773
+   "sum": -3871.530859933576
   },
   "A|E4": {
    "n": 848,
@@ -190,35 +190,84 @@
    "sum": -190.8955237720704
   }
  },
- "tourRunning": 0,
+ "tourRunning": 1,
  "sm": {
-  "wallets": 2575,
+  "wallets": 2599,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 71,
     "wins": 49,
-    "pnl": 16719347
+    "pnl": 16718735
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 47,
     "wins": 38,
-    "pnl": 5195965
+    "pnl": 5198330
    },
    {
     "a": "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT",
     "closed": 882,
     "wins": 560,
-    "pnl": 3560294
+    "pnl": 3559885
    }
   ]
  },
  "days": [],
  "shadows": 5,
- "scanned": 23423233,
+ "scanned": 23430955,
  "log": [
+  [
+   1797913088332,
+   "INFO",
+   "–",
+   "Bot gestoppt",
+   ""
+  ],
+  [
+   1797912979581,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1797912900375,
+   "INFO",
+   "–",
+   "Scan: 148 frische Coins · 1 mit Kaufsignal · aussortiert: 69× zu alt · 31× Liquidität zu dünn · 19× zu wenig Liquidität · 12× zu wenig Volumen · 10× Pump.fun-Startphase · 3× zu jung · 1× nicht jagen · 1× Entwickler hat 3",
+   ""
+  ],
+  [
+   1797912839575,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1797912789814,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1797912739576,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1797912590786,
+   "INFO",
+   "–",
+   "Scan: 141 frische Coins · 0 mit Kaufsignal · aussortiert: 66× zu alt · 27× Liquidität zu dünn · 18× zu wenig Liquidität · 14× zu wenig Volumen · 11× Pump.fun-Startphase · 1× zu jung · 1× Fake-Handel · 1× Entwickler hat 3",
+   ""
+  ],
   [
    1797912539882,
    "INFO",
@@ -343,55 +392,6 @@
    "INFO",
    "–",
    "Scan: 134 frische Coins · 0 mit Kaufsignal · aussortiert: 65× zu alt · 26× Liquidität zu dünn · 14× Pump.fun-Startphase · 14× zu wenig Liquidität · 9× zu wenig Volumen · 2× keine Website/Socials · 1× zu jung · 1× Entwick",
-   ""
-  ],
-  [
-   1797909919612,
-   "INFO",
-   "–",
-   "Marktlage wechselt: heiß → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1797909859664,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → heiß (normaler Betrieb)",
-   ""
-  ],
-  [
-   1797909831220,
-   "FILTER",
-   "CASH",
-   " – aber (hart): Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled; größter Halter besitzt 60%; Top-10-Halter 79%",
-   ""
-  ],
-  [
-   1797909820174,
-   "INFO",
-   "–",
-   "Scan: 138 frische Coins · 0 mit Kaufsignal · aussortiert: 65× zu alt · 28× Liquidität zu dünn · 13× Pump.fun-Startphase · 13× zu wenig Liquidität · 11× zu wenig Volumen · 3× zu jung · 2× Verkaufsdruck · 2× keine Website/",
-   ""
-  ],
-  [
-   1797909799614,
-   "INFO",
-   "Pipenv",
-   "Schatten-Trade ausgewertet: wäre +12.3% gewesen (aussortiert wegen Insider-Netzwerk erkannt, Setup „momentum“, Gehirn schätzte 22%) – Gehirn lernt daraus",
-   ""
-  ],
-  [
-   1797909639615,
-   "INFO",
-   "–",
-   "Marktlage wechselt: heiß → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1797909589592,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → heiß (normaler Betrieb)",
    ""
   ]
  ]
