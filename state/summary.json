@@ -1,5 +1,5 @@
 {
- "updated": 1797995065160,
+ "updated": 1797996267188,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -12,10 +12,10 @@
  "open": [],
  "last": [],
  "brain": {
-  "n": 10630,
+  "n": 10631,
   "acc": 71
  },
- "lage": "kalt",
+ "lage": "normal",
  "tune": null,
  "minProb": 58,
  "rt": {
@@ -33,15 +33,15 @@
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 8,
-   "api.bsky.app": 35,
-   "a.4cdn.org": 9
+   "api.coingecko.com": 11,
+   "api.bsky.app": 43,
+   "a.4cdn.org": 12
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 9,
+   "frontend-api-v3.pump.fun": 10,
    "public.api.bsky.app": 1
   },
-  "last": "SYRUP: 8 Bluesky-Beiträge/Std. (8 Leute)"
+  "last": "SOLG: kaum Erwähnungen"
  },
  "tour": {
   "A": {
@@ -75,14 +75,14 @@
    "sum": -4174.089086777402
   },
   "A|E4": {
-   "n": 906,
+   "n": 908,
    "w": 220,
-   "sum": -2895.169535985835
+   "sum": -2903.7370146394746
   },
   "A|E5": {
-   "n": 906,
+   "n": 907,
    "w": 218,
-   "sum": -4006.6359527480836
+   "sum": -4020.6928228341935
   },
   "C|E3": {
    "n": 23,
@@ -100,9 +100,9 @@
    "sum": 17.968361108121886
   },
   "A|E1": {
-   "n": 906,
+   "n": 907,
    "w": 224,
-   "sum": -4182.009253717783
+   "sum": -4196.927224515238
   },
   "C|E1": {
    "n": 23,
@@ -190,35 +190,98 @@
    "sum": -229.20910844183067
   }
  },
- "tourRunning": 2,
+ "tourRunning": 1,
  "sm": {
-  "wallets": 2678,
+  "wallets": 2659,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 72,
     "wins": 51,
-    "pnl": 18004321
+    "pnl": 18006633
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 47,
     "wins": 39,
-    "pnl": 5371740
+    "pnl": 5393247
    },
    {
     "a": "5HmfQs7eve8GSECKH7s6KS4PyLWDQZRp1hbnnvP9w822",
     "closed": 100,
     "wins": 78,
-    "pnl": 2717265
+    "pnl": 2718511
    }
   ]
  },
  "days": [],
  "shadows": 8,
- "scanned": 24492503,
+ "scanned": 24507842,
  "log": [
+  [
+   1797996212414,
+   "INFO",
+   "SYRUP",
+   "Schatten-Trade ausgewertet: wäre −21.9% gewesen (aussortiert wegen Insider-Netzwerk erkannt, Setup „buyers“, Gehirn schätzte 4%) – Gehirn lernt daraus",
+   ""
+  ],
+  [
+   1797996182457,
+   "INFO",
+   "–",
+   "Scan: 132 frische Coins · 0 mit Kaufsignal · aussortiert: 65× zu alt · 24× Liquidität zu dünn · 14× zu wenig Volumen · 13× zu wenig Liquidität · 9× Pump.fun-Startphase · 2× keine Website/Socials · 1× zu jung · 1× Daten w",
+   ""
+  ],
+  [
+   1797995881921,
+   "INFO",
+   "–",
+   "Scan: 134 frische Coins · 0 mit Kaufsignal · aussortiert: 63× zu alt · 24× Liquidität zu dünn · 14× zu wenig Liquidität · 12× zu wenig Volumen · 9× Pump.fun-Startphase · 3× zu jung · 3× keine Website/Socials · 1× Fake-Ha",
+   ""
+  ],
+  [
+   1797995743983,
+   "FILTER",
+   "SPCX",
+   "Trending bei Jupiter, 10 Netto-Käufer, Kaufvol. 4.1× Verkauf – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Contr",
+   ""
+  ],
+  [
+   1797995572620,
+   "INFO",
+   "–",
+   "Scan: 123 frische Coins · 1 mit Kaufsignal · aussortiert: 56× zu alt · 22× Liquidität zu dünn · 14× zu wenig Volumen · 11× Pump.fun-Startphase · 10× zu wenig Liquidität · 3× keine Website/Socials · 1× Fake-Handel · 1× ni",
+   ""
+  ],
+  [
+   1797995472513,
+   "INFO",
+   "SYRUP",
+   "Turnier A (Momentum): Scalp +8 −8.4% · Schnell +12 −10.9% · Zeit 10 Min. −7.3% · Nachziehen −14.1% · Standard −14.9% – am besten: Zeit 10 Min.",
+   ""
+  ],
+  [
+   1797995262931,
+   "INFO",
+   "–",
+   "Scan: 129 frische Coins · 1 mit Kaufsignal · aussortiert: 61× zu alt · 25× Liquidität zu dünn · 11× Pump.fun-Startphase · 10× zu wenig Volumen · 10× zu wenig Liquidität · 3× zu jung · 3× keine Website/Socials · 1× Fake-H",
+   ""
+  ],
+  [
+   1797995143624,
+   "FILTER",
+   "SPCX",
+   " – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled",
+   ""
+  ],
+  [
+   1797995101810,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
+   ""
+  ],
   [
    1797994952803,
    "INFO",
@@ -329,69 +392,6 @@
    "INFO",
    "–",
    "Scan: 130 frische Coins · 1 mit Kaufsignal · aussortiert: 56× zu alt · 26× Liquidität zu dünn · 13× zu wenig Liquidität · 13× zu wenig Volumen · 8× Pump.fun-Startphase · 3× nicht jagen · 3× keine Website/Socials · 2× zu ",
-   ""
-  ],
-  [
-   1797993014792,
-   "FILTER",
-   "SPCX",
-   "Volumen-Spike 2.9× – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still",
-   ""
-  ],
-  [
-   1797992965846,
-   "INFO",
-   "–",
-   "Vortraining fertig: 111 Lernbeispiele aus 10 Coins (letzte 5 Std., mit Phantom-Kosten 2.9% je Trade) · 30% wären Gewinner gewesen, Ø −1.7% – Gehirn angepasst",
-   ""
-  ],
-  [
-   1797992813243,
-   "INFO",
-   "–",
-   "Scan: 128 frische Coins · 1 mit Kaufsignal · aussortiert: 54× zu alt · 28× Liquidität zu dünn · 13× zu wenig Liquidität · 11× zu wenig Volumen · 9× Pump.fun-Startphase · 4× keine Website/Socials · 2× zu jung · 2× nicht j",
-   ""
-  ],
-  [
-   1797992642387,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → gefährlich (keine Käufe)",
-   ""
-  ],
-  [
-   1797992640194,
-   "INFO",
-   "–",
-   "Social-Quellen: CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
-   ""
-  ],
-  [
-   1797992602584,
-   "INFO",
-   "–",
-   "Marktlage wechselt: gefährlich → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1797992601435,
-   "INFO",
-   "–",
-   "Bot gestartet (Testmodus, v17)",
-   ""
-  ],
-  [
-   1797992561024,
-   "INFO",
-   "–",
-   "Bot gestoppt",
-   ""
-  ],
-  [
-   1797992502657,
-   "INFO",
-   "–",
-   "Scan: 123 frische Coins · 2 mit Kaufsignal · aussortiert: 51× zu alt · 28× Liquidität zu dünn · 12× zu wenig Liquidität · 9× zu wenig Volumen · 8× Pump.fun-Startphase · 4× keine Website/Socials · 2× Fake-Handel · 1× zu j",
    ""
   ]
  ]
