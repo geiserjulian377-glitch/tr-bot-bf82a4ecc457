@@ -1,5 +1,5 @@
 {
- "updated": 1798073386460,
+ "updated": 1798074588428,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -15,7 +15,7 @@
   "n": 11049,
   "acc": 71
  },
- "lage": "normal",
+ "lage": "kalt",
  "tune": null,
  "minProb": 58,
  "rt": {
@@ -33,15 +33,15 @@
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 4,
-   "api.bsky.app": 9,
-   "a.4cdn.org": 4
+   "api.coingecko.com": 7,
+   "api.bsky.app": 21,
+   "a.4cdn.org": 8
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 4,
+   "frontend-api-v3.pump.fun": 7,
    "public.api.bsky.app": 1
   },
-  "last": "Ladder: 20 Bluesky-Beiträge/Std. (20 Leute)"
+  "last": "DOUGH: 32 Bluesky-Beiträge/Std. (28 Leute)"
  },
  "tour": {
   "A": {
@@ -65,24 +65,24 @@
    "sum": -200.14453298157864
   },
   "A|E2": {
-   "n": 969,
+   "n": 970,
    "w": 293,
-   "sum": -4653.943418186604
+   "sum": -4664.145701762916
   },
   "A|E3": {
-   "n": 969,
+   "n": 970,
    "w": 296,
-   "sum": -4438.97022773593
+   "sum": -4449.172511312243
   },
   "A|E4": {
-   "n": 969,
-   "w": 237,
-   "sum": -3069.9553262188997
+   "n": 970,
+   "w": 238,
+   "sum": -3048.148836733672
   },
   "A|E5": {
-   "n": 969,
+   "n": 970,
    "w": 240,
-   "sum": -4116.208301250286
+   "sum": -4128.307114306666
   },
   "C|E3": {
    "n": 26,
@@ -190,35 +190,98 @@
    "sum": -228.68151632529253
   }
  },
- "tourRunning": 0,
+ "tourRunning": 2,
  "sm": {
-  "wallets": 2655,
+  "wallets": 2657,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 72,
     "wins": 51,
-    "pnl": 17675116
+    "pnl": 17741616
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 48,
     "wins": 40,
-    "pnl": 5707163
+    "pnl": 5746964
    },
    {
     "a": "5HmfQs7eve8GSECKH7s6KS4PyLWDQZRp1hbnnvP9w822",
     "closed": 103,
     "wins": 84,
-    "pnl": 3138320
+    "pnl": 3144252
    }
   ]
  },
  "days": [],
  "shadows": 8,
- "scanned": 25471963,
+ "scanned": 25487219,
  "log": [
+  [
+   1798074485796,
+   "INFO",
+   "–",
+   "Scan: 126 frische Coins · 0 mit Kaufsignal · aussortiert: 55× zu alt · 28× Liquidität zu dünn · 13× zu wenig Liquidität · 9× zu wenig Volumen · 8× Pump.fun-Startphase · 3× zu jung · 3× keine Website/Socials · 1× Entwickl",
+   ""
+  ],
+  [
+   1798074447423,
+   "FILTER",
+   "SPCX",
+   "Volumen-Spike 3.7× – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still",
+   ""
+  ],
+  [
+   1798074184944,
+   "INFO",
+   "–",
+   "Scan: 126 frische Coins · 0 mit Kaufsignal · aussortiert: 55× zu alt · 29× Liquidität zu dünn · 12× zu wenig Liquidität · 10× zu wenig Volumen · 9× Pump.fun-Startphase · 3× keine Website/Socials · 2× zu jung · 1× Entwick",
+   ""
+  ],
+  [
+   1798074055258,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1798073974714,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1798073884919,
+   "INFO",
+   "–",
+   "Scan: 131 frische Coins · 1 mit Kaufsignal · aussortiert: 61× zu alt · 29× Liquidität zu dünn · 13× zu wenig Liquidität · 9× Pump.fun-Startphase · 9× zu wenig Volumen · 3× keine Website/Socials · 2× nicht jagen · 1× zu j",
+   ""
+  ],
+  [
+   1798073636981,
+   "FILTER",
+   "SPCX",
+   "Kaufdruck 91%, Trending bei Jupiter, 77 Netto-Käufer, Kaufvol. 1.4× Verkauf, echter Handel (Score 94, 27 echte Käufer) – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gef",
+   ""
+  ],
+  [
+   1798073575619,
+   "INFO",
+   "–",
+   "Scan: 126 frische Coins · 2 mit Kaufsignal · aussortiert: 62× zu alt · 25× Liquidität zu dünn · 15× zu wenig Liquidität · 10× Pump.fun-Startphase · 5× zu wenig Volumen · 3× keine Website/Socials · 2× Fake-Handel · 1× zu ",
+   ""
+  ],
+  [
+   1798073525493,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
   [
    1798073265986,
    "INFO",
@@ -329,69 +392,6 @@
    "FILTER",
    "SPCX",
    "Volumen-Spike 4.2× – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still",
-   ""
-  ],
-  [
-   1798072124262,
-   "INFO",
-   "–",
-   "Bot gestartet (Testmodus, v17)",
-   ""
-  ],
-  [
-   1798072085800,
-   "INFO",
-   "–",
-   "Bot gestoppt",
-   ""
-  ],
-  [
-   1798072037692,
-   "INFO",
-   "–",
-   "Scan: 131 frische Coins · 1 mit Kaufsignal · aussortiert: 63× zu alt · 21× Liquidität zu dünn · 18× zu wenig Liquidität · 11× Pump.fun-Startphase · 7× zu wenig Volumen · 3× keine Website/Socials · 2× Fake-Handel · 2× zu ",
-   ""
-  ],
-  [
-   1798071896500,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1798071746236,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1798071737326,
-   "INFO",
-   "–",
-   "Scan: 129 frische Coins · 0 mit Kaufsignal · aussortiert: 64× zu alt · 21× Liquidität zu dünn · 18× zu wenig Liquidität · 11× Pump.fun-Startphase · 3× nicht jagen · 3× keine Website/Socials · 3× zu wenig Volumen · 2× zu ",
-   ""
-  ],
-  [
-   1798071697069,
-   "INFO",
-   "GRIFFAIN",
-   "Turnier A (Momentum): Zeit 10 Min. −2.3% · Scalp +8 −1.7% · Standard −1.9% · Schnell +12 −1.9% · Nachziehen −1.4% – am besten: Nachziehen",
-   ""
-  ],
-  [
-   1798071547978,
-   "FILTER",
-   "SPCX",
-   "Volumen-Spike 6.3× – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still",
-   ""
-  ],
-  [
-   1798071436705,
-   "INFO",
-   "–",
-   "Scan: 127 frische Coins · 0 mit Kaufsignal · aussortiert: 59× zu alt · 19× zu wenig Liquidität · 18× Liquidität zu dünn · 11× Pump.fun-Startphase · 10× zu wenig Volumen · 3× keine Website/Socials · 2× zu jung · 2× nicht ",
    ""
   ]
  ]
