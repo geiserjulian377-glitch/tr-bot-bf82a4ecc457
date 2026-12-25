@@ -1,5 +1,5 @@
 {
- "updated": 1798207099973,
+ "updated": 1798208301894,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -12,10 +12,10 @@
  "open": [],
  "last": [],
  "brain": {
-  "n": 11552,
+  "n": 11554,
   "acc": 71
  },
- "lage": "kalt",
+ "lage": "normal",
  "tune": null,
  "minProb": 58,
  "rt": {
@@ -33,15 +33,15 @@
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 5,
-   "api.bsky.app": 15,
-   "a.4cdn.org": 5
+   "api.coingecko.com": 8,
+   "api.bsky.app": 27,
+   "a.4cdn.org": 9
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 5,
+   "frontend-api-v3.pump.fun": 7,
    "public.api.bsky.app": 1
   },
-  "last": "DSI: kaum Erwähnungen"
+  "last": "RACCT: 1 Bluesky-Beiträge/Std. (1 Leute)"
  },
  "tour": {
   "A": {
@@ -192,33 +192,82 @@
  },
  "tourRunning": 0,
  "sm": {
-  "wallets": 2589,
+  "wallets": 2517,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 72,
     "wins": 51,
-    "pnl": 17837987
+    "pnl": 17826316
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 49,
     "wins": 36,
-    "pnl": 4874140
+    "pnl": 4871553
    },
    {
     "a": "5HmfQs7eve8GSECKH7s6KS4PyLWDQZRp1hbnnvP9w822",
     "closed": 109,
-    "wins": 89,
-    "pnl": 3311679
+    "wins": 90,
+    "pnl": 3304679
    }
   ]
  },
  "days": [],
- "shadows": 2,
- "scanned": 27082884,
+ "shadows": 4,
+ "scanned": 27095745,
  "log": [
+  [
+   1798208279609,
+   "INFO",
+   "–",
+   "Scan: 106 frische Coins · 0 mit Kaufsignal · aussortiert: 49× zu alt · 21× Liquidität zu dünn · 15× zu wenig Liquidität · 13× zu wenig Volumen · 5× Pump.fun-Startphase · 1× zu jung · 1× keine Website/Socials",
+   ""
+  ],
+  [
+   1798208178517,
+   "INFO",
+   "arc",
+   "Schatten-Trade ausgewertet: wäre −2.6% gewesen (aussortiert wegen hart: Top-10-Halter 66%, Setup „buyers+spike“, Gehirn schätzte 11%) – Gehirn lernt daraus",
+   ""
+  ],
+  [
+   1798207969824,
+   "INFO",
+   "–",
+   "Scan: 106 frische Coins · 0 mit Kaufsignal · aussortiert: 47× zu alt · 26× Liquidität zu dünn · 15× zu wenig Liquidität · 8× zu wenig Volumen · 6× Pump.fun-Startphase · 2× keine Website/Socials · 1× zu jung",
+   ""
+  ],
+  [
+   1798207758550,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1798207660016,
+   "INFO",
+   "–",
+   "Scan: 102 frische Coins · 0 mit Kaufsignal · aussortiert: 47× zu alt · 22× Liquidität zu dünn · 16× zu wenig Liquidität · 10× zu wenig Volumen · 5× Pump.fun-Startphase · 1× keine Website/Socials",
+   ""
+  ],
+  [
+   1798207349988,
+   "INFO",
+   "–",
+   "Scan: 112 frische Coins · 1 mit Kaufsignal · aussortiert: 53× zu alt · 22× Liquidität zu dünn · 13× zu wenig Liquidität · 12× zu wenig Volumen · 5× Pump.fun-Startphase · 2× keine Website/Socials · 1× Daten widersprüchlic",
+   ""
+  ],
+  [
+   1798207118587,
+   "INFO",
+   "RACCT",
+   "Schatten-Trade ausgewertet: wäre +32.3% gewesen (aussortiert wegen Insider-Netzwerk erkannt, Setup „buyers“, Gehirn schätzte 16%) – Gehirn lernt daraus",
+   ""
+  ],
   [
    1798207039350,
    "INFO",
@@ -343,55 +392,6 @@
    "INFO",
    "–",
    "Marktlage wechselt: kalt → gefährlich (keine Käufe)",
-   ""
-  ],
-  [
-   1798205988624,
-   "INFO",
-   "–",
-   "Marktlage wechselt: gefährlich → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1798205939108,
-   "INFO",
-   "HIVE",
-   "Schatten-Trade ausgewertet: wäre −21.9% gewesen (aussortiert wegen zu wild: 17.3% Schwankung je Minute, Setup „sonstige“, Gehirn schätzte 23%) – Gehirn lernt daraus",
-   ""
-  ],
-  [
-   1798205877641,
-   "INFO",
-   "–",
-   "Social-Quellen: CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
-   ""
-  ],
-  [
-   1798205838331,
-   "INFO",
-   "–",
-   "Bot gestartet (Testmodus, v17)",
-   ""
-  ],
-  [
-   1798205834132,
-   "INFO",
-   "–",
-   "Bot gestoppt",
-   ""
-  ],
-  [
-   1798205824093,
-   "INFO",
-   "–",
-   "Scan: 108 frische Coins · 0 mit Kaufsignal · aussortiert: 49× zu alt · 24× Liquidität zu dünn · 13× zu wenig Liquidität · 10× zu wenig Volumen · 5× Pump.fun-Startphase · 3× keine Website/Socials · 1× Fake-Handel · 1× nic",
-   ""
-  ],
-  [
-   1798205753855,
-   "INFO",
-   "DSI",
-   "Schatten-Trade ausgewertet: wäre +33.6% gewesen (aussortiert wegen Liquidität nur 59% gesperrt, Setup „buyers“, Gehirn schätzte 20%) – Gehirn lernt daraus",
    ""
   ]
  ]
