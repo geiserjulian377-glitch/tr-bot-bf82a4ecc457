@@ -1,5 +1,5 @@
 {
- "updated": 1798193872276,
+ "updated": 1798195074244,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -12,10 +12,10 @@
  "open": [],
  "last": [],
  "brain": {
-  "n": 11489,
+  "n": 11490,
   "acc": 71
  },
- "lage": "normal",
+ "lage": "heiß",
  "tune": null,
  "minProb": 58,
  "rt": {
@@ -33,15 +33,15 @@
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 6,
-   "api.bsky.app": 15,
-   "a.4cdn.org": 7
+   "api.coingecko.com": 10,
+   "api.bsky.app": 33,
+   "a.4cdn.org": 11
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 2,
+   "frontend-api-v3.pump.fun": 6,
    "public.api.bsky.app": 1
   },
-  "last": "DSI: 4 Bluesky-Beiträge/Std. (4 Leute)"
+  "last": "DSI: 1 Bluesky-Beiträge/Std. (1 Leute)"
  },
  "tour": {
   "A": {
@@ -65,24 +65,24 @@
    "sum": -200.14453298157864
   },
   "A|E2": {
-   "n": 1026,
-   "w": 314,
-   "sum": -4878.832620709471
+   "n": 1027,
+   "w": 315,
+   "sum": -4869.73262070947
   },
   "A|E3": {
-   "n": 1026,
-   "w": 316,
-   "sum": -4687.3949043005105
+   "n": 1027,
+   "w": 317,
+   "sum": -4682.29490430051
   },
   "A|E4": {
-   "n": 1025,
-   "w": 258,
-   "sum": -3266.8050213955653
+   "n": 1027,
+   "w": 259,
+   "sum": -3222.016490325734
   },
   "A|E5": {
-   "n": 1026,
-   "w": 264,
-   "sum": -4161.273589856041
+   "n": 1027,
+   "w": 265,
+   "sum": -4159.336118650513
   },
   "C|E3": {
    "n": 29,
@@ -100,9 +100,9 @@
    "sum": -7.095843043513883
   },
   "A|E1": {
-   "n": 1025,
-   "w": 266,
-   "sum": -4263.425614818355
+   "n": 1026,
+   "w": 267,
+   "sum": -4228.844152953948
   },
   "C|E1": {
    "n": 29,
@@ -192,33 +192,82 @@
  },
  "tourRunning": 1,
  "sm": {
-  "wallets": 2769,
+  "wallets": 2805,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 72,
     "wins": 51,
-    "pnl": 17663332
+    "pnl": 17662659
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 49,
     "wins": 36,
-    "pnl": 4896301
+    "pnl": 4850881
    },
    {
     "a": "5HmfQs7eve8GSECKH7s6KS4PyLWDQZRp1hbnnvP9w822",
     "closed": 107,
     "wins": 87,
-    "pnl": 3247719
+    "pnl": 3246031
    }
   ]
  },
  "days": [],
- "shadows": 2,
- "scanned": 26934052,
+ "shadows": 3,
+ "scanned": 26947738,
  "log": [
+  [
+   1798194949413,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → heiß (normaler Betrieb)",
+   ""
+  ],
+  [
+   1798194830248,
+   "INFO",
+   "–",
+   "Scan: 121 frische Coins · 1 mit Kaufsignal · aussortiert: 54× zu alt · 29× Liquidität zu dünn · 13× zu wenig Volumen · 10× Pump.fun-Startphase · 6× zu wenig Liquidität · 2× zu jung · 1× Daten widersprüchlich · 1× Fake-Ha",
+   ""
+  ],
+  [
+   1798194519797,
+   "INFO",
+   "–",
+   "Scan: 120 frische Coins · 1 mit Kaufsignal · aussortiert: 52× zu alt · 29× Liquidität zu dünn · 12× zu wenig Volumen · 9× Pump.fun-Startphase · 6× zu wenig Liquidität · 4× zu jung · 2× nicht jagen · 2× keine Website/Soci",
+   ""
+  ],
+  [
+   1798194219769,
+   "INFO",
+   "–",
+   "Scan: 119 frische Coins · 1 mit Kaufsignal · aussortiert: 60× zu alt · 23× Liquidität zu dünn · 10× Pump.fun-Startphase · 9× zu wenig Volumen · 6× zu wenig Liquidität · 3× zu jung · 2× keine Website/Socials · 1× Daten wi",
+   ""
+  ],
+  [
+   1798194149042,
+   "INFO",
+   "STAMP",
+   "Turnier A (Momentum): Scalp +8 −9.2% · Schnell +12 −11.1% · Nachziehen −11.1% · Standard +34.6% · Zeit 10 Min. +46.3% – am besten: Zeit 10 Min.",
+   ""
+  ],
+  [
+   1798194109574,
+   "INFO",
+   "STAMP",
+   "Schatten-Trade ausgewertet: wäre +34.6% gewesen (aussortiert wegen Insider-Netzwerk erkannt, Setup „pullback“, Gehirn schätzte 24%) – Gehirn lernt daraus",
+   ""
+  ],
+  [
+   1798193919726,
+   "INFO",
+   "–",
+   "Scan: 118 frische Coins · 0 mit Kaufsignal · aussortiert: 57× zu alt · 23× Liquidität zu dünn · 11× Pump.fun-Startphase · 11× zu wenig Volumen · 6× zu wenig Liquidität · 2× zu jung · 2× keine Website/Socials · 1× Daten w",
+   ""
+  ],
   [
    1798193610644,
    "INFO",
@@ -343,55 +392,6 @@
    "INFO",
    "–",
    "Scan: 114 frische Coins · 0 mit Kaufsignal · aussortiert: 54× zu alt · 24× Liquidität zu dünn · 11× Pump.fun-Startphase · 11× zu wenig Volumen · 6× zu wenig Liquidität · 3× Fake-Handel · 2× keine Website/Socials · 1× Ent",
-   ""
-  ],
-  [
-   1798190559043,
-   "INFO",
-   "–",
-   "Scan: 112 frische Coins · 0 mit Kaufsignal · aussortiert: 54× zu alt · 25× Liquidität zu dünn · 11× Pump.fun-Startphase · 9× zu wenig Volumen · 6× zu wenig Liquidität · 3× Fake-Handel · 2× keine Website/Socials · 1× Entw",
-   ""
-  ],
-  [
-   1798190248009,
-   "INFO",
-   "–",
-   "Scan: 117 frische Coins · 0 mit Kaufsignal · aussortiert: 59× zu alt · 23× Liquidität zu dünn · 12× Pump.fun-Startphase · 9× zu wenig Volumen · 7× zu wenig Liquidität · 2× Fake-Handel · 2× nicht jagen · 1× Entwickler hat",
-   ""
-  ],
-  [
-   1798189937230,
-   "INFO",
-   "–",
-   "Scan: 119 frische Coins · 0 mit Kaufsignal · aussortiert: 54× zu alt · 29× Liquidität zu dünn · 11× Pump.fun-Startphase · 11× zu wenig Volumen · 7× zu wenig Liquidität · 3× Fake-Handel · 2× keine Website/Socials · 1× nic",
-   ""
-  ],
-  [
-   1798189627880,
-   "INFO",
-   "–",
-   "Scan: 119 frische Coins · 0 mit Kaufsignal · aussortiert: 55× zu alt · 29× Liquidität zu dünn · 12× Pump.fun-Startphase · 9× zu wenig Volumen · 7× zu wenig Liquidität · 3× Fake-Handel · 2× Liquidität fällt · 2× keine Web",
-   ""
-  ],
-  [
-   1798189436844,
-   "INFO",
-   "TROLL",
-   "Schatten-Trade ausgewertet: wäre −2.9% gewesen (aussortiert wegen Insider-Netzwerk erkannt, Setup „sonstige“, Gehirn schätzte 17%) – Gehirn lernt daraus",
-   ""
-  ],
-  [
-   1798189327432,
-   "INFO",
-   "–",
-   "Scan: 119 frische Coins · 0 mit Kaufsignal · aussortiert: 53× zu alt · 31× Liquidität zu dünn · 12× Pump.fun-Startphase · 9× zu wenig Volumen · 6× zu wenig Liquidität · 2× Fake-Handel · 2× Liquidität fällt · 2× keine Web",
-   ""
-  ],
-  [
-   1798189017581,
-   "INFO",
-   "–",
-   "Scan: 124 frische Coins · 0 mit Kaufsignal · aussortiert: 59× zu alt · 31× Liquidität zu dünn · 11× Pump.fun-Startphase · 9× zu wenig Volumen · 5× zu wenig Liquidität · 3× Fake-Handel · 2× zu jung · 2× keine Website/Soci",
    ""
   ]
  ]
