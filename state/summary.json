@@ -1,5 +1,5 @@
 {
- "updated": 1798260481878,
+ "updated": 1798261683519,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -12,10 +12,10 @@
  "open": [],
  "last": [],
  "brain": {
-  "n": 11773,
+  "n": 11775,
   "acc": 71
  },
- "lage": "kalt",
+ "lage": "normal",
  "tune": null,
  "minProb": 58,
  "rt": {
@@ -33,12 +33,12 @@
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 5,
-   "api.bsky.app": 11,
-   "a.4cdn.org": 5
+   "api.coingecko.com": 8,
+   "api.bsky.app": 21,
+   "a.4cdn.org": 9
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 6,
+   "frontend-api-v3.pump.fun": 11,
    "public.api.bsky.app": 1
   },
   "last": "Scanny: kaum Erwähnungen"
@@ -65,24 +65,24 @@
    "sum": -200.14453298157864
   },
   "A|E2": {
-   "n": 1070,
-   "w": 335,
-   "sum": -4992.795865107545
+   "n": 1071,
+   "w": 336,
+   "sum": -4983.695865107545
   },
   "A|E3": {
-   "n": 1070,
-   "w": 339,
-   "sum": -4779.834244844721
+   "n": 1071,
+   "w": 340,
+   "sum": -4774.734244844721
   },
   "A|E4": {
-   "n": 1069,
-   "w": 275,
-   "sum": -3232.2462207214767
+   "n": 1070,
+   "w": 276,
+   "sum": -3221.4228164661577
   },
   "A|E5": {
-   "n": 1069,
-   "w": 281,
-   "sum": -4263.467534751239
+   "n": 1071,
+   "w": 282,
+   "sum": -4258.445277943405
   },
   "C|E3": {
    "n": 32,
@@ -190,35 +190,105 @@
    "sum": -243.76024309476662
   }
  },
- "tourRunning": 1,
+ "tourRunning": 2,
  "sm": {
-  "wallets": 2735,
+  "wallets": 2653,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 72,
     "wins": 52,
-    "pnl": 17817924
+    "pnl": 17834416
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 49,
     "wins": 38,
-    "pnl": 4994406
+    "pnl": 4946561
    },
    {
     "a": "5HmfQs7eve8GSECKH7s6KS4PyLWDQZRp1hbnnvP9w822",
     "closed": 110,
     "wins": 89,
-    "pnl": 3293677
+    "pnl": 3298110
    }
   ]
  },
  "days": [],
- "shadows": 4,
- "scanned": 27724787,
+ "shadows": 6,
+ "scanned": 27740087,
  "log": [
+  [
+   1798261559095,
+   "INFO",
+   "PYUSD",
+   "Schatten-Trade ausgewertet: wäre −2.9% gewesen (aussortiert wegen hart: Mint-Recht offen (neue Coins druckbar), Setup „buyers+spike“, Gehirn schätzte 17%) – Gehirn lernt daraus",
+   ""
+  ],
+  [
+   1798261469646,
+   "INFO",
+   "–",
+   "Scan: 127 frische Coins · 0 mit Kaufsignal · aussortiert: 59× zu alt · 31× Liquidität zu dünn · 14× zu wenig Liquidität · 8× zu wenig Volumen · 8× Pump.fun-Startphase · 2× Verkaufsdruck · 1× Daten widersprüchlich · 1× zu",
+   ""
+  ],
+  [
+   1798261379566,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1798261169561,
+   "INFO",
+   "–",
+   "Scan: 130 frische Coins · 0 mit Kaufsignal · aussortiert: 64× zu alt · 30× Liquidität zu dünn · 11× zu wenig Liquidität · 9× Pump.fun-Startphase · 8× zu wenig Volumen · 2× zu jung · 1× Fake-Handel · 1× Entwickler hat 121",
+   ""
+  ],
+  [
+   1798260969048,
+   "INFO",
+   "–",
+   "Marktlage wechselt: gefährlich → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1798260860402,
+   "INFO",
+   "–",
+   "Scan: 124 frische Coins · 0 mit Kaufsignal · aussortiert: 65× zu alt · 22× Liquidität zu dünn · 11× zu wenig Liquidität · 10× Pump.fun-Startphase · 8× zu wenig Volumen · 2× keine Website/Socials · 1× Fake-Handel · 1× Ent",
+   ""
+  ],
+  [
+   1798260851972,
+   "FILTER",
+   "SPCX",
+   "Trending bei Jupiter – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority sti",
+   ""
+  ],
+  [
+   1798260839275,
+   "INFO",
+   "SPCX",
+   "Schatten-Trade ausgewertet: wäre −2.9% gewesen (aussortiert wegen hart: Mint-Recht offen (neue Coins druckbar), Setup „sonstige“, Gehirn schätzte 11%) – Gehirn lernt daraus",
+   ""
+  ],
+  [
+   1798260550169,
+   "INFO",
+   "–",
+   "Scan: 127 frische Coins · 0 mit Kaufsignal · aussortiert: 57× zu alt · 28× Liquidität zu dünn · 12× zu wenig Volumen · 12× Pump.fun-Startphase · 11× zu wenig Liquidität · 2× keine Website/Socials · 1× Entwickler hat 121 ",
+   ""
+  ],
+  [
+   1798260499662,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → gefährlich (keine Käufe)",
+   ""
+  ],
   [
    1798260459079,
    "INFO",
@@ -322,76 +392,6 @@
    "INFO",
    "–",
    "Marktlage wechselt: kalt → gefährlich (keine Käufe)",
-   ""
-  ],
-  [
-   1798258679494,
-   "INFO",
-   "Scanny",
-   "Schatten-Trade ausgewertet: wäre −13.3% gewesen (aussortiert wegen Insider-Netzwerk erkannt, Setup „buyers“, Gehirn schätzte 11%) – Gehirn lernt daraus",
-   ""
-  ],
-  [
-   1798258543174,
-   "INFO",
-   "–",
-   "Vortraining fertig: 59 Lernbeispiele aus 9 Coins (letzte 5 Std., mit Phantom-Kosten 2.9% je Trade) · 20% wären Gewinner gewesen, Ø −6.6% – Gehirn angepasst",
-   ""
-  ],
-  [
-   1798258529836,
-   "INFO",
-   "–",
-   "Marktlage wechselt: gefährlich → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1798258449125,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → gefährlich (keine Käufe)",
-   ""
-  ],
-  [
-   1798258422254,
-   "FILTER",
-   "SPCX",
-   "echter Handel (Score 92, 20 echte Käufer) – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr:",
-   ""
-  ],
-  [
-   1798258400342,
-   "INFO",
-   "–",
-   "Scan: 130 frische Coins · 0 mit Kaufsignal · aussortiert: 58× zu alt · 28× Liquidität zu dünn · 12× Pump.fun-Startphase · 11× zu wenig Liquidität · 10× zu wenig Volumen · 4× zu jung · 1× nicht jagen · 1× Entwickler hat 1",
-   ""
-  ],
-  [
-   1798258299170,
-   "INFO",
-   "–",
-   "Marktlage wechselt: gefährlich → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1798258298652,
-   "INFO",
-   "–",
-   "Social-Quellen: CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
-   ""
-  ],
-  [
-   1798258258692,
-   "INFO",
-   "–",
-   "Bot gestartet (Testmodus, v17)",
-   ""
-  ],
-  [
-   1798258254388,
-   "INFO",
-   "–",
-   "Bot gestoppt",
    ""
   ]
  ]
