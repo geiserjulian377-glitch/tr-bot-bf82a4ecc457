@@ -1,5 +1,5 @@
 {
- "updated": 1798264086914,
+ "updated": 1798265468738,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -12,7 +12,7 @@
  "open": [],
  "last": [],
  "brain": {
-  "n": 11776,
+  "n": 11777,
   "acc": 71
  },
  "lage": "normal",
@@ -28,20 +28,22 @@
  "social": {
   "test": "CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
   "err": {
-   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-26T04:33:46.916Z\",\"path\":\"/coins/CV7xZTRa",
-   "public.api.bsky.app": "HTTP 403 <html><head><title>403 Forbidden</title><link href='//fonts.bunny.net/css?family"
+   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-26T05:23:52.552Z\",\"path\":\"/coins/8vNF7pyB",
+   "public.api.bsky.app": "HTTP 403 <html><head><title>403 Forbidden</title><link href='//fonts.bunny.net/css?family",
+   "api.bsky.app": "HTTP 500 {\"error\":\"InternalServerError\",\"message\":\"Internal Server Error\"}"
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 14,
-   "api.bsky.app": 49,
-   "a.4cdn.org": 17
+   "api.coingecko.com": 18,
+   "api.bsky.app": 77,
+   "a.4cdn.org": 22
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 25,
-   "public.api.bsky.app": 1
+   "frontend-api-v3.pump.fun": 39,
+   "public.api.bsky.app": 1,
+   "api.bsky.app": 1
   },
-  "last": "FMM: kaum Erwähnungen"
+  "last": "FlyTrader: kaum Erwähnungen"
  },
  "tour": {
   "A": {
@@ -65,24 +67,24 @@
    "sum": -200.14453298157864
   },
   "A|E2": {
-   "n": 1072,
+   "n": 1074,
    "w": 337,
-   "sum": -4974.595865107544
+   "sum": -5006.965792955985
   },
   "A|E3": {
-   "n": 1072,
+   "n": 1074,
    "w": 341,
-   "sum": -4769.63424484472
+   "sum": -4787.548085862857
   },
   "A|E4": {
-   "n": 1072,
-   "w": 277,
-   "sum": -3234.998997483943
+   "n": 1075,
+   "w": 278,
+   "sum": -3273.5594651918295
   },
   "A|E5": {
-   "n": 1071,
+   "n": 1073,
    "w": 282,
-   "sum": -4258.445277943405
+   "sum": -4298.334002784327
   },
   "C|E3": {
    "n": 32,
@@ -100,9 +102,9 @@
    "sum": -20.785709450500892
   },
   "A|E1": {
-   "n": 1071,
-   "w": 285,
-   "sum": -4284.355976894341
+   "n": 1074,
+   "w": 286,
+   "sum": -4316.077769992387
   },
   "C|E1": {
    "n": 32,
@@ -125,9 +127,9 @@
    "sum": -176.18058532538095
   },
   "E|E1": {
-   "n": 73,
-   "w": 11,
-   "sum": -162.29965449437563
+   "n": 74,
+   "w": 12,
+   "sum": -154.13272275149956
   },
   "E|E2": {
    "n": 74,
@@ -190,35 +192,112 @@
    "sum": -243.76024309476662
   }
  },
- "tourRunning": 2,
+ "tourRunning": 3,
  "sm": {
-  "wallets": 2645,
+  "wallets": 2500,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 72,
     "wins": 52,
-    "pnl": 17908532
+    "pnl": 17924830
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 49,
     "wins": 38,
-    "pnl": 4949509
+    "pnl": 4921652
    },
    {
     "a": "5HmfQs7eve8GSECKH7s6KS4PyLWDQZRp1hbnnvP9w822",
     "closed": 110,
     "wins": 89,
-    "pnl": 3300282
+    "pnl": 3303552
    }
   ]
  },
  "days": [],
- "shadows": 7,
- "scanned": 27770338,
+ "shadows": 8,
+ "scanned": 27787206,
  "log": [
+  [
+   1798265459642,
+   "INFO",
+   "–",
+   "Scan: 133 frische Coins · 0 mit Kaufsignal · aussortiert: 74× zu alt · 23× Liquidität zu dünn · 14× zu wenig Liquidität · 9× zu wenig Volumen · 7× Pump.fun-Startphase · 1× nicht jagen · 1× Liquidität fällt · 1× Daten wid",
+   ""
+  ],
+  [
+   1798265149512,
+   "INFO",
+   "–",
+   "Scan: 117 frische Coins · 0 mit Kaufsignal · aussortiert: 56× zu alt · 23× Liquidität zu dünn · 16× zu wenig Liquidität · 9× zu wenig Volumen · 7× Pump.fun-Startphase · 1× nicht jagen · 1× Verkaufsdruck · 1× keine Websit",
+   ""
+  ],
+  [
+   1798265049500,
+   "INFO",
+   "FlyTrader",
+   "Turnier A (Momentum): Scalp +8 −9.0% · Standard −21.5% · Schnell +12 −21.5% · Zeit 10 Min. −21.5% · Nachziehen −21.5% – am besten: Scalp +8",
+   ""
+  ],
+  [
+   1798264879534,
+   "INFO",
+   "TAPP",
+   "Turnier A (Momentum): Scalp +8 −8.9% · Schnell +12 −10.9% · Standard −18.4% · Zeit 10 Min. −18.4% · Nachziehen −18.4% – am besten: Scalp +8",
+   ""
+  ],
+  [
+   1798264840323,
+   "INFO",
+   "–",
+   "Scan: 117 frische Coins · 0 mit Kaufsignal · aussortiert: 57× zu alt · 21× Liquidität zu dünn · 16× zu wenig Liquidität · 8× zu wenig Volumen · 7× Pump.fun-Startphase · 1× zu jung · 1× keine Website/Socials · 1× Verkaufs",
+   ""
+  ],
+  [
+   1798264530410,
+   "INFO",
+   "–",
+   "Scan: 124 frische Coins · 3 mit Kaufsignal · aussortiert: 61× zu alt · 25× Liquidität zu dünn · 13× zu wenig Liquidität · 8× Pump.fun-Startphase · 8× zu wenig Volumen · 1× nicht jagen · 1× zu jung · 1× Verkaufsdruck · 1×",
+   ""
+  ],
+  [
+   1798264489508,
+   "INFO",
+   "FlyTrader",
+   "Schatten-Trade ausgewertet: wäre +35.1% gewesen (Setup „buyers“, Gehirn schätzte 29%) – Gehirn lernt daraus",
+   ""
+  ],
+  [
+   1798264489508,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1798264424089,
+   "FILTER",
+   "CASH",
+   " – aber (hart): Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled; größter Halter besitzt 59%; Top-10-Halter 78%",
+   ""
+  ],
+  [
+   1798264419641,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1798264229886,
+   "INFO",
+   "–",
+   "Scan: 116 frische Coins · 2 mit Kaufsignal · aussortiert: 54× zu alt · 23× Liquidität zu dünn · 14× zu wenig Liquidität · 9× Pump.fun-Startphase · 7× zu wenig Volumen · 2× zu jung · 1× Verkaufsdruck · 1× keine Website/So",
+   ""
+  ],
   [
    1798263952891,
    "FILTER",
@@ -315,83 +394,6 @@
    "INFO",
    "–",
    "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1798262399828,
-   "INFO",
-   "–",
-   "Scan: 130 frische Coins · 1 mit Kaufsignal · aussortiert: 66× zu alt · 25× Liquidität zu dünn · 15× zu wenig Liquidität · 9× Pump.fun-Startphase · 9× zu wenig Volumen · 1× keine Website/Socials · 1× Verkaufsdruck · 1× Ha",
-   ""
-  ],
-  [
-   1798262289344,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1798262279079,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1798262229085,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1798262090306,
-   "INFO",
-   "–",
-   "Scan: 130 frische Coins · 0 mit Kaufsignal · aussortiert: 67× zu alt · 21× Liquidität zu dünn · 15× zu wenig Liquidität · 10× zu wenig Volumen · 9× Pump.fun-Startphase · 2× zu jung · 1× nicht jagen · 1× Verkaufsdruck · 1",
-   ""
-  ],
-  [
-   1798262069070,
-   "INFO",
-   "Scanny",
-   "Turnier A (Momentum): Schnell +12 −10.5% · Scalp +8 −10.5% · Zeit 10 Min. +10.8% · Nachziehen +8.4% · Standard +12.2% – am besten: Standard",
-   ""
-  ],
-  [
-   1798261869651,
-   "INFO",
-   "FMM",
-   "Turnier A (Momentum): Schnell +12 +9.1% · Scalp +8 +5.1% · Nachziehen −3.4% · Zeit 10 Min. −14.1% · Standard −24.6% – am besten: Schnell +12",
-   ""
-  ],
-  [
-   1798261869651,
-   "INFO",
-   "FMM",
-   "Schatten-Trade ausgewertet: wäre −21.9% gewesen (aussortiert wegen zu wild: 21.7% Schwankung je Minute, Setup „pullback“, Gehirn schätzte 17%) – Gehirn lernt daraus",
-   ""
-  ],
-  [
-   1798261780265,
-   "INFO",
-   "–",
-   "Scan: 129 frische Coins · 0 mit Kaufsignal · aussortiert: 63× zu alt · 26× Liquidität zu dünn · 15× zu wenig Liquidität · 9× zu wenig Volumen · 9× Pump.fun-Startphase · 2× nicht jagen · 1× zu jung · 1× Verkaufsdruck · 1×",
-   ""
-  ],
-  [
-   1798261779093,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1798261751427,
-   "FILTER",
-   "CASH",
-   " – aber (hart): Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled; größter Halter besitzt 59%; Top-10-Halter 78%",
    ""
   ]
  ]
