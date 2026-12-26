@@ -1,5 +1,5 @@
 {
- "updated": 1798293250745,
+ "updated": 1798294452489,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -33,12 +33,12 @@
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 6,
-   "api.bsky.app": 17,
-   "a.4cdn.org": 6
+   "api.coingecko.com": 9,
+   "api.bsky.app": 31,
+   "a.4cdn.org": 9
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 9,
+   "frontend-api-v3.pump.fun": 16,
    "public.api.bsky.app": 1
   },
   "last": "FlyTrader: kaum Erwähnungen"
@@ -65,19 +65,19 @@
    "sum": -200.14453298157864
   },
   "A|E2": {
-   "n": 1093,
+   "n": 1094,
    "w": 345,
-   "sum": -5054.595722972662
+   "sum": -5065.260874487813
   },
   "A|E3": {
-   "n": 1093,
+   "n": 1094,
    "w": 349,
-   "sum": -4847.606761182897
+   "sum": -4858.271912698048
   },
   "A|E4": {
-   "n": 1093,
+   "n": 1094,
    "w": 283,
-   "sum": -3277.7803714014262
+   "sum": -3283.079361300416
   },
   "A|E5": {
    "n": 1093,
@@ -190,35 +190,70 @@
    "sum": -204.92058372737003
   }
  },
- "tourRunning": 0,
+ "tourRunning": 3,
  "sm": {
-  "wallets": 2728,
+  "wallets": 2834,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 72,
     "wins": 52,
-    "pnl": 17890860
+    "pnl": 17879272
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 50,
-    "wins": 38,
-    "pnl": 4923580
+    "wins": 37,
+    "pnl": 4888904
    },
    {
     "a": "5HmfQs7eve8GSECKH7s6KS4PyLWDQZRp1hbnnvP9w822",
     "closed": 110,
     "wins": 90,
-    "pnl": 3359515
+    "pnl": 3359040
    }
   ]
  },
  "days": [],
  "shadows": 8,
- "scanned": 28131813,
+ "scanned": 28145715,
  "log": [
+  [
+   1798294247940,
+   "INFO",
+   "–",
+   "Scan: 118 frische Coins · 0 mit Kaufsignal · aussortiert: 56× zu alt · 23× Liquidität zu dünn · 12× zu wenig Liquidität · 9× zu wenig Volumen · 8× Pump.fun-Startphase · 2× keine Website/Socials · 1× Fake-Handel · 1× zu j",
+   ""
+  ],
+  [
+   1798293938146,
+   "INFO",
+   "–",
+   "Scan: 107 frische Coins · 2 mit Kaufsignal · aussortiert: 45× zu alt · 25× Liquidität zu dünn · 10× zu wenig Liquidität · 8× Pump.fun-Startphase · 8× zu wenig Volumen · 3× keine Website/Socials · 2× zu jung · 1× Fake-Han",
+   ""
+  ],
+  [
+   1798293891204,
+   "FILTER",
+   "CASH",
+   " – aber (hart): Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled; größter Halter besitzt 59%; Top-10-Halter 78%",
+   ""
+  ],
+  [
+   1798293628199,
+   "INFO",
+   "–",
+   "Scan: 120 frische Coins · 0 mit Kaufsignal · aussortiert: 58× zu alt · 23× Liquidität zu dünn · 12× zu wenig Liquidität · 9× zu wenig Volumen · 7× Pump.fun-Startphase · 2× zu jung · 2× keine Website/Socials · 2× Verkaufs",
+   ""
+  ],
+  [
+   1798293328057,
+   "INFO",
+   "–",
+   "Scan: 116 frische Coins · 0 mit Kaufsignal · aussortiert: 59× zu alt · 19× Liquidität zu dünn · 11× zu wenig Volumen · 10× zu wenig Liquidität · 7× Pump.fun-Startphase · 2× zu jung · 2× keine Website/Socials · 1× Fake-Ha",
+   ""
+  ],
   [
    1798293018985,
    "INFO",
@@ -357,41 +392,6 @@
    "INFO",
    "–",
    "Social-Quellen: CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
-   ""
-  ],
-  [
-   1798290790784,
-   "FILTER",
-   "CASH",
-   "echter Handel (Score 94, 15 echte Käufer) – aber (hart): Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled; größter Halter besitzt 59%; Top-10-Halter 78%",
-   ""
-  ],
-  [
-   1798290786962,
-   "INFO",
-   "–",
-   "Bot gestartet (Testmodus, v17)",
-   ""
-  ],
-  [
-   1798290749451,
-   "INFO",
-   "–",
-   "Bot gestoppt",
-   ""
-  ],
-  [
-   1798290580935,
-   "INFO",
-   "–",
-   "Scan: 117 frische Coins · 0 mit Kaufsignal · aussortiert: 56× zu alt · 25× Liquidität zu dünn · 15× zu wenig Liquidität · 7× zu wenig Volumen · 5× Pump.fun-Startphase · 4× keine Website/Socials · 1× zu jung · 1× nicht ja",
-   ""
-  ],
-  [
-   1798290510334,
-   "INFO",
-   "GOAT",
-   "Turnier A (Momentum): Zeit 10 Min. −4.8% · Scalp +8 −9.2% · Schnell +12 −10.8% · Nachziehen −13.4% · Standard −15.9% – am besten: Zeit 10 Min.",
    ""
   ]
  ]
