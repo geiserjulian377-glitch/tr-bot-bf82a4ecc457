@@ -1,5 +1,5 @@
 {
- "updated": 1798329962490,
+ "updated": 1798330507150,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -33,12 +33,12 @@
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 12,
-   "api.bsky.app": 51,
-   "a.4cdn.org": 16
+   "api.coingecko.com": 13,
+   "api.bsky.app": 55,
+   "a.4cdn.org": 17
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 18,
+   "frontend-api-v3.pump.fun": 20,
    "public.api.bsky.app": 1
   },
   "last": "Hako: kaum Erwähnungen"
@@ -192,33 +192,54 @@
  },
  "tourRunning": 0,
  "sm": {
-  "wallets": 2723,
+  "wallets": 2687,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 72,
     "wins": 51,
-    "pnl": 17813738
+    "pnl": 17805922
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 50,
     "wins": 39,
-    "pnl": 5042848
+    "pnl": 5040691
    },
    {
     "a": "5HmfQs7eve8GSECKH7s6KS4PyLWDQZRp1hbnnvP9w822",
     "closed": 110,
     "wins": 90,
-    "pnl": 3422729
+    "pnl": 3424313
    }
   ]
  },
  "days": [],
  "shadows": 8,
- "scanned": 28593092,
+ "scanned": 28599944,
  "log": [
+  [
+   1798330504089,
+   "INFO",
+   "–",
+   "Bot gestoppt",
+   ""
+  ],
+  [
+   1798330355770,
+   "INFO",
+   "–",
+   "Scan: 125 frische Coins · 1 mit Kaufsignal · aussortiert: 60× zu alt · 24× Liquidität zu dünn · 12× zu wenig Volumen · 11× zu wenig Liquidität · 6× Pump.fun-Startphase · 4× zu jung · 3× nicht jagen · 1× Liquidität fällt ",
+   ""
+  ],
+  [
+   1798330046256,
+   "INFO",
+   "–",
+   "Scan: 132 frische Coins · 0 mit Kaufsignal · aussortiert: 67× zu alt · 24× Liquidität zu dünn · 12× zu wenig Liquidität · 12× zu wenig Volumen · 6× Pump.fun-Startphase · 4× Verkaufsdruck · 2× zu jung · 2× nicht jagen · 1",
+   ""
+  ],
   [
    1798329946562,
    "FILTER",
@@ -371,27 +392,6 @@
    "FILTER",
    "SPCX",
    " – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled",
-   ""
-  ],
-  [
-   1798327085076,
-   "INFO",
-   "SPCX",
-   "Schatten-Trade ausgewertet: wäre −2.9% gewesen (aussortiert wegen hart: Mint-Recht offen (neue Coins druckbar), Setup „buyers“, Gehirn schätzte 16%) – Gehirn lernt daraus",
-   ""
-  ],
-  [
-   1798327085076,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → heiß (normaler Betrieb)",
-   ""
-  ],
-  [
-   1798327005698,
-   "INFO",
-   "–",
-   "Scan: 134 frische Coins · 1 mit Kaufsignal · aussortiert: 64× zu alt · 32× Liquidität zu dünn · 10× zu wenig Liquidität · 10× zu wenig Volumen · 7× Pump.fun-Startphase · 2× nicht jagen · 2× keine Website/Socials · 1× Ent",
    ""
   ]
  ]
