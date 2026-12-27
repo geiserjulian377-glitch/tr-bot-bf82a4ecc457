@@ -1,5 +1,5 @@
 {
- "updated": 1798340218259,
+ "updated": 1798341420057,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -15,7 +15,7 @@
   "n": 12116,
   "acc": 71
  },
- "lage": "kalt",
+ "lage": "normal",
  "tune": null,
  "minProb": 58,
  "rt": {
@@ -33,15 +33,15 @@
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 9,
-   "api.bsky.app": 19,
-   "a.4cdn.org": 9
+   "api.coingecko.com": 13,
+   "api.bsky.app": 27,
+   "a.4cdn.org": 13
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 10,
+   "frontend-api-v3.pump.fun": 14,
    "public.api.bsky.app": 1
   },
-  "last": "TORRES: 5 Bluesky-Beiträge/Std. (5 Leute)"
+  "last": "TORRES: 6 Bluesky-Beiträge/Std. (6 Leute)"
  },
  "tour": {
   "A": {
@@ -192,33 +192,68 @@
  },
  "tourRunning": 0,
  "sm": {
-  "wallets": 2510,
+  "wallets": 2504,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 72,
     "wins": 51,
-    "pnl": 17876964
+    "pnl": 17880038
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 50,
     "wins": 39,
-    "pnl": 5063561
+    "pnl": 5066058
    },
    {
     "a": "5HmfQs7eve8GSECKH7s6KS4PyLWDQZRp1hbnnvP9w822",
     "closed": 110,
     "wins": 90,
-    "pnl": 3453379
+    "pnl": 3454512
    }
   ]
  },
  "days": [],
  "shadows": 8,
- "scanned": 28731504,
+ "scanned": 28747573,
  "log": [
+  [
+   1798341374642,
+   "INFO",
+   "–",
+   "Scan: 131 frische Coins · 1 mit Kaufsignal · aussortiert: 62× zu alt · 28× Liquidität zu dünn · 15× zu wenig Liquidität · 9× Pump.fun-Startphase · 9× zu wenig Volumen · 2× zu jung · 2× Verkaufsdruck · 1× Fake-Handel · 1×",
+   ""
+  ],
+  [
+   1798341074469,
+   "INFO",
+   "–",
+   "Scan: 132 frische Coins · 0 mit Kaufsignal · aussortiert: 60× zu alt · 31× Liquidität zu dünn · 16× zu wenig Liquidität · 10× zu wenig Volumen · 8× Pump.fun-Startphase · 1× nicht jagen · 1× Entwickler hat 143 Coins erste",
+   ""
+  ],
+  [
+   1798341044812,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1798340765656,
+   "INFO",
+   "–",
+   "Scan: 132 frische Coins · 1 mit Kaufsignal · aussortiert: 65× zu alt · 27× Liquidität zu dünn · 14× zu wenig Liquidität · 11× zu wenig Volumen · 8× Pump.fun-Startphase · 2× nicht jagen · 1× zu jung · 1× Verkaufsdruck · 1",
+   ""
+  ],
+  [
+   1798340455170,
+   "INFO",
+   "–",
+   "Scan: 137 frische Coins · 1 mit Kaufsignal · aussortiert: 69× zu alt · 22× Liquidität zu dünn · 16× zu wenig Liquidität · 14× zu wenig Volumen · 9× Pump.fun-Startphase · 2× zu jung · 1× nicht jagen · 1× Verkaufsdruck · 1",
+   ""
+  ],
   [
    1798340154129,
    "INFO",
@@ -357,41 +392,6 @@
    "INFO",
    "–",
    "Vortraining fertig: 57 Lernbeispiele aus 5 Coins (letzte 5 Std., mit Phantom-Kosten 2.9% je Trade) · 32% wären Gewinner gewesen, Ø −2.1% – Gehirn angepasst",
-   ""
-  ],
-  [
-   1798338014723,
-   "INFO",
-   "–",
-   "Scan: 135 frische Coins · 1 mit Kaufsignal · aussortiert: 60× zu alt · 32× Liquidität zu dünn · 19× zu wenig Liquidität · 8× Pump.fun-Startphase · 8× zu wenig Volumen · 1× Fake-Handel · 1× nicht jagen · 1× Verkaufsdruck ",
-   ""
-  ],
-  [
-   1798337913905,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1798337793423,
-   "INFO",
-   "–",
-   "Social-Quellen: CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
-   ""
-  ],
-  [
-   1798337753703,
-   "INFO",
-   "–",
-   "Bot gestartet (Testmodus, v17)",
-   ""
-  ],
-  [
-   1798337749376,
-   "INFO",
-   "–",
-   "Bot gestoppt",
    ""
   ]
  ]
