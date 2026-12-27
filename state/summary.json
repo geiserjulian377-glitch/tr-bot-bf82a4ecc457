@@ -1,5 +1,5 @@
 {
- "updated": 1798413710265,
+ "updated": 1798414911940,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -33,15 +33,15 @@
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 10,
-   "api.bsky.app": 39,
-   "a.4cdn.org": 12
+   "api.coingecko.com": 14,
+   "api.bsky.app": 53,
+   "a.4cdn.org": 15
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 12,
+   "frontend-api-v3.pump.fun": 18,
    "public.api.bsky.app": 1
   },
-  "last": "TESTNET: 3 Bluesky-Beiträge/Std. (2 Leute)"
+  "last": "TESTNET: 2 Bluesky-Beiträge/Std. (2 Leute)"
  },
  "tour": {
   "A": {
@@ -100,9 +100,9 @@
    "sum": -27.39734379953137
   },
   "A|E1": {
-   "n": 1160,
-   "w": 316,
-   "sum": -4519.895368380474
+   "n": 1162,
+   "w": 317,
+   "sum": -4521.388991410748
   },
   "C|E1": {
    "n": 34,
@@ -190,35 +190,112 @@
    "sum": -169.9587751042515
   }
  },
- "tourRunning": 2,
+ "tourRunning": 0,
  "sm": {
-  "wallets": 2614,
+  "wallets": 2538,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 72,
     "wins": 49,
-    "pnl": 17745809
+    "pnl": 17819689
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 50,
     "wins": 39,
-    "pnl": 4994779
+    "pnl": 4998408
    },
    {
     "a": "5HmfQs7eve8GSECKH7s6KS4PyLWDQZRp1hbnnvP9w822",
     "closed": 110,
     "wins": 88,
-    "pnl": 3400451
+    "pnl": 3411505
    }
   ]
  },
  "days": [],
  "shadows": 10,
- "scanned": 29671191,
+ "scanned": 29686673,
  "log": [
+  [
+   1798414886522,
+   "INFO",
+   "–",
+   "Scan: 127 frische Coins · 0 mit Kaufsignal · aussortiert: 61× zu alt · 26× Liquidität zu dünn · 11× zu wenig Liquidität · 10× Pump.fun-Startphase · 8× zu wenig Volumen · 3× keine Website/Socials · 1× nicht jagen · 1× Fak",
+   ""
+  ],
+  [
+   1798414628065,
+   "FILTER",
+   "CASH",
+   "echter Handel (Score 97, 17 echte Käufer) – aber (hart): Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled; größter Halter besitzt 59%; Top-10-Halter 77%",
+   ""
+  ],
+  [
+   1798414575978,
+   "INFO",
+   "–",
+   "Scan: 132 frische Coins · 1 mit Kaufsignal · aussortiert: 65× zu alt · 27× Liquidität zu dünn · 10× zu wenig Liquidität · 9× Pump.fun-Startphase · 7× zu wenig Volumen · 4× keine Website/Socials · 2× zu jung · 1× Fake-Han",
+   ""
+  ],
+  [
+   1798414437080,
+   "FILTER",
+   "RUSH",
+   "Kaufdruck 60%, Rücksetzer im Aufwärtstrend (1h +21.9%, 5m −1.3%), Halter +7% in 1 Std. – aber (hart): Gefahr: Mint Authority still enabled; größter Halter besitzt 30%; Top-10-Halter 82%; Liquidität nur 0% gesperrt",
+   ""
+  ],
+  [
+   1798414415449,
+   "INFO",
+   "Hedwig",
+   "Turnier A (Momentum): Scalp +8 −8.2% · Schnell +12 −10.9% · Nachziehen −10.9% · Zeit 10 Min. −10.2% · Standard +5.7% – am besten: Standard",
+   ""
+  ],
+  [
+   1798414267111,
+   "INFO",
+   "–",
+   "Scan: 132 frische Coins · 1 mit Kaufsignal · aussortiert: 63× zu alt · 30× Liquidität zu dünn · 10× Pump.fun-Startphase · 9× zu wenig Liquidität · 6× zu wenig Volumen · 3× zu jung · 3× keine Website/Socials · 1× Fake-Han",
+   ""
+  ],
+  [
+   1798414017088,
+   "FILTER",
+   "CASH",
+   " – aber (hart): Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled; größter Halter besitzt 59%; Top-10-Halter 77%",
+   ""
+  ],
+  [
+   1798414008199,
+   "FILTER",
+   "PYUSD",
+   " – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Liquidität nur 0% gesperrt; nur 0 Halter",
+   ""
+  ],
+  [
+   1798413965716,
+   "INFO",
+   "–",
+   "Scan: 127 frische Coins · 2 mit Kaufsignal · aussortiert: 56× zu alt · 27× Liquidität zu dünn · 10× Pump.fun-Startphase · 10× zu wenig Volumen · 9× zu wenig Liquidität · 3× zu jung · 3× keine Website/Socials · 2× Fake-Ha",
+   ""
+  ],
+  [
+   1798413945445,
+   "INFO",
+   "TESTNET",
+   "Turnier A (Momentum): Scalp +8 +5.1% · Schnell +12 +9.1% · Nachziehen +1.7% · Zeit 10 Min. +2.1% · Standard −7.2% – am besten: Schnell +12",
+   ""
+  ],
+  [
+   1798413827461,
+   "FILTER",
+   "RUSH",
+   "Rücksetzer im Aufwärtstrend (1h +25.0%, 5m −1.3%), Halter +6% in 1 Std., echter Handel (Score 89, 23 echte Käufer) – aber (hart): Gefahr: Mint Authority still enabled; größter Halter besitzt 30%; Top-10-Halter 83%; Liqui",
+   ""
+  ],
   [
    1798413656581,
    "INFO",
@@ -315,83 +392,6 @@
    "FILTER",
    "CASH",
    "echter Handel (Score 95, 16 echte Käufer) – aber (hart): Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled; größter Halter besitzt 59%; Top-10-Halter 77%",
-   ""
-  ],
-  [
-   1798412016908,
-   "FILTER",
-   "RUSH",
-   "Kaufdruck 61%, Momentum +5.9% in 5 Min., Trending bei Jupiter, 106 Netto-Käufer, Kaufvol. 1.2× Verkauf – aber (hart): Gefahr: Mint Authority still enabled; größter Halter besitzt 30%; Top-10-Halter 83%; Liquidität nur 0%",
-   ""
-  ],
-  [
-   1798411918762,
-   "FILTER",
-   "SPCX",
-   " – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled",
-   ""
-  ],
-  [
-   1798411836262,
-   "INFO",
-   "–",
-   "Scan: 123 frische Coins · 2 mit Kaufsignal · aussortiert: 53× zu alt · 29× Liquidität zu dünn · 12× Pump.fun-Startphase · 10× zu wenig Liquidität · 10× zu wenig Volumen · 2× zu jung · 1× keine Website/Socials · 1× Liquid",
-   ""
-  ],
-  [
-   1798411526697,
-   "INFO",
-   "–",
-   "Scan: 132 frische Coins · 1 mit Kaufsignal · aussortiert: 62× zu alt · 27× Liquidität zu dünn · 13× Pump.fun-Startphase · 12× zu wenig Volumen · 10× zu wenig Liquidität · 1× zu jung · 1× Liquidität fällt · 1× keine Websi",
-   ""
-  ],
-  [
-   1798411416886,
-   "FILTER",
-   "RUSH",
-   "Kaufdruck 63%, Trending bei Jupiter – aber (hart): Gefahr: Mint Authority still enabled; größter Halter besitzt 30%; Top-10-Halter 84%; Liquidität nur 0% gesperrt",
-   ""
-  ],
-  [
-   1798411327771,
-   "FILTER",
-   "CASH",
-   " – aber (hart): Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled; größter Halter besitzt 59%; Top-10-Halter 77%",
-   ""
-  ],
-  [
-   1798411317895,
-   "FILTER",
-   "SPCX",
-   " – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled",
-   ""
-  ],
-  [
-   1798411225566,
-   "INFO",
-   "–",
-   "Scan: 137 frische Coins · 0 mit Kaufsignal · aussortiert: 69× zu alt · 29× Liquidität zu dünn · 13× Pump.fun-Startphase · 9× zu wenig Liquidität · 9× zu wenig Volumen · 1× Fake-Handel · 1× nicht jagen · 1× Verkaufsdruck ",
-   ""
-  ],
-  [
-   1798410917076,
-   "INFO",
-   "–",
-   "Scan: 131 frische Coins · 0 mit Kaufsignal · aussortiert: 65× zu alt · 27× Liquidität zu dünn · 14× Pump.fun-Startphase · 10× zu wenig Volumen · 9× zu wenig Liquidität · 1× Liquidität fällt · 1× keine Website/Socials",
-   ""
-  ],
-  [
-   1798410786493,
-   "FILTER",
-   "RUSH",
-   "Kaufdruck 60%, Trending bei Jupiter, 50 Netto-Käufer, Kaufvol. 1.2× Verkauf – aber (hart): Gefahr: Mint Authority still enabled; größter Halter besitzt 30%; Top-10-Halter 84%; Liquidität nur 0% gesperrt",
-   ""
-  ],
-  [
-   1798410655426,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
    ""
   ]
  ]
