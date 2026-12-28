@@ -1,5 +1,5 @@
 {
- "updated": 1798429342252,
+ "updated": 1798429886931,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -12,7 +12,7 @@
  "open": [],
  "last": [],
  "brain": {
-  "n": 12516,
+  "n": 12517,
   "acc": 71
  },
  "lage": "kalt",
@@ -28,20 +28,20 @@
  "social": {
   "test": "CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
   "err": {
-   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-27T20:58:49.606Z\",\"path\":\"/coins/DSenzxKk",
+   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-27T17:56:39.496Z\",\"path\":\"/coins/Hu7o93Us",
    "public.api.bsky.app": "HTTP 403 <html><head><title>403 Forbidden</title><link href='//fonts.bunny.net/css?family"
   },
   "via": "function",
   "ok": {
    "api.coingecko.com": 11,
-   "api.bsky.app": 27,
-   "a.4cdn.org": 12
+   "api.bsky.app": 29,
+   "a.4cdn.org": 13
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 12,
+   "frontend-api-v3.pump.fun": 13,
    "public.api.bsky.app": 1
   },
-  "last": "TESTNET: 3 Bluesky-Beiträge/Std. (3 Leute)"
+  "last": "Hedwig: 2 Bluesky-Beiträge/Std. (2 Leute)"
  },
  "tour": {
   "A": {
@@ -80,9 +80,9 @@
    "sum": -3398.621358718542
   },
   "A|E5": {
-   "n": 1171,
+   "n": 1172,
    "w": 312,
-   "sum": -4638.254244091773
+   "sum": -4649.461241834437
   },
   "C|E3": {
    "n": 35,
@@ -100,9 +100,9 @@
    "sum": -37.3716843271093
   },
   "A|E1": {
-   "n": 1171,
+   "n": 1172,
    "w": 319,
-   "sum": -4545.714517185981
+   "sum": -4554.2578580437685
   },
   "C|E1": {
    "n": 35,
@@ -190,35 +190,77 @@
    "sum": -169.9587751042515
   }
  },
- "tourRunning": 2,
+ "tourRunning": 1,
  "sm": {
-  "wallets": 2618,
+  "wallets": 2822,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 72,
     "wins": 52,
-    "pnl": 18175252
+    "pnl": 18180258
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 50,
-    "wins": 38,
-    "pnl": 5003361
+    "wins": 37,
+    "pnl": 5002648
    },
    {
     "a": "5HmfQs7eve8GSECKH7s6KS4PyLWDQZRp1hbnnvP9w822",
     "closed": 110,
     "wins": 88,
-    "pnl": 3442491
+    "pnl": 3445045
    }
   ]
  },
  "days": [],
- "shadows": 1,
- "scanned": 29867743,
+ "shadows": 2,
+ "scanned": 29874408,
  "log": [
+  [
+   1798429883889,
+   "INFO",
+   "–",
+   "Bot gestoppt",
+   ""
+  ],
+  [
+   1798429825408,
+   "INFO",
+   "Hedwig",
+   "Turnier A (Momentum): Zeit 10 Min. −1.9% · Scalp +8 −9.0% · Schnell +12 −10.5% · Nachziehen −11.2% · Standard −8.5% – am besten: Zeit 10 Min.",
+   ""
+  ],
+  [
+   1798429765599,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1798429635407,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1798429576127,
+   "INFO",
+   "–",
+   "Scan: 123 frische Coins · 1 mit Kaufsignal · aussortiert: 57× zu alt · 30× Liquidität zu dünn · 10× zu wenig Liquidität · 9× zu wenig Volumen · 6× Pump.fun-Startphase · 3× keine Website/Socials · 2× zu jung · 1× Fake-Han",
+   ""
+  ],
+  [
+   1798429575399,
+   "INFO",
+   "Hedwig",
+   "Schatten-Trade ausgewertet: wäre −9.3% gewesen (aussortiert wegen Insider-Netzwerk erkannt, Setup „sonstige“, Gehirn schätzte 22%) – Gehirn lernt daraus",
+   ""
+  ],
   [
    1798429275876,
    "INFO",
@@ -350,48 +392,6 @@
    "FILTER",
    "SPCX",
    " – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled",
-   ""
-  ],
-  [
-   1798427205743,
-   "INFO",
-   "Quant",
-   "Turnier A (Momentum): Schnell +12 −14.0% · Scalp +8 −14.0% · Zeit 10 Min. −14.0% · Nachziehen −14.0% · Standard +33.1% – am besten: Standard",
-   ""
-  ],
-  [
-   1798427205743,
-   "INFO",
-   "Quant",
-   "Schatten-Trade ausgewertet: wäre +33.1% gewesen (aussortiert wegen Insider-Netzwerk erkannt, Setup „pullback“, Gehirn schätzte 18%) – Gehirn lernt daraus",
-   ""
-  ],
-  [
-   1798427136324,
-   "INFO",
-   "–",
-   "Scan: 127 frische Coins · 0 mit Kaufsignal · aussortiert: 65× zu alt · 24× Liquidität zu dünn · 11× zu wenig Volumen · 10× zu wenig Liquidität · 5× Pump.fun-Startphase · 4× keine Website/Socials · 2× Fake-Handel · 1× Dat",
-   ""
-  ],
-  [
-   1798426826027,
-   "INFO",
-   "–",
-   "Scan: 123 frische Coins · 1 mit Kaufsignal · aussortiert: 61× zu alt · 27× Liquidität zu dünn · 10× zu wenig Liquidität · 7× zu wenig Volumen · 5× Pump.fun-Startphase · 3× nicht jagen · 3× keine Website/Socials · 1× Fake",
-   ""
-  ],
-  [
-   1798426517527,
-   "INFO",
-   "–",
-   "Scan: 121 frische Coins · 0 mit Kaufsignal · aussortiert: 55× zu alt · 30× Liquidität zu dünn · 11× zu wenig Liquidität · 9× zu wenig Volumen · 5× Pump.fun-Startphase · 3× keine Website/Socials · 2× Fake-Handel · 1× Entw",
-   ""
-  ],
-  [
-   1798426497237,
-   "FILTER",
-   "RUSH",
-   " – aber (hart): Gefahr: Mint Authority still enabled; Top-10-Halter 83%; Liquidität nur 0% gesperrt",
    ""
   ]
  ]
