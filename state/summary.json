@@ -1,5 +1,5 @@
 {
- "updated": 1798469096545,
+ "updated": 1798469641440,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -33,15 +33,15 @@
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 13,
-   "api.bsky.app": 45,
-   "a.4cdn.org": 16
+   "api.coingecko.com": 14,
+   "api.bsky.app": 49,
+   "a.4cdn.org": 17
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 23,
+   "frontend-api-v3.pump.fun": 25,
    "public.api.bsky.app": 1
   },
-  "last": "2027: 50 Bluesky-Beiträge/Std. (43 Leute)"
+  "last": "2027: 50 Bluesky-Beiträge/Std. (47 Leute)"
  },
  "tour": {
   "A": {
@@ -190,35 +190,70 @@
    "sum": -187.84691398714992
   }
  },
- "tourRunning": 0,
+ "tourRunning": 1,
  "sm": {
-  "wallets": 2531,
+  "wallets": 2500,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 72,
     "wins": 52,
-    "pnl": 19121492
+    "pnl": 19085590
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 50,
     "wins": 37,
-    "pnl": 5161226
+    "pnl": 5159737
    },
    {
     "a": "5HmfQs7eve8GSECKH7s6KS4PyLWDQZRp1hbnnvP9w822",
     "closed": 110,
     "wins": 86,
-    "pnl": 3543592
+    "pnl": 3538177
    }
   ]
  },
  "days": [],
  "shadows": 5,
- "scanned": 30374161,
+ "scanned": 30381199,
  "log": [
+  [
+   1798469638398,
+   "INFO",
+   "–",
+   "Bot gestoppt",
+   ""
+  ],
+  [
+   1798469631073,
+   "INFO",
+   "–",
+   "Scan: 134 frische Coins · 1 mit Kaufsignal · aussortiert: 69× zu alt · 22× Liquidität zu dünn · 13× Pump.fun-Startphase · 10× zu wenig Liquidität · 5× zu wenig Volumen · 4× keine Website/Socials · 3× nicht jagen · 2× zu ",
+   ""
+  ],
+  [
+   1798469361011,
+   "FILTER",
+   "CASH",
+   "echter Handel (Score 97, 15 echte Käufer) – aber (hart): Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled; größter Halter besitzt 59%; Top-10-Halter 78%",
+   ""
+  ],
+  [
+   1798469330171,
+   "INFO",
+   "–",
+   "Scan: 130 frische Coins · 0 mit Kaufsignal · aussortiert: 63× zu alt · 24× Liquidität zu dünn · 13× Pump.fun-Startphase · 10× zu wenig Liquidität · 5× zu wenig Volumen · 4× keine Website/Socials · 2× nicht jagen · 2× zu ",
+   ""
+  ],
+  [
+   1798469202200,
+   "FILTER",
+   "SPCX",
+   "Volumen-Spike 3.3×, Kaufdruck 68% – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze ",
+   ""
+  ],
   [
    1798469020747,
    "INFO",
@@ -357,41 +392,6 @@
    "INFO",
    "–",
    "Scan: 133 frische Coins · 1 mit Kaufsignal · aussortiert: 61× zu alt · 25× Liquidität zu dünn · 13× Pump.fun-Startphase · 12× zu wenig Liquidität · 11× zu wenig Volumen · 3× keine Website/Socials · 2× nicht jagen · 2× Ve",
-   ""
-  ],
-  [
-   1798467490060,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → heiß (normaler Betrieb)",
-   ""
-  ],
-  [
-   1798467211985,
-   "FILTER",
-   "SPCX",
-   " – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled",
-   ""
-  ],
-  [
-   1798467180527,
-   "INFO",
-   "–",
-   "Scan: 122 frische Coins · 0 mit Kaufsignal · aussortiert: 53× zu alt · 22× Liquidität zu dünn · 13× Pump.fun-Startphase · 12× zu wenig Liquidität · 9× zu wenig Volumen · 3× keine Website/Socials · 2× Fake-Handel · 2× zu ",
-   ""
-  ],
-  [
-   1798466911503,
-   "FILTER",
-   "CASH",
-   "65 Netto-Käufer, Kaufvol. 4.3× Verkauf – aber (hart): Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled; größter Halter besitzt 59%; Top-10-Halter 77%",
-   ""
-  ],
-  [
-   1798466871077,
-   "INFO",
-   "–",
-   "Scan: 135 frische Coins · 0 mit Kaufsignal · aussortiert: 64× zu alt · 28× Liquidität zu dünn · 14× Pump.fun-Startphase · 13× zu wenig Liquidität · 5× zu wenig Volumen · 3× keine Website/Socials · 1× zu jung · 1× Fake-Ha",
    ""
   ]
  ]
