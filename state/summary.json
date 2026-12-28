@@ -1,5 +1,5 @@
 {
- "updated": 1798431182290,
+ "updated": 1798432384085,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -12,7 +12,7 @@
  "open": [],
  "last": [],
  "brain": {
-  "n": 12587,
+  "n": 12590,
   "acc": 71
  },
  "lage": "normal",
@@ -28,20 +28,20 @@
  "social": {
   "test": "CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
   "err": {
-   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-27T05:11:35.957Z\",\"path\":\"/coins/Dfh5DzRg",
+   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-28T01:00:41.480Z\",\"path\":\"/coins/5kaXfQUe",
    "public.api.bsky.app": "HTTP 403 <html><head><title>403 Forbidden</title><link href='//fonts.bunny.net/css?family"
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 5,
-   "api.bsky.app": 13,
-   "a.4cdn.org": 5
+   "api.coingecko.com": 7,
+   "api.bsky.app": 23,
+   "a.4cdn.org": 8
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 7,
+   "frontend-api-v3.pump.fun": 12,
    "public.api.bsky.app": 1
   },
-  "last": "pippin: kaum Erwähnungen"
+  "last": "PCT: 2 Bluesky-Beiträge/Std. (2 Leute)"
  },
  "tour": {
   "A": {
@@ -65,24 +65,24 @@
    "sum": -200.14453298157864
   },
   "A|E2": {
-   "n": 1173,
-   "w": 374,
-   "sum": -5394.151804893329
+   "n": 1175,
+   "w": 375,
+   "sum": -5396.2704457011505
   },
   "A|E3": {
-   "n": 1173,
-   "w": 377,
-   "sum": -5175.325803484812
+   "n": 1175,
+   "w": 378,
+   "sum": -5178.960071797042
   },
   "A|E4": {
-   "n": 1173,
-   "w": 308,
-   "sum": -3398.243696923135
+   "n": 1175,
+   "w": 310,
+   "sum": -3328.722396817758
   },
   "A|E5": {
-   "n": 1172,
-   "w": 312,
-   "sum": -4649.461241834437
+   "n": 1175,
+   "w": 313,
+   "sum": -4640.134582477813
   },
   "C|E3": {
    "n": 35,
@@ -100,9 +100,9 @@
    "sum": -37.3716843271093
   },
   "A|E1": {
-   "n": 1173,
-   "w": 320,
-   "sum": -4549.9553528245615
+   "n": 1175,
+   "w": 322,
+   "sum": -4482.690267151183
   },
   "C|E1": {
    "n": 35,
@@ -190,35 +190,168 @@
    "sum": -169.9587751042515
   }
  },
- "tourRunning": 1,
+ "tourRunning": 0,
  "sm": {
-  "wallets": 2563,
+  "wallets": 2504,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 72,
     "wins": 52,
-    "pnl": 18218167
+    "pnl": 18216702
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 50,
     "wins": 37,
-    "pnl": 5003083
+    "pnl": 5004149
    },
    {
     "a": "5HmfQs7eve8GSECKH7s6KS4PyLWDQZRp1hbnnvP9w822",
     "closed": 110,
     "wins": 87,
-    "pnl": 3448322
+    "pnl": 3458780
    }
   ]
  },
  "days": [],
- "shadows": 3,
- "scanned": 29890450,
+ "shadows": 6,
+ "scanned": 29906061,
  "log": [
+  [
+   1798432351974,
+   "INFO",
+   "–",
+   "Scan: 122 frische Coins · 0 mit Kaufsignal · aussortiert: 58× zu alt · 25× Liquidität zu dünn · 14× zu wenig Liquidität · 6× Pump.fun-Startphase · 6× zu wenig Volumen · 3× zu jung · 2× keine Website/Socials · 2× Verkaufs",
+   ""
+  ],
+  [
+   1798432350752,
+   "INFO",
+   "2027",
+   "Turnier A (Momentum): Scalp +8 −8.7% · Schnell +12 −11.2% · Nachziehen −11.2% · Standard +33.7% · Zeit 10 Min. +38.8% – am besten: Zeit 10 Min.",
+   ""
+  ],
+  [
+   1798432261136,
+   "INFO",
+   "pippin",
+   "Schatten-Trade ausgewertet: wäre −3.6% gewesen (aussortiert wegen Insider-Netzwerk erkannt, Setup „momentum+spike“, Gehirn schätzte 5%) – Gehirn lernt daraus",
+   ""
+  ],
+  [
+   1798432251619,
+   "FILTER",
+   "SPCX",
+   " – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled",
+   ""
+  ],
+  [
+   1798432220886,
+   "INFO",
+   "2027",
+   "Schatten-Trade ausgewertet: wäre +33.7% gewesen (aussortiert wegen zu wild: 14.8% Schwankung je Minute, Setup „buyers“, Gehirn schätzte 22%) – Gehirn lernt daraus",
+   ""
+  ],
+  [
+   1798432130950,
+   "INFO",
+   "PCT",
+   "Turnier A (Momentum): Scalp +8 +5.1% · Schnell +12 +9.1% · Standard +33.6% · Nachziehen +21.1% · Zeit 10 Min. +30.7% – am besten: Standard",
+   ""
+  ],
+  [
+   1798432090959,
+   "INFO",
+   "–",
+   "Marktlage wechselt: heiß → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1798432051531,
+   "INFO",
+   "–",
+   "Scan: 133 frische Coins · 1 mit Kaufsignal · aussortiert: 70× zu alt · 25× Liquidität zu dünn · 13× zu wenig Liquidität · 8× zu wenig Volumen · 5× Pump.fun-Startphase · 2× zu jung · 2× keine Website/Socials · 1× Entwickl",
+   ""
+  ],
+  [
+   1798432040795,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → heiß (normaler Betrieb)",
+   ""
+  ],
+  [
+   1798432000810,
+   "INFO",
+   "TESTNET",
+   "Turnier A (Momentum): Zeit 10 Min. +0.4% · Scalp +8 +5.1% · Standard +4.3% · Schnell +12 +4.3% · Nachziehen −0.6% – am besten: Scalp +8",
+   ""
+  ],
+  [
+   1798431920987,
+   "INFO",
+   "PCT",
+   "Schatten-Trade ausgewertet: wäre +33.6% gewesen (aussortiert wegen Insider-Netzwerk erkannt, Setup „buyers“, Gehirn schätzte 22%) – Gehirn lernt daraus",
+   ""
+  ],
+  [
+   1798431881096,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1798431860751,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1798431833658,
+   "FILTER",
+   "CASH",
+   " – aber (hart): Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled; größter Halter besitzt 59%; Top-10-Halter 78%",
+   ""
+  ],
+  [
+   1798431750877,
+   "INFO",
+   "–",
+   "Scan: 131 frische Coins · 1 mit Kaufsignal · aussortiert: 65× zu alt · 26× Liquidität zu dünn · 13× zu wenig Liquidität · 11× zu wenig Volumen · 5× Pump.fun-Startphase · 2× zu jung · 1× nicht jagen · 1× Entwickler hat 15",
+   ""
+  ],
+  [
+   1798431521093,
+   "INFO",
+   "–",
+   "Marktlage wechselt: heiß → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1798431510763,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → heiß (normaler Betrieb)",
+   ""
+  ],
+  [
+   1798431502342,
+   "FILTER",
+   "SPCX",
+   "Volumen-Spike 3.2×, Kaufdruck 61%, Trending bei Jupiter – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control En",
+   ""
+  ],
+  [
+   1798431450841,
+   "INFO",
+   "–",
+   "Scan: 127 frische Coins · 1 mit Kaufsignal · aussortiert: 62× zu alt · 28× Liquidität zu dünn · 12× zu wenig Liquidität · 8× zu wenig Volumen · 6× Pump.fun-Startphase · 2× nicht jagen · 2× keine Website/Socials · 1× zu j",
+   ""
+  ],
   [
    1798431141613,
    "INFO",
@@ -259,139 +392,6 @@
    "INFO",
    "–",
    "Scan: 122 frische Coins · 0 mit Kaufsignal · aussortiert: 56× zu alt · 30× Liquidität zu dünn · 11× zu wenig Volumen · 11× zu wenig Liquidität · 5× Pump.fun-Startphase · 3× zu jung · 2× keine Website/Socials · 1× Entwick",
-   ""
-  ],
-  [
-   1798430258566,
-   "INFO",
-   "–",
-   "Vortraining fertig: 138 Lernbeispiele aus 13 Coins (letzte 5 Std., mit Phantom-Kosten 2.9% je Trade) · 29% wären Gewinner gewesen, Ø −5.0% – Gehirn angepasst",
-   ""
-  ],
-  [
-   1798430231490,
-   "INFO",
-   "–",
-   "Scan: 122 frische Coins · 0 mit Kaufsignal · aussortiert: 57× zu alt · 30× Liquidität zu dünn · 12× zu wenig Liquidität · 8× zu wenig Volumen · 5× Pump.fun-Startphase · 4× zu jung · 2× keine Website/Socials · 1× Entwickl",
-   ""
-  ],
-  [
-   1798429959731,
-   "INFO",
-   "–",
-   "Social-Quellen: CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
-   ""
-  ],
-  [
-   1798429922127,
-   "INFO",
-   "–",
-   "Scan: 128 frische Coins · 0 mit Kaufsignal · aussortiert: 55× zu alt · 38× Liquidität zu dünn · 11× zu wenig Liquidität · 7× zu wenig Volumen · 6× Pump.fun-Startphase · 3× keine Website/Socials · 2× zu jung · 2× nicht ja",
-   ""
-  ],
-  [
-   1798429921277,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1798429920423,
-   "INFO",
-   "–",
-   "Bot gestartet (Testmodus, v17)",
-   ""
-  ],
-  [
-   1798429883889,
-   "INFO",
-   "–",
-   "Bot gestoppt",
-   ""
-  ],
-  [
-   1798429825408,
-   "INFO",
-   "Hedwig",
-   "Turnier A (Momentum): Zeit 10 Min. −1.9% · Scalp +8 −9.0% · Schnell +12 −10.5% · Nachziehen −11.2% · Standard −8.5% – am besten: Zeit 10 Min.",
-   ""
-  ],
-  [
-   1798429765599,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1798429635407,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1798429576127,
-   "INFO",
-   "–",
-   "Scan: 123 frische Coins · 1 mit Kaufsignal · aussortiert: 57× zu alt · 30× Liquidität zu dünn · 10× zu wenig Liquidität · 9× zu wenig Volumen · 6× Pump.fun-Startphase · 3× keine Website/Socials · 2× zu jung · 1× Fake-Han",
-   ""
-  ],
-  [
-   1798429575399,
-   "INFO",
-   "Hedwig",
-   "Schatten-Trade ausgewertet: wäre −9.3% gewesen (aussortiert wegen Insider-Netzwerk erkannt, Setup „sonstige“, Gehirn schätzte 22%) – Gehirn lernt daraus",
-   ""
-  ],
-  [
-   1798429275876,
-   "INFO",
-   "–",
-   "Scan: 120 frische Coins · 0 mit Kaufsignal · aussortiert: 49× zu alt · 29× Liquidität zu dünn · 12× zu wenig Volumen · 12× zu wenig Liquidität · 6× Pump.fun-Startphase · 4× keine Website/Socials · 3× zu jung · 1× Fake-Ha",
-   ""
-  ],
-  [
-   1798429195424,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1798429105394,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1798428966480,
-   "INFO",
-   "–",
-   "Scan: 116 frische Coins · 0 mit Kaufsignal · aussortiert: 53× zu alt · 26× Liquidität zu dünn · 11× zu wenig Liquidität · 10× zu wenig Volumen · 6× Pump.fun-Startphase · 3× zu jung · 3× keine Website/Socials · 1× Fake-Ha",
-   ""
-  ],
-  [
-   1798428665500,
-   "INFO",
-   "–",
-   "Scan: 125 frische Coins · 0 mit Kaufsignal · aussortiert: 57× zu alt · 26× Liquidität zu dünn · 13× zu wenig Volumen · 11× zu wenig Liquidität · 6× Pump.fun-Startphase · 4× keine Website/Socials · 3× zu jung · 2× Fake-Ha",
-   ""
-  ],
-  [
-   1798428415407,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1798428356150,
-   "INFO",
-   "–",
-   "Scan: 129 frische Coins · 0 mit Kaufsignal · aussortiert: 62× zu alt · 27× Liquidität zu dünn · 15× zu wenig Volumen · 9× zu wenig Liquidität · 6× Pump.fun-Startphase · 3× keine Website/Socials · 2× nicht jagen · 1× zu j",
    ""
   ]
  ]
