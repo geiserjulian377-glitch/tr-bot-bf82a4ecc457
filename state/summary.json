@@ -1,5 +1,5 @@
 {
- "updated": 1798541387376,
+ "updated": 1798542589297,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -15,7 +15,7 @@
   "n": 13103,
   "acc": 71
  },
- "lage": "normal",
+ "lage": "kalt",
  "tune": null,
  "minProb": 58,
  "rt": {
@@ -33,15 +33,15 @@
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 12,
-   "api.bsky.app": 37,
-   "a.4cdn.org": 12
+   "api.coingecko.com": 13,
+   "api.bsky.app": 39,
+   "a.4cdn.org": 13
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 19,
+   "frontend-api-v3.pump.fun": 20,
    "public.api.bsky.app": 1
   },
-  "last": "QUANT: 9 Bluesky-Beiträge/Std. (9 Leute)"
+  "last": "QUANT: 8 Bluesky-Beiträge/Std. (8 Leute)"
  },
  "tour": {
   "A": {
@@ -192,33 +192,68 @@
  },
  "tourRunning": 0,
  "sm": {
-  "wallets": 2701,
+  "wallets": 2702,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 72,
     "wins": 50,
-    "pnl": 18143574
+    "pnl": 18110452
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 50,
     "wins": 37,
-    "pnl": 5212170
+    "pnl": 5246060
    },
    {
     "a": "5HmfQs7eve8GSECKH7s6KS4PyLWDQZRp1hbnnvP9w822",
     "closed": 114,
     "wins": 89,
-    "pnl": 3437407
+    "pnl": 3440027
    }
   ]
  },
  "days": [],
  "shadows": 3,
- "scanned": 31303798,
+ "scanned": 31319383,
  "log": [
+  [
+   1798542381225,
+   "INFO",
+   "–",
+   "Scan: 127 frische Coins · 0 mit Kaufsignal · aussortiert: 61× zu alt · 29× Liquidität zu dünn · 11× zu wenig Liquidität · 10× Pump.fun-Startphase · 9× zu wenig Volumen · 2× keine Website/Socials · 1× zu jung · 1× Entwick",
+   ""
+  ],
+  [
+   1798542080590,
+   "INFO",
+   "–",
+   "Scan: 131 frische Coins · 0 mit Kaufsignal · aussortiert: 62× zu alt · 32× Liquidität zu dünn · 11× Pump.fun-Startphase · 11× zu wenig Liquidität · 8× zu wenig Volumen · 2× keine Website/Socials · 1× zu jung · 1× nicht j",
+   ""
+  ],
+  [
+   1798541770860,
+   "INFO",
+   "–",
+   "Scan: 136 frische Coins · 0 mit Kaufsignal · aussortiert: 71× zu alt · 25× Liquidität zu dünn · 14× zu wenig Volumen · 11× Pump.fun-Startphase · 9× zu wenig Liquidität · 2× keine Website/Socials · 1× zu jung · 1× Verkauf",
+   ""
+  ],
+  [
+   1798541461908,
+   "INFO",
+   "–",
+   "Scan: 128 frische Coins · 0 mit Kaufsignal · aussortiert: 66× zu alt · 26× Liquidität zu dünn · 10× Pump.fun-Startphase · 10× zu wenig Liquidität · 9× zu wenig Volumen · 2× keine Website/Socials · 1× zu jung · 1× nicht j",
+   ""
+  ],
+  [
+   1798541440145,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
   [
    1798541260141,
    "INFO",
@@ -357,41 +392,6 @@
    "INFO",
    "–",
    "Scan: 129 frische Coins · 1 mit Kaufsignal · aussortiert: 65× zu alt · 24× Liquidität zu dünn · 13× zu wenig Volumen · 12× zu wenig Liquidität · 9× Pump.fun-Startphase · 1× zu jung · 1× Entwickler hat 8988 Coins erstellt",
-   ""
-  ],
-  [
-   1798538590398,
-   "INFO",
-   "CLANK",
-   "Turnier A (Momentum): Scalp +8 −9.4% · Schnell +12 −10.4% · Standard −20.0% · Zeit 10 Min. −20.0% · Nachziehen −20.0% – am besten: Scalp +8",
-   ""
-  ],
-  [
-   1798538391161,
-   "INFO",
-   "–",
-   "Scan: 129 frische Coins · 1 mit Kaufsignal · aussortiert: 67× zu alt · 25× Liquidität zu dünn · 12× zu wenig Liquidität · 10× zu wenig Volumen · 9× Pump.fun-Startphase · 1× zu jung · 1× nicht jagen · 1× Entwickler hat 16",
-   ""
-  ],
-  [
-   1798538090722,
-   "INFO",
-   "–",
-   "Scan: 138 frische Coins · 1 mit Kaufsignal · aussortiert: 70× zu alt · 27× Liquidität zu dünn · 13× zu wenig Volumen · 12× zu wenig Liquidität · 9× Pump.fun-Startphase · 2× Liquidität fällt · 2× keine Website/Socials · 1",
-   ""
-  ],
-  [
-   1798537790648,
-   "INFO",
-   "–",
-   "Scan: 132 frische Coins · 1 mit Kaufsignal · aussortiert: 63× zu alt · 32× Liquidität zu dünn · 11× zu wenig Liquidität · 10× zu wenig Volumen · 9× Pump.fun-Startphase · 2× Liquidität fällt · 2× keine Website/Socials · 1",
-   ""
-  ],
-  [
-   1798537740149,
-   "INFO",
-   "–",
-   "Marktlage wechselt: heiß → normal (normaler Betrieb)",
    ""
   ]
  ]
