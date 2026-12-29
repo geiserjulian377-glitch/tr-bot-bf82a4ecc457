@@ -1,5 +1,5 @@
 {
- "updated": 1798528738600,
+ "updated": 1798529283428,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -15,7 +15,7 @@
   "n": 13053,
   "acc": 71
  },
- "lage": "gefährlich",
+ "lage": "kalt",
  "tune": null,
  "minProb": 58,
  "rt": {
@@ -33,12 +33,12 @@
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 12,
-   "api.bsky.app": 23,
-   "a.4cdn.org": 12
+   "api.coingecko.com": 13,
+   "api.bsky.app": 25,
+   "a.4cdn.org": 13
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 12,
+   "frontend-api-v3.pump.fun": 13,
    "public.api.bsky.app": 1
   },
   "last": "CLANK: 1 Bluesky-Beiträge/Std. (1 Leute)"
@@ -192,33 +192,82 @@
  },
  "tourRunning": 0,
  "sm": {
-  "wallets": 2589,
+  "wallets": 2534,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 72,
     "wins": 50,
-    "pnl": 18121982
+    "pnl": 18133798
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 50,
     "wins": 37,
-    "pnl": 5230299
+    "pnl": 5231826
    },
    {
     "a": "5HmfQs7eve8GSECKH7s6KS4PyLWDQZRp1hbnnvP9w822",
     "closed": 114,
     "wins": 88,
-    "pnl": 3419269
+    "pnl": 3424334
    }
   ]
  },
  "days": [],
  "shadows": 7,
- "scanned": 31138653,
+ "scanned": 31145863,
  "log": [
+  [
+   1798529280368,
+   "INFO",
+   "–",
+   "Bot gestoppt",
+   ""
+  ],
+  [
+   1798529221922,
+   "INFO",
+   "–",
+   "Scan: 130 frische Coins · 0 mit Kaufsignal · aussortiert: 66× zu alt · 23× Liquidität zu dünn · 14× zu wenig Liquidität · 12× zu wenig Volumen · 5× Pump.fun-Startphase · 2× keine Website/Socials · 1× zu jung · 1× Liquidi",
+   ""
+  ],
+  [
+   1798529180881,
+   "INFO",
+   "–",
+   "Marktlage wechselt: gefährlich → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1798529170905,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → gefährlich (keine Käufe)",
+   ""
+  ],
+  [
+   1798529142320,
+   "FILTER",
+   "SPCX",
+   " – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled",
+   ""
+  ],
+  [
+   1798528921670,
+   "INFO",
+   "–",
+   "Scan: 136 frische Coins · 1 mit Kaufsignal · aussortiert: 81× zu alt · 17× Liquidität zu dünn · 13× zu wenig Liquidität · 10× zu wenig Volumen · 5× Pump.fun-Startphase · 2× Liquidität fällt · 2× keine Website/Socials · 1",
+   ""
+  ],
+  [
+   1798528741211,
+   "INFO",
+   "–",
+   "Marktlage wechselt: gefährlich → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
   [
    1798528730790,
    "INFO",
@@ -343,55 +392,6 @@
    "INFO",
    "–",
    "Scan: 133 frische Coins · 1 mit Kaufsignal · aussortiert: 71× zu alt · 22× Liquidität zu dünn · 15× zu wenig Liquidität · 12× zu wenig Volumen · 4× Pump.fun-Startphase · 2× Liquidität fällt · 2× keine Website/Socials · 1",
-   ""
-  ],
-  [
-   1798526163686,
-   "INFO",
-   "–",
-   "Scan: 128 frische Coins · 0 mit Kaufsignal · aussortiert: 61× zu alt · 27× Liquidität zu dünn · 14× zu wenig Liquidität · 12× zu wenig Volumen · 4× Pump.fun-Startphase · 3× Liquidität fällt · 2× zu jung · 2× keine Websit",
-   ""
-  ],
-  [
-   1798525871542,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1798525852371,
-   "INFO",
-   "–",
-   "Scan: 140 frische Coins · 0 mit Kaufsignal · aussortiert: 72× zu alt · 27× Liquidität zu dünn · 13× zu wenig Liquidität · 13× zu wenig Volumen · 4× Pump.fun-Startphase · 3× keine Website/Socials · 2× zu jung · 1× nicht j",
-   ""
-  ],
-  [
-   1798525740885,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1798525710758,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1798525691164,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1798525551297,
-   "INFO",
-   "–",
-   "Scan: 134 frische Coins · 1 mit Kaufsignal · aussortiert: 69× zu alt · 24× Liquidität zu dünn · 12× zu wenig Volumen · 11× zu wenig Liquidität · 4× Pump.fun-Startphase · 4× zu jung · 3× nicht jagen · 3× keine Website/Soc",
    ""
   ]
  ]
