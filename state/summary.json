@@ -1,5 +1,5 @@
 {
- "updated": 1798527536604,
+ "updated": 1798528738600,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -15,7 +15,7 @@
   "n": 13053,
   "acc": 71
  },
- "lage": "kalt",
+ "lage": "gefährlich",
  "tune": null,
  "minProb": 58,
  "rt": {
@@ -33,15 +33,15 @@
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 10,
-   "api.bsky.app": 19,
-   "a.4cdn.org": 10
+   "api.coingecko.com": 12,
+   "api.bsky.app": 23,
+   "a.4cdn.org": 12
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 10,
+   "frontend-api-v3.pump.fun": 12,
    "public.api.bsky.app": 1
   },
-  "last": "CLANK: 2 Bluesky-Beiträge/Std. (2 Leute)"
+  "last": "CLANK: 1 Bluesky-Beiträge/Std. (1 Leute)"
  },
  "tour": {
   "A": {
@@ -192,33 +192,110 @@
  },
  "tourRunning": 0,
  "sm": {
-  "wallets": 2628,
+  "wallets": 2589,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 72,
     "wins": 50,
-    "pnl": 18098499
+    "pnl": 18121982
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 50,
     "wins": 37,
-    "pnl": 5230343
+    "pnl": 5230299
    },
    {
     "a": "5HmfQs7eve8GSECKH7s6KS4PyLWDQZRp1hbnnvP9w822",
     "closed": 114,
     "wins": 88,
-    "pnl": 3415939
+    "pnl": 3419269
    }
   ]
  },
  "days": [],
  "shadows": 7,
- "scanned": 31122420,
+ "scanned": 31138653,
  "log": [
+  [
+   1798528730790,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → gefährlich (keine Käufe)",
+   ""
+  ],
+  [
+   1798528611640,
+   "INFO",
+   "–",
+   "Scan: 139 frische Coins · 0 mit Kaufsignal · aussortiert: 74× zu alt · 25× Liquidität zu dünn · 15× zu wenig Liquidität · 12× zu wenig Volumen · 4× Pump.fun-Startphase · 2× nicht jagen · 1× Entwickler hat 4623 Coins erst",
+   ""
+  ],
+  [
+   1798528533542,
+   "FILTER",
+   "SPCX",
+   " – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled",
+   ""
+  ],
+  [
+   1798528310956,
+   "INFO",
+   "–",
+   "Scan: 132 frische Coins · 0 mit Kaufsignal · aussortiert: 70× zu alt · 24× Liquidität zu dünn · 13× zu wenig Liquidität · 10× zu wenig Volumen · 4× Pump.fun-Startphase · 2× Liquidität fällt · 2× keine Website/Socials · 1",
+   ""
+  ],
+  [
+   1798528120856,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1798528090755,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1798528030819,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1798528010880,
+   "INFO",
+   "–",
+   "Scan: 132 frische Coins · 0 mit Kaufsignal · aussortiert: 67× zu alt · 27× Liquidität zu dünn · 14× zu wenig Liquidität · 10× zu wenig Volumen · 4× Pump.fun-Startphase · 3× keine Website/Socials · 1× nicht jagen · 1× Ent",
+   ""
+  ],
+  [
+   1798527903161,
+   "FILTER",
+   "SPCX",
+   "Volumen-Spike 11.7×, Kaufdruck 61%, Trending bei Jupiter, 344 Netto-Käufer, Kaufvol. 1.3× Verkauf – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority s",
+   ""
+  ],
+  [
+   1798527791354,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1798527702854,
+   "INFO",
+   "–",
+   "Scan: 134 frische Coins · 0 mit Kaufsignal · aussortiert: 64× zu alt · 30× Liquidität zu dünn · 15× zu wenig Liquidität · 11× zu wenig Volumen · 5× Pump.fun-Startphase · 3× keine Website/Socials · 1× Liquidität fällt · 1",
+   ""
+  ],
   [
    1798527401199,
    "INFO",
@@ -315,83 +392,6 @@
    "INFO",
    "–",
    "Scan: 134 frische Coins · 1 mit Kaufsignal · aussortiert: 69× zu alt · 24× Liquidität zu dünn · 12× zu wenig Volumen · 11× zu wenig Liquidität · 4× Pump.fun-Startphase · 4× zu jung · 3× nicht jagen · 3× keine Website/Soc",
-   ""
-  ],
-  [
-   1798525280800,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1798525241926,
-   "INFO",
-   "–",
-   "Scan: 137 frische Coins · 1 mit Kaufsignal · aussortiert: 72× zu alt · 27× Liquidität zu dünn · 12× zu wenig Liquidität · 9× zu wenig Volumen · 5× Pump.fun-Startphase · 3× zu jung · 2× keine Website/Socials · 1× Entwickl",
-   ""
-  ],
-  [
-   1798525150785,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1798524941531,
-   "INFO",
-   "–",
-   "Scan: 135 frische Coins · 0 mit Kaufsignal · aussortiert: 69× zu alt · 26× Liquidität zu dünn · 11× zu wenig Volumen · 11× zu wenig Liquidität · 5× Pump.fun-Startphase · 3× zu jung · 3× keine Website/Socials · 1× Entwick",
-   ""
-  ],
-  [
-   1798524631781,
-   "INFO",
-   "–",
-   "Scan: 138 frische Coins · 0 mit Kaufsignal · aussortiert: 72× zu alt · 25× Liquidität zu dünn · 13× zu wenig Volumen · 12× zu wenig Liquidität · 5× Pump.fun-Startphase · 3× zu jung · 3× keine Website/Socials · 2× nicht j",
-   ""
-  ],
-  [
-   1798524331123,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1798524321651,
-   "INFO",
-   "–",
-   "Scan: 139 frische Coins · 0 mit Kaufsignal · aussortiert: 73× zu alt · 24× Liquidität zu dünn · 12× zu wenig Liquidität · 11× zu wenig Volumen · 9× Pump.fun-Startphase · 3× keine Website/Socials · 2× nicht jagen · 1× Ent",
-   ""
-  ],
-  [
-   1798524300777,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1798524239873,
-   "INFO",
-   "–",
-   "Vortraining fertig: 139 Lernbeispiele aus 14 Coins (letzte 5 Std., mit Phantom-Kosten 2.9% je Trade) · 47% wären Gewinner gewesen, Ø +1.6% – Gehirn angepasst",
-   ""
-  ],
-  [
-   1798524130919,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1798524060950,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
    ""
   ]
  ]
