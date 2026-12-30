@@ -1,5 +1,5 @@
 {
- "updated": 1798668353791,
+ "updated": 1798668442415,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -12,7 +12,7 @@
  "open": [],
  "last": [],
  "brain": {
-  "n": 13719,
+  "n": 13720,
   "acc": 70
  },
  "lage": "normal",
@@ -21,27 +21,27 @@
  "rt": {
   "key": true,
   "jup": true,
-  "jupFails": 1,
+  "jupFails": 0,
   "note": "",
   "updates": 0
  },
  "social": {
   "test": "CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
   "err": {
-   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-30T13:17:17.992Z\",\"path\":\"/coins/7LpRAe2e",
+   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-30T21:40:06.344Z\",\"path\":\"/coins/Gug9hFh8",
    "public.api.bsky.app": "HTTP 403 <html><head><title>403 Forbidden</title><link href='//fonts.bunny.net/css?family"
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 16,
-   "api.bsky.app": 57,
-   "a.4cdn.org": 18
+   "api.coingecko.com": 2,
+   "api.bsky.app": 3,
+   "a.4cdn.org": 2
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 28,
+   "frontend-api-v3.pump.fun": 2,
    "public.api.bsky.app": 1
   },
-  "last": "MM: 50 Bluesky-Beiträge/Std. (41 Leute)"
+  "last": "three: 50 Bluesky-Beiträge/Std. (49 Leute)"
  },
  "tour": {
   "A": {
@@ -192,7 +192,7 @@
  },
  "tourRunning": 1,
  "sm": {
-  "wallets": 2675,
+  "wallets": 2773,
   "smart": 60,
   "top": [
    {
@@ -216,9 +216,30 @@
   ]
  },
  "days": [],
- "shadows": 6,
- "scanned": 33000217,
+ "shadows": 7,
+ "scanned": 33001021,
  "log": [
+  [
+   1798668421849,
+   "INFO",
+   "–",
+   "Social-Quellen: CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
+   ""
+  ],
+  [
+   1798668392605,
+   "INFO",
+   "CASH",
+   "Schatten-Trade ausgewertet: wäre −2.9% gewesen (aussortiert wegen hart: Gefahr: Mint Authority still enabled, Setup „spike“, Gehirn schätzte 5%) – Gehirn lernt daraus",
+   ""
+  ],
+  [
+   1798668382321,
+   "INFO",
+   "–",
+   "Bot gestartet (Testmodus, v17)",
+   ""
+  ],
   [
    1798668350748,
    "INFO",
@@ -371,27 +392,6 @@
    "INFO",
    "–",
    "Scan: 127 frische Coins · 0 mit Kaufsignal · aussortiert: 48× zu alt · 31× Liquidität zu dünn · 20× zu wenig Liquidität · 6× Pump.fun-Startphase · 5× keine Website/Socials · 4× zu jung · 3× Liquidität fällt · 3× zu wenig",
-   ""
-  ],
-  [
-   1798666583416,
-   "FILTER",
-   "CASH",
-   "Volumen-Spike 11.3×, 101 Netto-Käufer, Kaufvol. 8.7× Verkauf – aber (hart): Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still enabled; größter Halter besitzt 59%; Top",
-   ""
-  ],
-  [
-   1798666384330,
-   "FILTER",
-   "SPCX",
-   "echter Handel (Score 94, 38 echte Käufer) – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr:",
-   ""
-  ],
-  [
-   1798666373152,
-   "FILTER",
-   "Pnut ",
-   "Trending bei Jupiter – aber (hart): Top-10-Halter 64%",
    ""
   ]
  ]
