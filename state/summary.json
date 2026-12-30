@@ -1,5 +1,5 @@
 {
- "updated": 1798608767675,
+ "updated": 1798608861677,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -12,7 +12,7 @@
  "open": [],
  "last": [],
  "brain": {
-  "n": 13462,
+  "n": 13463,
   "acc": 71
  },
  "lage": "heiß",
@@ -28,20 +28,20 @@
  "social": {
   "test": "CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
   "err": {
-   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-30T00:34:01.756Z\",\"path\":\"/coins/BTRjU8Z8",
+   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-30T04:21:33.529Z\",\"path\":\"/coins/5QzSz4Cw",
    "public.api.bsky.app": "HTTP 403 <html><head><title>403 Forbidden</title><link href='//fonts.bunny.net/css?family"
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 11,
-   "api.bsky.app": 37,
-   "a.4cdn.org": 14
+   "api.coingecko.com": 1,
+   "api.bsky.app": 1,
+   "a.4cdn.org": 1
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 14,
+   "frontend-api-v3.pump.fun": 1,
    "public.api.bsky.app": 1
   },
-  "last": "QUINNIE: kaum Erwähnungen"
+  "last": ""
  },
  "tour": {
   "A": {
@@ -100,9 +100,9 @@
    "sum": -61.51613696463171
   },
   "A|E1": {
-   "n": 1255,
-   "w": 349,
-   "sum": -4775.690846575777
+   "n": 1256,
+   "w": 350,
+   "sum": -4735.297620194316
   },
   "C|E1": {
    "n": 37,
@@ -192,33 +192,61 @@
  },
  "tourRunning": 2,
  "sm": {
-  "wallets": 2945,
+  "wallets": 2564,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 72,
     "wins": 52,
-    "pnl": 19329165
+    "pnl": 19327056
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 51,
     "wins": 35,
-    "pnl": 5222895
+    "pnl": 5220276
    },
    {
     "a": "5HmfQs7eve8GSECKH7s6KS4PyLWDQZRp1hbnnvP9w822",
     "closed": 116,
-    "wins": 92,
-    "pnl": 3625892
+    "wins": 93,
+    "pnl": 3630499
    }
   ]
  },
  "days": [],
  "shadows": 6,
- "scanned": 32178448,
+ "scanned": 32179264,
  "log": [
+  [
+   1798608840864,
+   "INFO",
+   "–",
+   "Social-Quellen: CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
+   ""
+  ],
+  [
+   1798608802946,
+   "INFO",
+   "–",
+   "Scan: 136 frische Coins · 0 mit Kaufsignal · aussortiert: 56× zu alt · 29× Liquidität zu dünn · 18× zu wenig Liquidität · 12× zu wenig Volumen · 9× Pump.fun-Startphase · 3× nicht jagen · 2× Entwickler hat 69 Coins erstel",
+   ""
+  ],
+  [
+   1798608802327,
+   "INFO",
+   "AINN",
+   "Schatten-Trade ausgewertet: wäre +33.4% gewesen (aussortiert wegen Insider-Netzwerk erkannt, Setup „sonstige“, Gehirn schätzte 19%) – Gehirn lernt daraus",
+   ""
+  ],
+  [
+   1798608801569,
+   "INFO",
+   "–",
+   "Bot gestartet (Testmodus, v17)",
+   ""
+  ],
   [
    1798608764621,
    "INFO",
@@ -364,34 +392,6 @@
    "INFO",
    "–",
    "Scan: 148 frische Coins · 1 mit Kaufsignal · aussortiert: 78× zu alt · 24× Liquidität zu dünn · 18× zu wenig Liquidität · 9× zu wenig Volumen · 6× Pump.fun-Startphase · 4× zu jung · 2× Entwickler hat 69 Coins erstellt (S",
-   ""
-  ],
-  [
-   1798605919887,
-   "FILTER",
-   "SPCX",
-   "Volumen-Spike 2.7× – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority still",
-   ""
-  ],
-  [
-   1798605916209,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1798605906069,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1798605826060,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
    ""
   ]
  ]
