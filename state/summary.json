@@ -1,5 +1,5 @@
 {
- "updated": 1798628644732,
+ "updated": 1798628760875,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -12,7 +12,7 @@
  "open": [],
  "last": [],
  "brain": {
-  "n": 13523,
+  "n": 13544,
   "acc": 71
  },
  "lage": "normal",
@@ -21,27 +21,27 @@
  "rt": {
   "key": true,
   "jup": true,
-  "jupFails": 1,
+  "jupFails": 0,
   "note": "",
   "updates": 0
  },
  "social": {
   "test": "CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
   "err": {
-   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-30T04:44:33.331Z\",\"path\":\"/coins/kYviW4zc",
+   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-29T11:31:24.563Z\",\"path\":\"/coins/ARgk5Mst",
    "public.api.bsky.app": "HTTP 403 <html><head><title>403 Forbidden</title><link href='//fonts.bunny.net/css?family"
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 12,
-   "api.bsky.app": 37,
-   "a.4cdn.org": 17
+   "api.coingecko.com": 1,
+   "api.bsky.app": 1,
+   "a.4cdn.org": 1
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 19,
+   "frontend-api-v3.pump.fun": 1,
    "public.api.bsky.app": 1
   },
-  "last": "AINN: kaum Erwähnungen"
+  "last": ""
  },
  "tour": {
   "A": {
@@ -192,33 +192,54 @@
  },
  "tourRunning": 0,
  "sm": {
-  "wallets": 2824,
+  "wallets": 2561,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 72,
     "wins": 51,
-    "pnl": 19317462
+    "pnl": 19313758
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 51,
     "wins": 35,
-    "pnl": 5234027
+    "pnl": 5245596
    },
    {
     "a": "5HmfQs7eve8GSECKH7s6KS4PyLWDQZRp1hbnnvP9w822",
     "closed": 117,
     "wins": 94,
-    "pnl": 3632531
+    "pnl": 3633450
    }
   ]
  },
  "days": [],
  "shadows": 6,
- "scanned": 32450915,
+ "scanned": 32451755,
  "log": [
+  [
+   1798628740355,
+   "INFO",
+   "–",
+   "Social-Quellen: CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
+   ""
+  ],
+  [
+   1798628702809,
+   "INFO",
+   "–",
+   "Scan: 140 frische Coins · 0 mit Kaufsignal · aussortiert: 55× zu alt · 31× Liquidität zu dünn · 25× zu wenig Liquidität · 10× Pump.fun-Startphase · 10× zu wenig Volumen · 2× zu jung · 1× Entwickler hat 643 Coins erstellt",
+   ""
+  ],
+  [
+   1798628700714,
+   "INFO",
+   "–",
+   "Bot gestartet (Testmodus, v17)",
+   ""
+  ],
   [
    1798628641692,
    "INFO",
@@ -371,27 +392,6 @@
    "INFO",
    "–",
    "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1798627423749,
-   "INFO",
-   "–",
-   "Scan: 132 frische Coins · 0 mit Kaufsignal · aussortiert: 55× zu alt · 26× Liquidität zu dünn · 25× zu wenig Liquidität · 10× Pump.fun-Startphase · 7× zu wenig Volumen · 1× zu jung · 1× Entwickler hat 643 Coins erstellt ",
-   ""
-  ],
-  [
-   1798627213038,
-   "INFO",
-   "QUINNIE",
-   "Schatten-Trade ausgewertet: wäre +5.4% gewesen (Setup „sonstige“, Gehirn schätzte 28%) – Gehirn lernt daraus",
-   ""
-  ],
-  [
-   1798627114316,
-   "INFO",
-   "–",
-   "Scan: 132 frische Coins · 0 mit Kaufsignal · aussortiert: 51× zu alt · 27× Liquidität zu dünn · 26× zu wenig Liquidität · 10× Pump.fun-Startphase · 8× zu wenig Volumen · 1× zu jung · 1× nicht jagen · 1× Entwickler hat 69",
    ""
   ]
  ]
