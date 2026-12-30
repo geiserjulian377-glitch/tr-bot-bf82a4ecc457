@@ -1,5 +1,5 @@
 {
- "updated": 1798637178750,
+ "updated": 1798638380446,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -12,7 +12,7 @@
  "open": [],
  "last": [],
  "brain": {
-  "n": 13593,
+  "n": 13594,
   "acc": 70
  },
  "lage": "normal",
@@ -28,20 +28,20 @@
  "social": {
   "test": "CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
   "err": {
-   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-30T12:36:56.298Z\",\"path\":\"/coins/J4CtARAR",
+   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-30T00:34:01.756Z\",\"path\":\"/coins/BTRjU8Z8",
    "public.api.bsky.app": "HTTP 403 <html><head><title>403 Forbidden</title><link href='//fonts.bunny.net/css?family"
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 2,
-   "api.bsky.app": 5,
-   "a.4cdn.org": 2
+   "api.coingecko.com": 4,
+   "api.bsky.app": 13,
+   "a.4cdn.org": 4
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 1,
+   "frontend-api-v3.pump.fun": 2,
    "public.api.bsky.app": 1
   },
-  "last": "POPCAT: kaum Erwähnungen"
+  "last": "BOME: 1 Bluesky-Beiträge/Std. (1 Leute)"
  },
  "tour": {
   "A": {
@@ -120,19 +120,19 @@
    "sum": -168.5343226799342
   },
   "E|E3": {
-   "n": 80,
+   "n": 81,
    "w": 18,
-   "sum": -181.73174204284092
+   "sum": -184.78592706486734
   },
   "E|E1": {
-   "n": 80,
+   "n": 81,
    "w": 14,
-   "sum": -208.004993744415
+   "sum": -210.8389144492608
   },
   "E|E2": {
-   "n": 80,
+   "n": 81,
    "w": 16,
-   "sum": -215.16599383865693
+   "sum": -217.99991454350274
   },
   "E|E5": {
    "n": 80,
@@ -192,33 +192,68 @@
  },
  "tourRunning": 1,
  "sm": {
-  "wallets": 2724,
+  "wallets": 2669,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 72,
     "wins": 51,
-    "pnl": 19258573
+    "pnl": 19310136
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 51,
     "wins": 35,
-    "pnl": 5265653
+    "pnl": 5267471
    },
    {
     "a": "5HmfQs7eve8GSECKH7s6KS4PyLWDQZRp1hbnnvP9w822",
     "closed": 118,
     "wins": 96,
-    "pnl": 3626472
+    "pnl": 3639982
    }
   ]
  },
  "days": [],
- "shadows": 1,
- "scanned": 32567162,
+ "shadows": 2,
+ "scanned": 32583474,
  "log": [
+  [
+   1798638207581,
+   "INFO",
+   "–",
+   "Scan: 134 frische Coins · 0 mit Kaufsignal · aussortiert: 58× zu alt · 25× Liquidität zu dünn · 24× zu wenig Liquidität · 8× Pump.fun-Startphase · 8× zu wenig Volumen · 3× nicht jagen · 2× zu jung · 2× keine Website/Soci",
+   ""
+  ],
+  [
+   1798637907223,
+   "INFO",
+   "–",
+   "Scan: 135 frische Coins · 0 mit Kaufsignal · aussortiert: 59× zu alt · 26× Liquidität zu dünn · 25× zu wenig Liquidität · 8× Pump.fun-Startphase · 5× zu wenig Volumen · 2× zu jung · 2× nicht jagen · 1× Fake-Handel · 1× L",
+   ""
+  ],
+  [
+   1798637647129,
+   "INFO",
+   "POPCAT",
+   "Schatten-Trade ausgewertet: wäre −3.6% gewesen (aussortiert wegen Insider-Netzwerk erkannt, Setup „spike“, Gehirn schätzte 5%) – Gehirn lernt daraus",
+   ""
+  ],
+  [
+   1798637598175,
+   "INFO",
+   "–",
+   "Scan: 140 frische Coins · 0 mit Kaufsignal · aussortiert: 51× zu alt · 33× Liquidität zu dünn · 26× zu wenig Liquidität · 12× zu wenig Volumen · 8× Pump.fun-Startphase · 2× zu jung · 2× Fake-Handel · 2× Verkaufsdruck · 1",
+   ""
+  ],
+  [
+   1798637288195,
+   "INFO",
+   "–",
+   "Scan: 132 frische Coins · 0 mit Kaufsignal · aussortiert: 55× zu alt · 25× zu wenig Liquidität · 24× Liquidität zu dünn · 10× zu wenig Volumen · 7× Pump.fun-Startphase · 4× zu jung · 2× nicht jagen · 1× Fake-Handel · 1× ",
+   ""
+  ],
   [
    1798636987541,
    "INFO",
@@ -357,41 +392,6 @@
    "INFO",
    "–",
    "Scan: 137 frische Coins · 1 mit Kaufsignal · aussortiert: 54× zu alt · 31× Liquidität zu dünn · 26× zu wenig Liquidität · 10× Pump.fun-Startphase · 10× zu wenig Volumen · 2× keine Website/Socials · 1× zu wenig Netto-Käuf",
-   ""
-  ],
-  [
-   1798633602180,
-   "INFO",
-   "–",
-   "Scan: 135 frische Coins · 0 mit Kaufsignal · aussortiert: 56× zu alt · 26× zu wenig Liquidität · 23× Liquidität zu dünn · 15× zu wenig Volumen · 10× Pump.fun-Startphase · 2× keine Website/Socials · 1× Liquidität fällt · ",
-   ""
-  ],
-  [
-   1798633411035,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1798633381046,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1798633291685,
-   "INFO",
-   "–",
-   "Scan: 146 frische Coins · 0 mit Kaufsignal · aussortiert: 67× zu alt · 26× Liquidität zu dünn · 24× zu wenig Liquidität · 12× zu wenig Volumen · 10× Pump.fun-Startphase · 3× zu jung · 1× zu wenig Netto-Käufer · 1× Liquid",
-   ""
-  ],
-  [
-   1798633131039,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
    ""
   ]
  ]
