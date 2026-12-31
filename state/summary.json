@@ -1,5 +1,5 @@
 {
- "updated": 1798707572894,
+ "updated": 1798708117506,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -33,15 +33,15 @@
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 11,
-   "api.bsky.app": 45,
-   "a.4cdn.org": 16
+   "api.coingecko.com": 12,
+   "api.bsky.app": 51,
+   "a.4cdn.org": 17
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 16,
+   "frontend-api-v3.pump.fun": 18,
    "public.api.bsky.app": 1
   },
-  "last": "MM: 50 Bluesky-Beiträge/Std. (45 Leute)"
+  "last": "POPCAT: kaum Erwähnungen"
  },
  "tour": {
   "A": {
@@ -120,9 +120,9 @@
    "sum": -173.09832721433185
   },
   "E|E3": {
-   "n": 83,
+   "n": 84,
    "w": 19,
-   "sum": -182.28128121566704
+   "sum": -185.80812487348413
   },
   "E|E1": {
    "n": 83,
@@ -190,35 +190,84 @@
    "sum": -222.92782897017761
   }
  },
- "tourRunning": 1,
+ "tourRunning": 2,
  "sm": {
-  "wallets": 2543,
+  "wallets": 2614,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 72,
     "wins": 54,
-    "pnl": 19383321
+    "pnl": 19384851
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 51,
     "wins": 35,
-    "pnl": 5345348
+    "pnl": 5355082
    },
    {
     "a": "5HmfQs7eve8GSECKH7s6KS4PyLWDQZRp1hbnnvP9w822",
     "closed": 119,
     "wins": 97,
-    "pnl": 3695556
+    "pnl": 3696030
    }
   ]
  },
  "days": [],
  "shadows": 6,
- "scanned": 33527033,
+ "scanned": 33534262,
  "log": [
+  [
+   1798708114461,
+   "INFO",
+   "–",
+   "Bot gestoppt",
+   ""
+  ],
+  [
+   1798708006328,
+   "INFO",
+   "–",
+   "Scan: 131 frische Coins · 0 mit Kaufsignal · aussortiert: 57× zu alt · 23× Liquidität zu dünn · 20× zu wenig Liquidität · 13× zu wenig Volumen · 12× Pump.fun-Startphase · 3× zu jung · 2× Verkaufsdruck",
+   ""
+  ],
+  [
+   1798707856651,
+   "INFO",
+   "–",
+   "Marktlage wechselt: gefährlich → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1798707756329,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → gefährlich (keine Käufe)",
+   ""
+  ],
+  [
+   1798707706506,
+   "INFO",
+   "–",
+   "Marktlage wechselt: gefährlich → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1798707698323,
+   "INFO",
+   "–",
+   "Scan: 127 frische Coins · 2 mit Kaufsignal · aussortiert: 53× zu alt · 27× Liquidität zu dünn · 19× zu wenig Liquidität · 12× Pump.fun-Startphase · 11× zu wenig Volumen · 2× zu jung",
+   ""
+  ],
+  [
+   1798707616336,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → gefährlich (keine Käufe)",
+   ""
+  ],
   [
    1798707396849,
    "INFO",
@@ -343,55 +392,6 @@
    "INFO",
    "–",
    "Scan: 133 frische Coins · 0 mit Kaufsignal · aussortiert: 49× zu alt · 33× Liquidität zu dünn · 17× zu wenig Liquidität · 15× Pump.fun-Startphase · 11× zu wenig Volumen · 2× zu jung · 1× nicht jagen · 1× Halter springen ",
-   ""
-  ],
-  [
-   1798705486655,
-   "INFO",
-   "faucet",
-   "Turnier A (Momentum): Scalp +8 +5.1% · Schnell +12 +9.1% · Standard +33.4% · Zeit 10 Min. +41.6% · Nachziehen +48.9% – am besten: Nachziehen",
-   ""
-  ],
-  [
-   1798705217494,
-   "INFO",
-   "–",
-   "Scan: 135 frische Coins · 0 mit Kaufsignal · aussortiert: 49× zu alt · 30× Liquidität zu dünn · 18× zu wenig Liquidität · 16× zu wenig Volumen · 14× Pump.fun-Startphase · 2× zu jung · 2× nicht jagen · 1× Liquidität fällt",
-   ""
-  ],
-  [
-   1798704916924,
-   "INFO",
-   "–",
-   "Scan: 136 frische Coins · 0 mit Kaufsignal · aussortiert: 51× zu alt · 30× Liquidität zu dünn · 18× zu wenig Liquidität · 14× zu wenig Volumen · 12× Pump.fun-Startphase · 4× zu jung · 2× Liquidität fällt · 1× Entwickler ",
-   ""
-  ],
-  [
-   1798704698873,
-   "FILTER",
-   "PYUSD",
-   " – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Liquidität nur 0% gesperrt; nur 0 Halter",
-   ""
-  ],
-  [
-   1798704607595,
-   "INFO",
-   "–",
-   "Scan: 141 frische Coins · 0 mit Kaufsignal · aussortiert: 54× zu alt · 36× Liquidität zu dünn · 17× zu wenig Liquidität · 13× zu wenig Volumen · 12× Pump.fun-Startphase · 3× zu jung · 2× Liquidität fällt · 1× nicht jagen",
-   ""
-  ],
-  [
-   1798704596437,
-   "INFO",
-   "MM",
-   "Turnier B (Beruhigung): Scalp +8 −8.9% · Schnell +12 −10.0% · Nachziehen −11.3% · Zeit 10 Min. −11.5% · Standard −15.7% – am besten: Scalp +8",
-   ""
-  ],
-  [
-   1798704526467,
-   "INFO",
-   "MM",
-   "Turnier A (Momentum): Schnell +12 −10.3% · Scalp +8 −10.3% · Nachziehen −11.4% · Zeit 10 Min. −12.4% · Standard −15.7% – am besten: Schnell +12",
    ""
   ]
  ]
