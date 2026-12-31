@@ -1,5 +1,5 @@
 {
- "updated": 1798705169548,
+ "updated": 1798706371227,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -15,7 +15,7 @@
   "n": 13841,
   "acc": 70
  },
- "lage": "kalt",
+ "lage": "gefährlich",
  "tune": null,
  "minProb": 58,
  "rt": {
@@ -33,15 +33,15 @@
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 6,
-   "api.bsky.app": 23,
-   "a.4cdn.org": 9
+   "api.coingecko.com": 9,
+   "api.bsky.app": 33,
+   "a.4cdn.org": 12
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 9,
+   "frontend-api-v3.pump.fun": 12,
    "public.api.bsky.app": 1
   },
-  "last": "MM: 50 Bluesky-Beiträge/Std. (49 Leute)"
+  "last": "faucet: 4 Bluesky-Beiträge/Std. (4 Leute)"
  },
  "tour": {
   "A": {
@@ -65,9 +65,9 @@
    "sum": -200.14453298157864
   },
   "A|E2": {
-   "n": 1305,
+   "n": 1306,
    "w": 418,
-   "sum": -6040.193258956325
+   "sum": -6042.494008019995
   },
   "A|E3": {
    "n": 1306,
@@ -75,14 +75,14 @@
    "sum": -5765.7780061988715
   },
   "A|E4": {
-   "n": 1305,
-   "w": 342,
-   "sum": -3992.5356204451145
+   "n": 1306,
+   "w": 343,
+   "sum": -3950.924588028879
   },
   "A|E5": {
-   "n": 1304,
-   "w": 351,
-   "sum": -5138.978703623991
+   "n": 1305,
+   "w": 352,
+   "sum": -5090.067208118679
   },
   "C|E3": {
    "n": 38,
@@ -100,9 +100,9 @@
    "sum": -72.2248132716395
   },
   "A|E1": {
-   "n": 1304,
-   "w": 362,
-   "sum": -4967.121772964603
+   "n": 1306,
+   "w": 363,
+   "sum": -4936.012933360335
   },
   "C|E1": {
    "n": 38,
@@ -190,35 +190,77 @@
    "sum": -222.92782897017761
   }
  },
- "tourRunning": 2,
+ "tourRunning": 1,
  "sm": {
-  "wallets": 2653,
+  "wallets": 2559,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 72,
     "wins": 54,
-    "pnl": 19433800
+    "pnl": 19351900
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 51,
     "wins": 35,
-    "pnl": 5342583
+    "pnl": 5335159
    },
    {
     "a": "5HmfQs7eve8GSECKH7s6KS4PyLWDQZRp1hbnnvP9w822",
     "closed": 119,
     "wins": 97,
-    "pnl": 3700813
+    "pnl": 3693566
    }
   ]
  },
  "days": [],
  "shadows": 6,
- "scanned": 33497019,
+ "scanned": 33511783,
  "log": [
+  [
+   1798706336336,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → gefährlich (keine Käufe)",
+   ""
+  ],
+  [
+   1798706147205,
+   "INFO",
+   "–",
+   "Scan: 128 frische Coins · 0 mit Kaufsignal · aussortiert: 52× zu alt · 29× Liquidität zu dünn · 21× zu wenig Liquidität · 14× Pump.fun-Startphase · 8× zu wenig Volumen · 2× zu jung · 1× Daten widersprüchlich",
+   ""
+  ],
+  [
+   1798705837815,
+   "INFO",
+   "–",
+   "Scan: 127 frische Coins · 0 mit Kaufsignal · aussortiert: 50× zu alt · 27× Liquidität zu dünn · 20× zu wenig Liquidität · 14× Pump.fun-Startphase · 10× zu wenig Volumen · 3× zu jung · 1× Daten widersprüchlich",
+   ""
+  ],
+  [
+   1798705527229,
+   "INFO",
+   "–",
+   "Scan: 133 frische Coins · 0 mit Kaufsignal · aussortiert: 49× zu alt · 33× Liquidität zu dünn · 17× zu wenig Liquidität · 15× Pump.fun-Startphase · 11× zu wenig Volumen · 2× zu jung · 1× nicht jagen · 1× Halter springen ",
+   ""
+  ],
+  [
+   1798705486655,
+   "INFO",
+   "faucet",
+   "Turnier A (Momentum): Scalp +8 +5.1% · Schnell +12 +9.1% · Standard +33.4% · Zeit 10 Min. +41.6% · Nachziehen +48.9% – am besten: Nachziehen",
+   ""
+  ],
+  [
+   1798705217494,
+   "INFO",
+   "–",
+   "Scan: 135 frische Coins · 0 mit Kaufsignal · aussortiert: 49× zu alt · 30× Liquidität zu dünn · 18× zu wenig Liquidität · 16× zu wenig Volumen · 14× Pump.fun-Startphase · 2× zu jung · 2× nicht jagen · 1× Liquidität fällt",
+   ""
+  ],
   [
    1798704916924,
    "INFO",
@@ -350,48 +392,6 @@
    "INFO",
    "–",
    "Bot gestartet (Testmodus, v17)",
-   ""
-  ],
-  [
-   1798702702044,
-   "INFO",
-   "–",
-   "Bot gestoppt",
-   ""
-  ],
-  [
-   1798702692550,
-   "INFO",
-   "–",
-   "Marktlage wechselt: gefährlich → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1798702662586,
-   "INFO",
-   "POPCAT",
-   "Turnier A (Momentum): Zeit 10 Min. −2.8% · Scalp +8 −2.0% · Standard −2.8% · Schnell +12 −2.8% · Nachziehen −3.2% – am besten: Scalp +8",
-   ""
-  ],
-  [
-   1798702622435,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → gefährlich (keine Käufe)",
-   ""
-  ],
-  [
-   1798702562044,
-   "INFO",
-   "–",
-   "Marktlage wechselt: gefährlich → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1798702532043,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → gefährlich (keine Käufe)",
    ""
   ]
  ]
