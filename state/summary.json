@@ -1,5 +1,5 @@
 {
- "updated": 1798708203814,
+ "updated": 1798709405673,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -12,7 +12,7 @@
  "open": [],
  "last": [],
  "brain": {
-  "n": 13858,
+  "n": 13897,
   "acc": 70
  },
  "lage": "kalt",
@@ -28,20 +28,22 @@
  "social": {
   "test": "CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
   "err": {
-   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-31T06:03:04.855Z\",\"path\":\"/coins/6Hk8DBCo",
-   "public.api.bsky.app": "HTTP 403 <html><head><title>403 Forbidden</title><link href='//fonts.bunny.net/css?family"
+   "frontend-api-v3.pump.fun": "HTTP 404 {\"statusCode\":404,\"timestamp\":\"2026-12-30T13:17:17.992Z\",\"path\":\"/coins/7LpRAe2e",
+   "public.api.bsky.app": "HTTP 403 <html><head><title>403 Forbidden</title><link href='//fonts.bunny.net/css?family",
+   "api.bsky.app": "HTTP 500 {\"error\":\"InternalServerError\",\"message\":\"Internal Server Error\"}"
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 1,
-   "api.bsky.app": 1,
-   "a.4cdn.org": 1
+   "api.coingecko.com": 4,
+   "api.bsky.app": 3,
+   "a.4cdn.org": 4
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 1,
-   "public.api.bsky.app": 1
+   "frontend-api-v3.pump.fun": 4,
+   "public.api.bsky.app": 1,
+   "api.bsky.app": 2
   },
-  "last": ""
+  "last": "POPCAT: kaum Erwähnungen"
  },
  "tour": {
   "A": {
@@ -75,9 +77,9 @@
    "sum": -5781.509672140585
   },
   "A|E4": {
-   "n": 1307,
+   "n": 1308,
    "w": 343,
-   "sum": -3966.656253970593
+   "sum": -3970.0395253460574
   },
   "A|E5": {
    "n": 1307,
@@ -125,19 +127,19 @@
    "sum": -185.80812487348413
   },
   "E|E1": {
-   "n": 83,
+   "n": 84,
    "w": 15,
-   "sum": -199.2090642905198
+   "sum": -203.54711738786492
   },
   "E|E2": {
-   "n": 83,
+   "n": 84,
    "w": 17,
-   "sum": -212.86617501570382
+   "sum": -217.20422811304894
   },
   "E|E5": {
-   "n": 83,
+   "n": 84,
    "w": 20,
-   "sum": -140.5402497837348
+   "sum": -145.24703444450174
   },
   "D|E3": {
    "n": 95,
@@ -192,33 +194,89 @@
  },
  "tourRunning": 1,
  "sm": {
-  "wallets": 2651,
+  "wallets": 2714,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 72,
     "wins": 54,
-    "pnl": 19384851
+    "pnl": 19591148
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 51,
-    "wins": 35,
-    "pnl": 5355082
+    "wins": 34,
+    "pnl": 5400368
    },
    {
     "a": "5HmfQs7eve8GSECKH7s6KS4PyLWDQZRp1hbnnvP9w822",
     "closed": 119,
-    "wins": 97,
-    "pnl": 3696030
+    "wins": 96,
+    "pnl": 3689350
    }
   ]
  },
  "days": [],
  "shadows": 6,
- "scanned": 33535024,
+ "scanned": 33550675,
  "log": [
+  [
+   1798709235377,
+   "INFO",
+   "–",
+   "Scan: 125 frische Coins · 0 mit Kaufsignal · aussortiert: 50× zu alt · 25× Liquidität zu dünn · 20× zu wenig Liquidität · 14× Pump.fun-Startphase · 11× zu wenig Volumen · 2× Liquidität fällt · 1× keine Website/Socials · ",
+   ""
+  ],
+  [
+   1798709183964,
+   "INFO",
+   "POPCAT",
+   "Turnier E (Smart Money): Zeit 10 Min. −3.2% · Scalp +8 −3.5% · Standard −4.3% · Schnell +12 −4.3% · Nachziehen −4.7% – am besten: Zeit 10 Min.",
+   ""
+  ],
+  [
+   1798708926395,
+   "INFO",
+   "–",
+   "Scan: 135 frische Coins · 0 mit Kaufsignal · aussortiert: 55× zu alt · 28× Liquidität zu dünn · 21× zu wenig Liquidität · 14× Pump.fun-Startphase · 12× zu wenig Volumen · 1× keine Website/Socials · 1× zu jung · 1× Verkau",
+   ""
+  ],
+  [
+   1798708744206,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1798708623992,
+   "INFO",
+   "–",
+   "Scan: 124 frische Coins · 1 mit Kaufsignal · aussortiert: 49× zu alt · 24× Liquidität zu dünn · 22× zu wenig Liquidität · 13× Pump.fun-Startphase · 10× zu wenig Volumen · 2× zu jung · 1× nicht jagen · 1× keine Website/So",
+   ""
+  ],
+  [
+   1798708613904,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1798708504121,
+   "INFO",
+   "–",
+   "Vortraining fertig: 113 Lernbeispiele aus 11 Coins (letzte 5 Std., mit Phantom-Kosten 2.9% je Trade) · 23% wären Gewinner gewesen, Ø −5.3% – Gehirn angepasst",
+   ""
+  ],
+  [
+   1798708314641,
+   "INFO",
+   "–",
+   "Scan: 130 frische Coins · 0 mit Kaufsignal · aussortiert: 57× zu alt · 24× Liquidität zu dünn · 20× zu wenig Liquidität · 12× Pump.fun-Startphase · 10× zu wenig Volumen · 4× zu jung · 1× nicht jagen · 1× Verkaufsdruck",
+   ""
+  ],
   [
    1798708184204,
    "INFO",
@@ -336,62 +394,6 @@
    "INFO",
    "–",
    "Marktlage wechselt: gefährlich → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1798706826388,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → gefährlich (keine Käufe)",
-   ""
-  ],
-  [
-   1798706781622,
-   "INFO",
-   "–",
-   "Scan: 136 frische Coins · 0 mit Kaufsignal · aussortiert: 57× zu alt · 28× Liquidität zu dünn · 19× zu wenig Liquidität · 15× Pump.fun-Startphase · 12× zu wenig Volumen · 2× Verkaufsdruck · 1× zu jung · 1× Entwickler hat",
-   ""
-  ],
-  [
-   1798706606451,
-   "INFO",
-   "–",
-   "Marktlage wechselt: gefährlich → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1798706566377,
-   "INFO",
-   "POPCAT",
-   "Turnier A (Momentum): Zeit 10 Min. −3.2% · Scalp +8 −2.3% · Standard −2.3% · Schnell +12 −2.3% · Nachziehen −1.3% – am besten: Nachziehen",
-   ""
-  ],
-  [
-   1798706556798,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → gefährlich (keine Käufe)",
-   ""
-  ],
-  [
-   1798706475495,
-   "INFO",
-   "–",
-   "Scan: 129 frische Coins · 1 mit Kaufsignal · aussortiert: 55× zu alt · 24× Liquidität zu dünn · 18× zu wenig Liquidität · 13× Pump.fun-Startphase · 13× zu wenig Volumen · 3× zu jung",
-   ""
-  ],
-  [
-   1798706376330,
-   "INFO",
-   "–",
-   "Marktlage wechselt: gefährlich → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1798706336336,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → gefährlich (keine Käufe)",
    ""
   ]
  ]
