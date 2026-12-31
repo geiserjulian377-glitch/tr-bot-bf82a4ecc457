@@ -1,5 +1,5 @@
 {
- "updated": 1798694345839,
+ "updated": 1798695551966,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -12,10 +12,10 @@
  "open": [],
  "last": [],
  "brain": {
-  "n": 13809,
+  "n": 13817,
   "acc": 70
  },
- "lage": "normal",
+ "lage": "kalt",
  "tune": null,
  "minProb": 58,
  "rt": {
@@ -33,15 +33,15 @@
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 7,
-   "api.bsky.app": 19,
-   "a.4cdn.org": 7
+   "api.coingecko.com": 1,
+   "api.bsky.app": 1,
+   "a.4cdn.org": 1
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 9,
+   "frontend-api-v3.pump.fun": 1,
    "public.api.bsky.app": 1
   },
-  "last": "MM: 50 Bluesky-Beiträge/Std. (42 Leute)"
+  "last": ""
  },
  "tour": {
   "A": {
@@ -192,33 +192,131 @@
  },
  "tourRunning": 0,
  "sm": {
-  "wallets": 2680,
+  "wallets": 2579,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 72,
-    "wins": 53,
-    "pnl": 18861184
+    "wins": 54,
+    "pnl": 18988262
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 51,
     "wins": 35,
-    "pnl": 5431515
+    "pnl": 5442068
    },
    {
     "a": "5HmfQs7eve8GSECKH7s6KS4PyLWDQZRp1hbnnvP9w822",
     "closed": 118,
     "wins": 96,
-    "pnl": 3696134
+    "pnl": 3711692
    }
   ]
  },
  "days": [],
  "shadows": 4,
- "scanned": 33350987,
+ "scanned": 33366727,
  "log": [
+  [
+   1798695531336,
+   "INFO",
+   "–",
+   "Social-Quellen: CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
+   ""
+  ],
+  [
+   1798695491927,
+   "INFO",
+   "–",
+   "Bot gestartet (Testmodus, v17)",
+   ""
+  ],
+  [
+   1798695487678,
+   "INFO",
+   "–",
+   "Bot gestoppt",
+   ""
+  ],
+  [
+   1798695398311,
+   "INFO",
+   "–",
+   "Scan: 131 frische Coins · 0 mit Kaufsignal · aussortiert: 55× zu alt · 28× Liquidität zu dünn · 18× zu wenig Liquidität · 12× Pump.fun-Startphase · 11× zu wenig Volumen · 2× zu jung · 1× nicht jagen · 1× Entwickler hat 9",
+   ""
+  ],
+  [
+   1798695278013,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1798695257673,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1798695167727,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1798695147689,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1798695089143,
+   "INFO",
+   "–",
+   "Scan: 128 frische Coins · 0 mit Kaufsignal · aussortiert: 51× zu alt · 31× Liquidität zu dünn · 18× zu wenig Liquidität · 12× Pump.fun-Startphase · 11× zu wenig Volumen · 2× zu jung · 1× Entwickler hat 336 Coins erstellt",
+   ""
+  ],
+  [
+   1798694957676,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1798694887688,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1798694788880,
+   "INFO",
+   "–",
+   "Scan: 131 frische Coins · 0 mit Kaufsignal · aussortiert: 50× zu alt · 32× Liquidität zu dünn · 18× zu wenig Liquidität · 13× Pump.fun-Startphase · 13× zu wenig Volumen · 2× nicht jagen · 1× zu jung · 1× Entwickler hat 9",
+   ""
+  ],
+  [
+   1798694597683,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1798694488840,
+   "INFO",
+   "–",
+   "Scan: 125 frische Coins · 0 mit Kaufsignal · aussortiert: 51× zu alt · 28× Liquidität zu dünn · 17× zu wenig Liquidität · 13× Pump.fun-Startphase · 11× zu wenig Volumen · 1× zu jung · 1× nicht jagen · 1× Verkaufsdruck · ",
+   ""
+  ],
   [
    1798694217892,
    "INFO",
@@ -294,104 +392,6 @@
    "INFO",
    "–",
    "Scan: 133 frische Coins · 0 mit Kaufsignal · aussortiert: 49× zu alt · 32× Liquidität zu dünn · 17× zu wenig Liquidität · 14× zu wenig Volumen · 13× Pump.fun-Startphase · 2× zu jung · 2× nicht jagen · 1× Entwickler hat 9",
-   ""
-  ],
-  [
-   1798692917687,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1798692907673,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1798692717682,
-   "INFO",
-   "–",
-   "Marktlage wechselt: gefährlich → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1798692707686,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → gefährlich (keine Käufe)",
-   ""
-  ],
-  [
-   1798692648465,
-   "INFO",
-   "–",
-   "Scan: 130 frische Coins · 0 mit Kaufsignal · aussortiert: 48× zu alt · 31× Liquidität zu dünn · 17× zu wenig Liquidität · 14× Pump.fun-Startphase · 12× zu wenig Volumen · 3× zu jung · 1× nicht jagen · 1× Entwickler hat 2",
-   ""
-  ],
-  [
-   1798692507726,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1798692348392,
-   "INFO",
-   "–",
-   "Scan: 129 frische Coins · 0 mit Kaufsignal · aussortiert: 49× zu alt · 29× Liquidität zu dünn · 16× Pump.fun-Startphase · 16× zu wenig Liquidität · 12× zu wenig Volumen · 2× zu jung · 1× nicht jagen · 1× Entwickler hat 9",
-   ""
-  ],
-  [
-   1798692048284,
-   "INFO",
-   "–",
-   "Scan: 132 frische Coins · 0 mit Kaufsignal · aussortiert: 53× zu alt · 31× Liquidität zu dünn · 17× Pump.fun-Startphase · 15× zu wenig Liquidität · 9× zu wenig Volumen · 1× Fake-Handel · 1× nicht jagen · 1× Entwickler ha",
-   ""
-  ],
-  [
-   1798691997670,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1798691977728,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1798691848000,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1798691738582,
-   "INFO",
-   "–",
-   "Scan: 129 frische Coins · 0 mit Kaufsignal · aussortiert: 46× zu alt · 31× Liquidität zu dünn · 16× Pump.fun-Startphase · 15× zu wenig Liquidität · 12× zu wenig Volumen · 2× nicht jagen · 1× Entwickler hat 9296 Coins ers",
-   ""
-  ],
-  [
-   1798691717684,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1798691597828,
-   "INFO",
-   "three",
-   "Turnier A (Momentum): Scalp +8 −8.4% · Zeit 10 Min. −6.3% · Standard −6.6% · Schnell +12 −6.6% · Nachziehen −7.6% – am besten: Zeit 10 Min.",
    ""
   ]
  ]
