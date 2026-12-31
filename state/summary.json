@@ -1,5 +1,5 @@
 {
- "updated": 1798688337602,
+ "updated": 1798689539160,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -15,7 +15,7 @@
   "n": 13809,
   "acc": 70
  },
- "lage": "normal",
+ "lage": "kalt",
  "tune": null,
  "minProb": 58,
  "rt": {
@@ -33,15 +33,15 @@
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 2,
-   "api.bsky.app": 3,
-   "a.4cdn.org": 2
+   "api.coingecko.com": 5,
+   "api.bsky.app": 15,
+   "a.4cdn.org": 5
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 2,
+   "frontend-api-v3.pump.fun": 8,
    "public.api.bsky.app": 1
   },
-  "last": "three: 50 Bluesky-Beiträge/Std. (49 Leute)"
+  "last": "three: 49 Bluesky-Beiträge/Std. (47 Leute)"
  },
  "tour": {
   "A": {
@@ -65,19 +65,19 @@
    "sum": -200.14453298157864
   },
   "A|E2": {
-   "n": 1296,
+   "n": 1297,
    "w": 417,
-   "sum": -5943.557281433094
+   "sum": -5954.166532534416
   },
   "A|E3": {
-   "n": 1296,
+   "n": 1298,
    "w": 416,
-   "sum": -5667.731596669326
+   "sum": -5684.428855016068
   },
   "A|E4": {
-   "n": 1296,
-   "w": 341,
-   "sum": -3897.528852490312
+   "n": 1298,
+   "w": 342,
+   "sum": -3900.3475903449994
   },
   "A|E5": {
    "n": 1296,
@@ -190,35 +190,98 @@
    "sum": -207.1888874477993
   }
  },
- "tourRunning": 1,
+ "tourRunning": 2,
  "sm": {
-  "wallets": 2647,
+  "wallets": 2696,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 72,
     "wins": 53,
-    "pnl": 18804406
+    "pnl": 18849120
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 51,
     "wins": 35,
-    "pnl": 5499124
+    "pnl": 5486017
    },
    {
     "a": "5HmfQs7eve8GSECKH7s6KS4PyLWDQZRp1hbnnvP9w822",
     "closed": 118,
-    "wins": 96,
-    "pnl": 3703660
+    "wins": 95,
+    "pnl": 3703755
    }
   ]
  },
  "days": [],
  "shadows": 4,
- "scanned": 33269910,
+ "scanned": 33286426,
  "log": [
+  [
+   1798689367983,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1798689307686,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1798689288342,
+   "INFO",
+   "–",
+   "Scan: 136 frische Coins · 0 mit Kaufsignal · aussortiert: 51× zu alt · 35× Liquidität zu dünn · 18× zu wenig Liquidität · 13× Pump.fun-Startphase · 9× zu wenig Volumen · 3× nicht jagen · 2× zu jung · 2× Verkaufsdruck · 1",
+   ""
+  ],
+  [
+   1798689167687,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1798689088004,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1798688978854,
+   "INFO",
+   "–",
+   "Scan: 136 frische Coins · 1 mit Kaufsignal · aussortiert: 51× zu alt · 35× Liquidität zu dünn · 19× zu wenig Liquidität · 13× Pump.fun-Startphase · 9× zu wenig Volumen · 3× zu jung · 2× keine Website/Socials · 1× Liquidi",
+   ""
+  ],
+  [
+   1798688787682,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1798688668402,
+   "INFO",
+   "–",
+   "Scan: 141 frische Coins · 1 mit Kaufsignal · aussortiert: 59× zu alt · 29× Liquidität zu dünn · 19× zu wenig Liquidität · 13× Pump.fun-Startphase · 11× zu wenig Volumen · 2× zu jung · 2× Liquidität fällt · 1× Entwickler ",
+   ""
+  ],
+  [
+   1798688368295,
+   "INFO",
+   "–",
+   "Scan: 129 frische Coins · 1 mit Kaufsignal · aussortiert: 52× zu alt · 32× Liquidität zu dünn · 17× zu wenig Liquidität · 12× Pump.fun-Startphase · 5× zu wenig Volumen · 3× zu jung · 3× nicht jagen · 1× Liquidität fällt ",
+   ""
+  ],
   [
    1798688318214,
    "INFO",
@@ -326,69 +389,6 @@
   ],
   [
    1798687106086,
-   "INFO",
-   "–",
-   "Marktlage wechselt: heiß → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1798687086561,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → heiß (normaler Betrieb)",
-   ""
-  ],
-  [
-   1798686956054,
-   "INFO",
-   "–",
-   "Marktlage wechselt: heiß → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1798686876503,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → heiß (normaler Betrieb)",
-   ""
-  ],
-  [
-   1798686847270,
-   "INFO",
-   "–",
-   "Scan: 149 frische Coins · 0 mit Kaufsignal · aussortiert: 63× zu alt · 35× Liquidität zu dünn · 20× zu wenig Liquidität · 15× Pump.fun-Startphase · 5× zu wenig Volumen · 3× keine Website/Socials · 2× zu jung · 1× Entwick",
-   ""
-  ],
-  [
-   1798686636463,
-   "INFO",
-   "–",
-   "Marktlage wechselt: heiß → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1798686606041,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → heiß (normaler Betrieb)",
-   ""
-  ],
-  [
-   1798686536971,
-   "INFO",
-   "–",
-   "Scan: 145 frische Coins · 1 mit Kaufsignal · aussortiert: 58× zu alt · 32× Liquidität zu dünn · 19× zu wenig Liquidität · 17× Pump.fun-Startphase · 8× zu wenig Volumen · 4× keine Website/Socials · 2× nicht jagen · 1× zu ",
-   ""
-  ],
-  [
-   1798686506136,
-   "INFO",
-   "three",
-   "Turnier D (Ruhiger Trend): Zeit 10 Min. +2.5% · Scalp +8 +2.5% · Standard +3.4% · Schnell +12 +3.4% · Nachziehen +6.3% – am besten: Nachziehen",
-   ""
-  ],
-  [
-   1798686466082,
    "INFO",
    "–",
    "Marktlage wechselt: heiß → normal (normaler Betrieb)",
