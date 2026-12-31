@@ -1,5 +1,5 @@
 {
- "updated": 1798720228243,
+ "updated": 1798721430197,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -12,10 +12,10 @@
  "open": [],
  "last": [],
  "brain": {
-  "n": 13911,
+  "n": 13912,
   "acc": 70
  },
- "lage": "normal",
+ "lage": "heiß",
  "tune": null,
  "minProb": 58,
  "rt": {
@@ -33,15 +33,15 @@
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 14,
-   "api.bsky.app": 67,
-   "a.4cdn.org": 18
+   "api.coingecko.com": 18,
+   "api.bsky.app": 83,
+   "a.4cdn.org": 23
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 19,
+   "frontend-api-v3.pump.fun": 25,
    "public.api.bsky.app": 1
   },
-  "last": "POPCAT: 1 Bluesky-Beiträge/Std. (1 Leute)"
+  "last": "three: 50 Bluesky-Beiträge/Std. (48 Leute)"
  },
  "tour": {
   "A": {
@@ -65,24 +65,24 @@
    "sum": -200.14453298157864
   },
   "A|E2": {
-   "n": 1313,
+   "n": 1315,
    "w": 420,
-   "sum": -6066.971422675127
+   "sum": -6108.030048723764
   },
   "A|E3": {
-   "n": 1313,
-   "w": 419,
-   "sum": -5797.830595480688
+   "n": 1316,
+   "w": 420,
+   "sum": -5833.789221529325
   },
   "A|E4": {
-   "n": 1313,
-   "w": 347,
-   "sum": -3937.379992973337
+   "n": 1316,
+   "w": 348,
+   "sum": -3969.5022053373496
   },
   "A|E5": {
-   "n": 1312,
+   "n": 1316,
    "w": 355,
-   "sum": -5081.2321946918355
+   "sum": -5130.3795110168485
   },
   "C|E3": {
    "n": 38,
@@ -100,9 +100,9 @@
    "sum": -72.2248132716395
   },
   "A|E1": {
-   "n": 1313,
+   "n": 1315,
    "w": 366,
-   "sum": -4884.296112861034
+   "sum": -4925.354738909671
   },
   "C|E1": {
    "n": 38,
@@ -135,9 +135,9 @@
    "sum": -228.10081959305424
   },
   "E|E5": {
-   "n": 86,
+   "n": 87,
    "w": 20,
-   "sum": -159.27853876602566
+   "sum": -163.7113854813541
   },
   "D|E3": {
    "n": 96,
@@ -150,9 +150,9 @@
    "sum": -402.97142700000165
   },
   "D|E5": {
-   "n": 95,
+   "n": 96,
    "w": 21,
-   "sum": -424.88697937957335
+   "sum": -427.8592859594721
   },
   "D|E4": {
    "n": 96,
@@ -190,35 +190,140 @@
    "sum": -222.92782897017761
   }
  },
- "tourRunning": 4,
+ "tourRunning": 1,
  "sm": {
-  "wallets": 2783,
+  "wallets": 2834,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 72,
     "wins": 54,
-    "pnl": 19760980
+    "pnl": 19688332
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 51,
     "wins": 34,
-    "pnl": 5321908
+    "pnl": 5298986
    },
    {
     "a": "5HmfQs7eve8GSECKH7s6KS4PyLWDQZRp1hbnnvP9w822",
     "closed": 119,
     "wins": 97,
-    "pnl": 3712830
+    "pnl": 3719216
    }
   ]
  },
  "days": [],
- "shadows": 6,
- "scanned": 33691236,
+ "shadows": 7,
+ "scanned": 33707627,
  "log": [
+  [
+   1798721350760,
+   "INFO",
+   "GABL",
+   "Turnier A (Momentum): Standard −20.4% · Schnell +12 −20.4% · Scalp +8 −20.4% · Zeit 10 Min. −20.4% · Nachziehen −20.4% – am besten: Standard",
+   ""
+  ],
+  [
+   1798721350760,
+   "INFO",
+   "GABL",
+   "Schatten-Trade ausgewertet: wäre −15.9% gewesen (aussortiert wegen Insider-Netzwerk erkannt, Setup „pullback+spike“, Gehirn schätzte 19%) – Gehirn lernt daraus",
+   ""
+  ],
+  [
+   1798721210685,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → heiß (normaler Betrieb)",
+   ""
+  ],
+  [
+   1798721202995,
+   "INFO",
+   "–",
+   "Scan: 130 frische Coins · 1 mit Kaufsignal · aussortiert: 43× zu alt · 36× Liquidität zu dünn · 19× zu wenig Liquidität · 11× Pump.fun-Startphase · 11× zu wenig Volumen · 3× zu jung · 1× Entwickler hat 8140 Coins erstell",
+   ""
+  ],
+  [
+   1798721182831,
+   "FILTER",
+   "TRENCHIES",
+   "Holder +13%, Trending (Boost), Trending bei Jupiter – aber (hart): größter Halter besitzt 32%",
+   ""
+  ],
+  [
+   1798721131085,
+   "INFO",
+   "VIRUS",
+   "Turnier A (Momentum): Standard −20.7% · Schnell +12 −20.7% · Scalp +8 −20.7% · Zeit 10 Min. −20.7% · Nachziehen −20.7% – am besten: Standard",
+   ""
+  ],
+  [
+   1798721110772,
+   "INFO",
+   "three",
+   "Turnier D (Ruhiger Trend): Zeit 10 Min. −3.1% · Scalp +8 −4.0% · Standard −2.8% · Schnell +12 −2.8% · Nachziehen −3.0% – am besten: Standard",
+   ""
+  ],
+  [
+   1798721060987,
+   "INFO",
+   "–",
+   "Marktlage wechselt: heiß → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1798721000697,
+   "INFO",
+   "three",
+   "Turnier E (Smart Money): Zeit 10 Min. −0.6% · Scalp +8 −3.9% · Standard −2.0% · Schnell +12 −2.0% · Nachziehen −4.4% – am besten: Zeit 10 Min.",
+   ""
+  ],
+  [
+   1798720901970,
+   "INFO",
+   "–",
+   "Scan: 140 frische Coins · 0 mit Kaufsignal · aussortiert: 57× zu alt · 33× Liquidität zu dünn · 19× zu wenig Liquidität · 11× Pump.fun-Startphase · 10× zu wenig Volumen · 3× zu jung · 2× Verkaufsdruck · 1× Entwickler hat",
+   ""
+  ],
+  [
+   1798720741048,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → heiß (normaler Betrieb)",
+   ""
+  ],
+  [
+   1798720601623,
+   "INFO",
+   "–",
+   "Scan: 142 frische Coins · 1 mit Kaufsignal · aussortiert: 58× zu alt · 33× Liquidität zu dünn · 16× zu wenig Liquidität · 13× zu wenig Volumen · 8× Pump.fun-Startphase · 6× zu jung · 1× Entwickler hat 8140 Coins erstellt",
+   ""
+  ],
+  [
+   1798720580744,
+   "INFO",
+   "three",
+   "Turnier A (Momentum): Scalp +8 −8.2% · Zeit 10 Min. −6.0% · Standard −7.6% · Schnell +12 −7.6% · Nachziehen −5.9% – am besten: Nachziehen",
+   ""
+  ],
+  [
+   1798720542551,
+   "FILTER",
+   "TRENCHIES",
+   "Momentum +2.5% in 5 Min., Trending (Boost), Halter +13% in 1 Std. – aber (hart): größter Halter besitzt 32%",
+   ""
+  ],
+  [
+   1798720291323,
+   "INFO",
+   "–",
+   "Scan: 128 frische Coins · 1 mit Kaufsignal · aussortiert: 53× zu alt · 25× Liquidität zu dünn · 17× zu wenig Liquidität · 11× zu wenig Volumen · 9× Pump.fun-Startphase · 5× zu jung · 2× Liquidität fällt · 2× keine Websit",
+   ""
+  ],
   [
    1798719981426,
    "INFO",
@@ -287,111 +392,6 @@
    "INFO",
    "–",
    "Scan: 125 frische Coins · 0 mit Kaufsignal · aussortiert: 53× zu alt · 26× Liquidität zu dünn · 16× zu wenig Liquidität · 12× Pump.fun-Startphase · 7× zu wenig Volumen · 2× nicht jagen · 2× keine Website/Socials · 1× zu ",
-   ""
-  ],
-  [
-   1798718331062,
-   "INFO",
-   "MM",
-   "Turnier E (Smart Money): Zeit 10 Min. +0.5% · Scalp +8 −4.6% · Standard −5.6% · Schnell +12 −5.6% · Nachziehen −11.1% – am besten: Zeit 10 Min.",
-   ""
-  ],
-  [
-   1798718331062,
-   "INFO",
-   "MM",
-   "Turnier A (Momentum): Zeit 10 Min. +0.5% · Scalp +8 −4.6% · Standard −5.6% · Schnell +12 −5.6% · Nachziehen −11.1% – am besten: Zeit 10 Min.",
-   ""
-  ],
-  [
-   1798718141805,
-   "INFO",
-   "–",
-   "Scan: 134 frische Coins · 1 mit Kaufsignal · aussortiert: 62× zu alt · 26× Liquidität zu dünn · 16× zu wenig Liquidität · 12× Pump.fun-Startphase · 7× zu wenig Volumen · 3× nicht jagen · 3× keine Website/Socials · 2× Ver",
-   ""
-  ],
-  [
-   1798718020819,
-   "INFO",
-   "–",
-   "Marktlage wechselt: heiß → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1798718000701,
-   "INFO",
-   "MM",
-   "Schatten-Trade ausgewertet: wäre −5.6% gewesen (aussortiert wegen Insider-Netzwerk erkannt, Setup „buyers“, Gehirn schätzte 22%) – Gehirn lernt daraus",
-   ""
-  ],
-  [
-   1798717920691,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → heiß (normaler Betrieb)",
-   ""
-  ],
-  [
-   1798717840993,
-   "INFO",
-   "–",
-   "Scan: 128 frische Coins · 0 mit Kaufsignal · aussortiert: 52× zu alt · 29× Liquidität zu dünn · 17× zu wenig Liquidität · 12× Pump.fun-Startphase · 8× zu wenig Volumen · 3× keine Website/Socials · 1× zu jung · 1× Verkauf",
-   ""
-  ],
-  [
-   1798717790740,
-   "INFO",
-   "–",
-   "Marktlage wechselt: heiß → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1798717660994,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → heiß (normaler Betrieb)",
-   ""
-  ],
-  [
-   1798717650783,
-   "INFO",
-   "TRENCHIES",
-   "Schatten-Trade ausgewertet: wäre −15.9% gewesen (aussortiert wegen hart: größter Halter besitzt 32%, Setup „momentum+spike“, Gehirn schätzte 17%) – Gehirn lernt daraus",
-   ""
-  ],
-  [
-   1798717571757,
-   "FILTER",
-   "TRENCHIES",
-   "Volumen-Spike 3.0×, Momentum +8.3% in 5 Min., Trending (Boost), Trending bei Jupiter – aber (hart): größter Halter besitzt 32%",
-   ""
-  ],
-  [
-   1798717531399,
-   "INFO",
-   "–",
-   "Scan: 121 frische Coins · 0 mit Kaufsignal · aussortiert: 43× zu alt · 27× Liquidität zu dünn · 18× zu wenig Liquidität · 13× Pump.fun-Startphase · 11× zu wenig Volumen · 4× nicht jagen · 1× Daten widersprüchlich · 1× ke",
-   ""
-  ],
-  [
-   1798717490995,
-   "INFO",
-   "–",
-   "Marktlage wechselt: heiß → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1798717480689,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → heiß (normaler Betrieb)",
-   ""
-  ],
-  [
-   1798717370690,
-   "INFO",
-   "–",
-   "Marktlage wechselt: heiß → normal (normaler Betrieb)",
    ""
   ]
  ]
