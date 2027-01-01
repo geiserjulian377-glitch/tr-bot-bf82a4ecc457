@@ -1,5 +1,5 @@
 {
- "updated": 1798806678058,
+ "updated": 1798807462844,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -12,7 +12,7 @@
  "open": [],
  "last": [],
  "brain": {
-  "n": 14313,
+  "n": 14315,
   "acc": 71
  },
  "lage": "normal",
@@ -33,12 +33,12 @@
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 15,
-   "api.bsky.app": 71,
-   "a.4cdn.org": 16
+   "api.coingecko.com": 17,
+   "api.bsky.app": 85,
+   "a.4cdn.org": 19
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 30,
+   "frontend-api-v3.pump.fun": 37,
    "public.api.bsky.app": 1
   },
   "last": "Opium: 1 Bluesky-Beiträge/Std. (1 Leute)"
@@ -70,14 +70,14 @@
    "sum": -6135.15585770758
   },
   "A|E3": {
-   "n": 1357,
-   "w": 439,
-   "sum": -5965.231933599596
+   "n": 1358,
+   "w": 440,
+   "sum": -5960.131933599596
   },
   "A|E4": {
-   "n": 1357,
-   "w": 362,
-   "sum": -3934.7277698585217
+   "n": 1358,
+   "w": 363,
+   "sum": -3931.0769471613053
   },
   "A|E5": {
    "n": 1357,
@@ -190,35 +190,77 @@
    "sum": -222.92782897017761
   }
  },
- "tourRunning": 1,
+ "tourRunning": 2,
  "sm": {
-  "wallets": 2539,
+  "wallets": 2672,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 72,
     "wins": 52,
-    "pnl": 19547477
+    "pnl": 19594027
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 51,
     "wins": 34,
-    "pnl": 5447079
+    "pnl": 5442771
    },
    {
     "a": "5HmfQs7eve8GSECKH7s6KS4PyLWDQZRp1hbnnvP9w822",
     "closed": 119,
     "wins": 97,
-    "pnl": 3792611
+    "pnl": 3790456
    }
   ]
  },
  "days": [],
- "shadows": 4,
- "scanned": 34840244,
+ "shadows": 6,
+ "scanned": 34850129,
  "log": [
+  [
+   1798807459793,
+   "INFO",
+   "–",
+   "Bot gestoppt",
+   ""
+  ],
+  [
+   1798807222293,
+   "INFO",
+   "–",
+   "Scan: 123 frische Coins · 0 mit Kaufsignal · aussortiert: 48× zu alt · 25× Liquidität zu dünn · 19× zu wenig Liquidität · 16× Pump.fun-Startphase · 7× zu wenig Volumen · 1× nicht jagen · 1× Fake-Handel · 1× Entwickler ha",
+   ""
+  ],
+  [
+   1798806922182,
+   "INFO",
+   "–",
+   "Scan: 129 frische Coins · 2 mit Kaufsignal · aussortiert: 56× zu alt · 24× Liquidität zu dünn · 19× zu wenig Liquidität · 16× Pump.fun-Startphase · 6× zu wenig Volumen · 1× Fake-Handel · 1× Entwickler hat 111 Coins erste",
+   ""
+  ],
+  [
+   1798806791234,
+   "INFO",
+   "$LEANBOY",
+   "Schatten-Trade ausgewertet: wäre −7.3% gewesen (aussortiert wegen Insider-Netzwerk erkannt, Setup „buyers“, Gehirn schätzte 22%) – Gehirn lernt daraus",
+   ""
+  ],
+  [
+   1798806785585,
+   "FILTER",
+   "SPCX",
+   "Volumen-Spike 7.5×, Kaufdruck 68% – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze ",
+   ""
+  ],
+  [
+   1798806701085,
+   "INFO",
+   "KINS",
+   "Schatten-Trade ausgewertet: wäre +0.9% gewesen (aussortiert wegen Insider-Netzwerk erkannt, Setup „buyers+momentum“, Gehirn schätzte 23%) – Gehirn lernt daraus",
+   ""
+  ],
   [
    1798806622098,
    "INFO",
@@ -350,48 +392,6 @@
    "INFO",
    "–",
    "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1798804861093,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1798804791699,
-   "INFO",
-   "–",
-   "Scan: 135 frische Coins · 0 mit Kaufsignal · aussortiert: 58× zu alt · 23× Liquidität zu dünn · 22× zu wenig Liquidität · 13× Pump.fun-Startphase · 10× zu wenig Volumen · 1× Fake-Handel · 1× nicht jagen · 1× Daten widers",
-   ""
-  ],
-  [
-   1798804491515,
-   "INFO",
-   "–",
-   "Scan: 126 frische Coins · 2 mit Kaufsignal · aussortiert: 51× zu alt · 22× Liquidität zu dünn · 21× zu wenig Liquidität · 14× Pump.fun-Startphase · 10× zu wenig Volumen · 4× nicht jagen · 1× Entwickler hat 111 Coins erst",
-   ""
-  ],
-  [
-   1798804191680,
-   "INFO",
-   "$LEANBOY",
-   "Turnier A (Momentum): Scalp +8 −9.0% · Zeit 10 Min. −7.2% · Schnell +12 −10.6% · Nachziehen −12.0% · Standard −15.4% – am besten: Zeit 10 Min.",
-   ""
-  ],
-  [
-   1798804182613,
-   "INFO",
-   "–",
-   "Scan: 133 frische Coins · 0 mit Kaufsignal · aussortiert: 56× zu alt · 25× Liquidität zu dünn · 21× zu wenig Liquidität · 13× Pump.fun-Startphase · 10× zu wenig Volumen · 2× Verkaufsdruck · 1× zu jung · 1× Fake-Handel · ",
-   ""
-  ],
-  [
-   1798803872327,
-   "INFO",
-   "–",
-   "Scan: 134 frische Coins · 0 mit Kaufsignal · aussortiert: 56× zu alt · 22× zu wenig Liquidität · 21× Liquidität zu dünn · 14× zu wenig Volumen · 13× Pump.fun-Startphase · 3× zu jung · 2× Liquidität fällt · 1× Entwickler ",
    ""
   ]
  ]
