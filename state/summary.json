@@ -1,5 +1,5 @@
 {
- "updated": 1798772617879,
+ "updated": 1798773819772,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -33,12 +33,12 @@
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 9,
-   "api.bsky.app": 25,
-   "a.4cdn.org": 12
+   "api.coingecko.com": 11,
+   "api.bsky.app": 33,
+   "a.4cdn.org": 16
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 13,
+   "frontend-api-v3.pump.fun": 17,
    "public.api.bsky.app": 1
   },
   "last": "faucet: 2 Bluesky-Beiträge/Std. (2 Leute)"
@@ -199,26 +199,152 @@
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 72,
     "wins": 52,
-    "pnl": 19745423
+    "pnl": 19729950
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 51,
     "wins": 34,
-    "pnl": 5370475
+    "pnl": 5394928
    },
    {
     "a": "5HmfQs7eve8GSECKH7s6KS4PyLWDQZRp1hbnnvP9w822",
     "closed": 119,
     "wins": 98,
-    "pnl": 3769715
+    "pnl": 3767970
    }
   ]
  },
  "days": [],
  "shadows": 11,
- "scanned": 34389798,
+ "scanned": 34405684,
  "log": [
+  [
+   1798773720190,
+   "INFO",
+   "–",
+   "Marktlage wechselt: heiß → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1798773660225,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → heiß (normaler Betrieb)",
+   ""
+  ],
+  [
+   1798773570216,
+   "INFO",
+   "–",
+   "Scan: 134 frische Coins · 0 mit Kaufsignal · aussortiert: 66× zu alt · 26× Liquidität zu dünn · 20× zu wenig Liquidität · 11× Pump.fun-Startphase · 4× zu wenig Volumen · 2× keine Website/Socials · 1× Entwickler hat 38 Co",
+   ""
+  ],
+  [
+   1798773560734,
+   "INFO",
+   "–",
+   "Marktlage wechselt: heiß → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1798773511900,
+   "FILTER",
+   "SPCX",
+   "Trending bei Jupiter, echter Handel (Score 91, 30 echte Käufer) – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Co",
+   ""
+  ],
+  [
+   1798773470227,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → heiß (normaler Betrieb)",
+   ""
+  ],
+  [
+   1798773283224,
+   "FILTER",
+   "RUSH",
+   "Trending bei Jupiter, 10 Netto-Käufer, Kaufvol. 1.4× Verkauf – aber (hart): Gefahr: Mint Authority still enabled; größter Halter besitzt 30%; Top-10-Halter 87%; Liquidität nur 0% gesperrt",
+   ""
+  ],
+  [
+   1798773261001,
+   "INFO",
+   "–",
+   "Scan: 135 frische Coins · 0 mit Kaufsignal · aussortiert: 60× zu alt · 26× Liquidität zu dünn · 18× zu wenig Liquidität · 13× Pump.fun-Startphase · 8× zu wenig Volumen · 3× keine Website/Socials · 1× zu jung · 1× Verkauf",
+   ""
+  ],
+  [
+   1798773200251,
+   "INFO",
+   "–",
+   "Marktlage wechselt: heiß → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1798773130257,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → heiß (normaler Betrieb)",
+   ""
+  ],
+  [
+   1798772960912,
+   "INFO",
+   "–",
+   "Scan: 133 frische Coins · 1 mit Kaufsignal · aussortiert: 58× zu alt · 25× Liquidität zu dünn · 18× zu wenig Liquidität · 13× Pump.fun-Startphase · 10× zu wenig Volumen · 1× zu jung · 1× Entwickler hat 23352 Coins erstel",
+   ""
+  ],
+  [
+   1798772880248,
+   "INFO",
+   "–",
+   "Marktlage wechselt: heiß → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1798772810688,
+   "FILTER",
+   "SPCX",
+   "Kaufdruck 61%, echter Handel (Score 92, 28 echte Käufer) – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control E",
+   ""
+  ],
+  [
+   1798772790989,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → heiß (normaler Betrieb)",
+   ""
+  ],
+  [
+   1798772780228,
+   "INFO",
+   "–",
+   "Marktlage wechselt: heiß → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1798772672983,
+   "FILTER",
+   "RUSH",
+   "Momentum +2.6% in 5 Min., Trending bei Jupiter, 15 Netto-Käufer, Kaufvol. 1.7× Verkauf – aber (hart): Gefahr: Mint Authority still enabled; größter Halter besitzt 30%; Top-10-Halter 87%; Liquidität nur 0% gesperrt",
+   ""
+  ],
+  [
+   1798772651899,
+   "INFO",
+   "–",
+   "Scan: 133 frische Coins · 0 mit Kaufsignal · aussortiert: 57× zu alt · 26× Liquidität zu dünn · 19× zu wenig Liquidität · 13× Pump.fun-Startphase · 10× zu wenig Volumen · 1× zu jung · 1× Entwickler hat 23351 Coins erstel",
+   ""
+  ],
+  [
+   1798772630233,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → heiß (normaler Betrieb)",
+   ""
+  ],
   [
    1798772511023,
    "INFO",
@@ -266,132 +392,6 @@
    "INFO",
    "–",
    "Marktlage wechselt: heiß → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1798772202711,
-   "FILTER",
-   "SPCX",
-   "echter Handel (Score 91, 29 echte Käufer) – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr:",
-   ""
-  ],
-  [
-   1798772110227,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → heiß (normaler Betrieb)",
-   ""
-  ],
-  [
-   1798772064425,
-   "FILTER",
-   "RUSH",
-   " – aber (hart): Gefahr: Mint Authority still enabled; größter Halter besitzt 30%; Top-10-Halter 87%; Liquidität nur 0% gesperrt",
-   ""
-  ],
-  [
-   1798772050854,
-   "INFO",
-   "–",
-   "Scan: 128 frische Coins · 0 mit Kaufsignal · aussortiert: 60× zu alt · 23× Liquidität zu dünn · 18× zu wenig Liquidität · 13× Pump.fun-Startphase · 7× zu wenig Volumen · 1× nicht jagen · 1× Entwickler hat 38 Coins erstel",
-   ""
-  ],
-  [
-   1798771750328,
-   "INFO",
-   "–",
-   "Marktlage wechselt: heiß → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1798771741757,
-   "INFO",
-   "–",
-   "Scan: 134 frische Coins · 1 mit Kaufsignal · aussortiert: 64× zu alt · 25× Liquidität zu dünn · 20× zu wenig Liquidität · 13× Pump.fun-Startphase · 5× zu wenig Volumen · 1× nicht jagen · 1× keine Website/Socials · 1× Ent",
-   ""
-  ],
-  [
-   1798771680197,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → heiß (normaler Betrieb)",
-   ""
-  ],
-  [
-   1798771451666,
-   "FILTER",
-   "SPCX",
-   "Kaufdruck 65%, Trending bei Jupiter, 665 Netto-Käufer, Kaufvol. 1.4× Verkauf, echter Handel (Score 91, 18 echte Käufer) – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Ge",
-   ""
-  ],
-  [
-   1798771431730,
-   "INFO",
-   "–",
-   "Scan: 136 frische Coins · 2 mit Kaufsignal · aussortiert: 62× zu alt · 25× Liquidität zu dünn · 20× zu wenig Liquidität · 13× Pump.fun-Startphase · 9× zu wenig Volumen · 1× Entwickler hat 23350 Coins erstellt (Serien-Lau",
-   ""
-  ],
-  [
-   1798771292498,
-   "FILTER",
-   "RUSH",
-   "Volumen-Spike 5.0×, Kaufdruck 65%, Momentum +2.9% in 5 Min., Trending bei Jupiter – aber (hart): Gefahr: Mint Authority still enabled; größter Halter besitzt 30%; Top-10-Halter 87%; Liquidität nur 0% gesperrt",
-   ""
-  ],
-  [
-   1798771130993,
-   "INFO",
-   "–",
-   "Scan: 132 frische Coins · 1 mit Kaufsignal · aussortiert: 61× zu alt · 24× Liquidität zu dünn · 20× zu wenig Liquidität · 13× Pump.fun-Startphase · 8× zu wenig Volumen · 1× Entwickler hat 23348 Coins erstellt (Serien-Lau",
-   ""
-  ],
-  [
-   1798770850972,
-   "FILTER",
-   "SPCX",
-   "Kaufdruck 71%, Trending bei Jupiter, 563 Netto-Käufer, Kaufvol. 1.3× Verkauf, echter Handel (Score 91, 18 echte Käufer) – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Ge",
-   ""
-  ],
-  [
-   1798770821105,
-   "INFO",
-   "–",
-   "Scan: 137 frische Coins · 1 mit Kaufsignal · aussortiert: 64× zu alt · 23× Liquidität zu dünn · 20× zu wenig Liquidität · 14× Pump.fun-Startphase · 10× zu wenig Volumen · 3× nicht jagen · 2× Verkaufsdruck",
-   ""
-  ],
-  [
-   1798770623213,
-   "FILTER",
-   "PYUSD",
-   " – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Liquidität nur 0% gesperrt; nur 0 Halter",
-   ""
-  ],
-  [
-   1798770510570,
-   "INFO",
-   "–",
-   "Scan: 144 frische Coins · 1 mit Kaufsignal · aussortiert: 69× zu alt · 29× Liquidität zu dünn · 17× zu wenig Liquidität · 14× Pump.fun-Startphase · 9× zu wenig Volumen · 1× Entwickler hat 23344 Coins erstellt (Serien-Lau",
-   ""
-  ],
-  [
-   1798770410698,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1798770360228,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1798770242843,
-   "FILTER",
-   "SPCX",
-   "Kaufdruck 64%, 229 Netto-Käufer, Kaufvol. 1.3× Verkauf, echter Handel (Score 91, 28 echte Käufer) – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority s",
    ""
   ]
  ]
