@@ -1,5 +1,5 @@
 {
- "updated": 1798866529709,
+ "updated": 1798867074434,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -33,12 +33,12 @@
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 9,
-   "api.bsky.app": 27,
-   "a.4cdn.org": 9
+   "api.coingecko.com": 10,
+   "api.bsky.app": 29,
+   "a.4cdn.org": 10
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 14,
+   "frontend-api-v3.pump.fun": 15,
    "public.api.bsky.app": 1
   },
   "last": "KINS: kaum Erwähnungen"
@@ -80,9 +80,9 @@
    "sum": -4360.545697756106
   },
   "A|E5": {
-   "n": 1395,
-   "w": 376,
-   "sum": -5387.876847802889
+   "n": 1396,
+   "w": 377,
+   "sum": -5385.966352176067
   },
   "C|E3": {
    "n": 39,
@@ -190,35 +190,91 @@
    "sum": -236.73618257926114
   }
  },
- "tourRunning": 1,
+ "tourRunning": 0,
  "sm": {
-  "wallets": 2525,
+  "wallets": 2835,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 72,
     "wins": 53,
-    "pnl": 20409451
+    "pnl": 20408241
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 51,
     "wins": 35,
-    "pnl": 5501496
+    "pnl": 5497794
    },
    {
     "a": "5HmfQs7eve8GSECKH7s6KS4PyLWDQZRp1hbnnvP9w822",
     "closed": 120,
     "wins": 98,
-    "pnl": 3869937
+    "pnl": 3870105
    }
   ]
  },
  "days": [],
  "shadows": 6,
- "scanned": 35658947,
+ "scanned": 35666666,
  "log": [
+  [
+   1798867071381,
+   "INFO",
+   "–",
+   "Bot gestoppt",
+   ""
+  ],
+  [
+   1798866955634,
+   "FILTER",
+   "SPCX",
+   "Trending bei Jupiter – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr: Freeze Authority sti",
+   ""
+  ],
+  [
+   1798866843736,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1798866822946,
+   "INFO",
+   "KINS",
+   "Turnier A (Momentum): Zeit 10 Min. −6.9% · Scalp +8 −2.2% · Standard −1.2% · Schnell +12 −1.2% · Nachziehen +1.9% – am besten: Nachziehen",
+   ""
+  ],
+  [
+   1798866773967,
+   "INFO",
+   "–",
+   "Scan: 144 frische Coins · 0 mit Kaufsignal · aussortiert: 61× zu alt · 28× Liquidität zu dünn · 21× zu wenig Liquidität · 15× Pump.fun-Startphase · 11× zu wenig Volumen · 3× zu jung · 2× Liquidität fällt · 1× Entwickler ",
+   ""
+  ],
+  [
+   1798866752937,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1798866703403,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1798866682973,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
+   ""
+  ],
   [
    1798866473496,
    "INFO",
@@ -336,62 +392,6 @@
    "INFO",
    "–",
    "Scan: 142 frische Coins · 0 mit Kaufsignal · aussortiert: 64× zu alt · 24× Liquidität zu dünn · 17× Pump.fun-Startphase · 14× zu wenig Liquidität · 12× zu wenig Volumen · 3× zu jung · 3× nicht jagen · 1× Daten widersprüc",
-   ""
-  ],
-  [
-   1798864536309,
-   "FILTER",
-   "SPCX",
-   "echter Handel (Score 95, 24 echte Käufer) – aber (hart): Mint-Recht offen (neue Coins druckbar); Freeze-Recht offen (Guthaben einfrierbar); Gefahr: Mint Authority still enabled; Gefahr: Permanent Control Enabled; Gefahr:",
-   ""
-  ],
-  [
-   1798864472789,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1798864363327,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
-   ""
-  ],
-  [
-   1798864352926,
-   "INFO",
-   "–",
-   "Scan: 142 frische Coins · 0 mit Kaufsignal · aussortiert: 59× zu alt · 30× Liquidität zu dünn · 17× Pump.fun-Startphase · 16× zu wenig Liquidität · 10× zu wenig Volumen · 3× zu jung · 2× Fake-Handel · 2× nicht jagen · 1×",
-   ""
-  ],
-  [
-   1798864073779,
-   "INFO",
-   "FAUCAT",
-   "Turnier A (Momentum): Schnell +12 −11.2% · Scalp +8 −11.2% · Nachziehen −11.2% · Standard +36.1% · Zeit 10 Min. −24.4% – am besten: Standard",
-   ""
-  ],
-  [
-   1798864043801,
-   "INFO",
-   "–",
-   "Scan: 142 frische Coins · 0 mit Kaufsignal · aussortiert: 60× zu alt · 29× Liquidität zu dünn · 18× Pump.fun-Startphase · 14× zu wenig Liquidität · 11× zu wenig Volumen · 2× zu jung · 2× nicht jagen · 1× Daten widersprüc",
-   ""
-  ],
-  [
-   1798864022935,
-   "INFO",
-   "–",
-   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
-   ""
-  ],
-  [
-   1798863952979,
-   "INFO",
-   "–",
-   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
    ""
   ]
  ]
