@@ -1,5 +1,5 @@
 {
- "updated": 1798890631275,
+ "updated": 1798891833239,
  "version": "v17 · test",
  "startBal": 100,
  "since": 1796040306300,
@@ -33,12 +33,12 @@
   },
   "via": "function",
   "ok": {
-   "api.coingecko.com": 6,
-   "api.bsky.app": 13,
-   "a.4cdn.org": 6
+   "api.coingecko.com": 7,
+   "api.bsky.app": 15,
+   "a.4cdn.org": 7
   },
   "fail": {
-   "frontend-api-v3.pump.fun": 7,
+   "frontend-api-v3.pump.fun": 8,
    "public.api.bsky.app": 1
   },
   "last": "Bool: kaum Erwähnungen"
@@ -192,33 +192,75 @@
  },
  "tourRunning": 0,
  "sm": {
-  "wallets": 2664,
+  "wallets": 3005,
   "smart": 60,
   "top": [
    {
     "a": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
     "closed": 72,
     "wins": 53,
-    "pnl": 20539250
+    "pnl": 20588071
    },
    {
     "a": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
     "closed": 51,
     "wins": 35,
-    "pnl": 5456754
+    "pnl": 5456867
    },
    {
     "a": "5HmfQs7eve8GSECKH7s6KS4PyLWDQZRp1hbnnvP9w822",
     "closed": 120,
     "wins": 98,
-    "pnl": 3954700
+    "pnl": 3957616
    }
   ]
  },
  "days": [],
  "shadows": 3,
- "scanned": 35980107,
+ "scanned": 35995181,
  "log": [
+  [
+   1798891556919,
+   "INFO",
+   "–",
+   "Scan: 128 frische Coins · 0 mit Kaufsignal · aussortiert: 57× zu alt · 21× zu wenig Liquidität · 21× Liquidität zu dünn · 13× zu wenig Volumen · 10× Pump.fun-Startphase · 2× nicht jagen · 1× Entwickler hat 82 Coins erste",
+   ""
+  ],
+  [
+   1798891256897,
+   "INFO",
+   "–",
+   "Scan: 132 frische Coins · 0 mit Kaufsignal · aussortiert: 65× zu alt · 20× zu wenig Liquidität · 19× Liquidität zu dünn · 13× zu wenig Volumen · 10× Pump.fun-Startphase · 2× nicht jagen · 1× Liquidität fällt · 1× Verkauf",
+   ""
+  ],
+  [
+   1798890996157,
+   "INFO",
+   "–",
+   "Marktlage wechselt: kalt → normal (normaler Betrieb)",
+   ""
+  ],
+  [
+   1798890985858,
+   "INFO",
+   "–",
+   "Marktlage wechselt: normal → kalt (halbe Größe, strengere Auswahl)",
+   ""
+  ],
+  [
+   1798890956483,
+   "INFO",
+   "–",
+   "Scan: 121 frische Coins · 0 mit Kaufsignal · aussortiert: 60× zu alt · 20× zu wenig Liquidität · 15× Liquidität zu dünn · 11× zu wenig Volumen · 10× Pump.fun-Startphase · 1× nicht jagen · 1× Entwickler hat 589 Coins erst",
+   ""
+  ],
+  [
+   1798890646669,
+   "INFO",
+   "–",
+   "Scan: 123 frische Coins · 0 mit Kaufsignal · aussortiert: 60× zu alt · 19× Liquidität zu dünn · 18× zu wenig Liquidität · 10× Pump.fun-Startphase · 10× zu wenig Volumen · 2× nicht jagen · 1× Entwickler hat 589 Coins erst",
+   ""
+  ],
   [
    1798890595865,
    "INFO",
@@ -350,48 +392,6 @@
    "INFO",
    "–",
    "Social-Quellen: CoinGecko ✓ · pump.fun ✗ · Bluesky (2) ✓ · Bluesky ✗ · 4chan /biz/ ✓",
-   ""
-  ],
-  [
-   1798886966659,
-   "INFO",
-   "–",
-   "Scan: 119 frische Coins · 0 mit Kaufsignal · aussortiert: 52× zu alt · 22× Liquidität zu dünn · 18× zu wenig Liquidität · 12× Pump.fun-Startphase · 11× zu wenig Volumen · 1× Entwickler hat 589 Coins erstellt (Serien-Laun",
-   ""
-  ],
-  [
-   1798886965433,
-   "INFO",
-   "–",
-   "Bot gestartet (Testmodus, v17)",
-   ""
-  ],
-  [
-   1798886936405,
-   "INFO",
-   "–",
-   "Bot gestoppt",
-   ""
-  ],
-  [
-   1798886657697,
-   "INFO",
-   "–",
-   "Scan: 126 frische Coins · 0 mit Kaufsignal · aussortiert: 56× zu alt · 26× Liquidität zu dünn · 17× zu wenig Liquidität · 13× Pump.fun-Startphase · 9× zu wenig Volumen · 2× nicht jagen · 1× zu jung · 1× Verkaufsdruck · 1",
-   ""
-  ],
-  [
-   1798886348611,
-   "INFO",
-   "–",
-   "Scan: 123 frische Coins · 0 mit Kaufsignal · aussortiert: 53× zu alt · 24× Liquidität zu dünn · 17× zu wenig Liquidität · 13× Pump.fun-Startphase · 10× zu wenig Volumen · 2× zu jung · 2× Verkaufsdruck · 1× Entwickler hat",
-   ""
-  ],
-  [
-   1798886038079,
-   "INFO",
-   "–",
-   "Scan: 129 frische Coins · 0 mit Kaufsignal · aussortiert: 56× zu alt · 25× Liquidität zu dünn · 18× zu wenig Liquidität · 12× Pump.fun-Startphase · 12× zu wenig Volumen · 2× zu jung · 1× Entwickler hat 589 Coins erstellt",
    ""
   ]
  ]
